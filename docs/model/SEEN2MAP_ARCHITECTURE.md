@@ -1960,4 +1960,4 @@ D1 对 H0 的增益（同一网络、只换规划器，T1 上测得）：AUC@20 
 | `work_dirs/exp6_v3/task0_vae/{checkpoints/final.pt,runs/main/}` | T0@40K 权重（= `work_dirs/checkpoints/exp6_v3/T0_vae/v3t0_ema40000.pt`）、训练日志、验证记录、运行清单 |
 | `work_dirs/cvpr_results/table1/episodes/V3-T0-D1/` | T0 + D1 的 Table 1 规范记录（官方覆盖曲线，重放核对） |
 | `experiments/exp6_v3/figures/V3_T0_D1_architecture.{pdf,png}`、`v3_t0_d1_architecture.py` | 本文的架构图及生成脚本 |
-| `V3_T1_D1_MODEL_ARCHITECTURE.md` | T1 版本的同名文档（含 §3.7 交叉注意力的完整代码） |
+| `docs/model/V3_T1_D1_ARCHITECTURE.md`（原 `V3_T1_D1_MODEL_ARCHITECTURE.md`） | T1 版本的同名文档（含 §3.7 交叉注意力的完整代码） |
