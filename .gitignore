@@ -42,3 +42,36 @@ experiments/exp5_future_view/ablation_study/A2_stochastic_future_views/figures/v
 experiments/exp5_future_view/ablation_study/A2_stochastic_future_views/results/a2_states_outdoor.csv
 experiments/exp5_future_view/task3_full_depth_p1/density_ablation/analysis/e12_states.json
 experiments/exp5_future_view/task3_full_depth_p1/density_ablation/analysis/e12_summary.json
+
+# Large or local-only artefacts (2026-12-03). Files that are already tracked stay tracked.
+# Videos and animations: GitHub rejects files over 100 MB, and videos stay in the working tree only.
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.gif
+# Weights, arrays and caches belong in work_dirs/ or data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.lmdb
+*.h5
+*.hdf5
+events.out.tfevents.*
+# Archives
+*.zip
+*.tar
+*.tgz
+# The submitted paper PDF stays local
+experiments/cvpr_results/supplementary/11050_*.pdf
+# Tool caches (pytest-benchmark, Hugging Face)
+.benchmarks/
+.cache/
+
+# Datasets and caches (2026-12-09): everything under data/ stays local; only the index is tracked
+/data/*
+!/data/README.md
