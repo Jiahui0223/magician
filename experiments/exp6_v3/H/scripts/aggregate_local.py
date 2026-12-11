@@ -18,7 +18,7 @@ import yaml
 HERE = os.path.dirname(os.path.abspath(__file__))
 H = os.path.dirname(HERE)
 R = os.path.dirname(os.path.dirname(os.path.dirname(H)))
-T1 = os.path.join(R, "experiments", "cvpr_results", "table1")
+T1 = os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop")
 E = os.path.join(R, "work_dirs", "cvpr_results", "table1", "episodes")
 G3 = os.path.join(R, "work_dirs", "cvpr_results", "table1", "g3", "closed_loop", "outdoor")
 KS = (10, 20, 40, 50, 60, 80, 100)

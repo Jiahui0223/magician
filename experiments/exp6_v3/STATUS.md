@@ -220,7 +220,7 @@
 | XB-D | Task D：不确定性分解（已有 7 个模型 × 70 条曲线） | CPU | `results/D_uncertainty.json` | ✅ 16:50：7 个近似等价模型的 All-14 标准差 0.003 / 0.005 / 0.003 / 0.004；起点间 sd 0.06–0.09（约 20–30 倍）；分辨 0.005 需 3–7 个种子（上界） |
 | XB-report | `AUDIT_BASELINE.md`、`A_ATTENTION_AUDIT.md`、`B_GEOMETRY_AUDIT.md`、`C_DATA_SCALING.md`、`FINAL_REPORT.md`、`MASTER_TABLE.csv`、`PER_SCENE.csv`、`EARLY_CURVES.png` | CPU | — | ⬜ |
 
-## P14 CVPR Table 1 补跑：V3-T0 + D1（2026-11-08 18:55 起；`experiments/cvpr_results/table1/`）
+## P14 CVPR Table 1 补跑：V3-T0 + D1（2026-11-08 18:55 起；`experiments/cvpr_results/fig/experiments/closed_loop/`）
 
 | 编号 | 内容 | 资源 | 日志 / 结果 | 状态 |
 |---|---|---|---|---|
@@ -240,12 +240,12 @@
 | O-4 | Table 1 基线 MACARONS（adapted，70 条） | 每卡 ≤ 2 worker | `episodes/MACARONS` | ✅ 09:18（70 / 70）：All-14 0.352 / 0.540 / 0.660 / 0.538 / 0.810 |
 | O-5 | K = 1 噪声复核（噪声图 1–3 × 深度 2 / 1，420 条，P2） | 同上 | `episodes/V3-T0-K1D*-N*` | ✅ 14:19（6 组 × 70 全部完成） |
 | O-6 | Fig 4：180 个状态的单状态前向 + 背面检查 + 按预先声明的规则选例 | GPU 1 / 2 / 3 空余显存 | `cvpr_results/fig/fig4/` | ✅ 05:18（6 个例子） |
-| O-7 | 汇总：Table 1 / 2 / 3、Fig 3 / 5、质量关口、报告 | CPU | `cvpr_results/{fig,report}`、`scripts/run_all.sh` | ✅ 15:25：25 / 25 PASS；`bash experiments/cvpr_results/scripts/run_all.sh` 一键重生成 |
+| O-7 | 汇总：Table 1 / 2 / 3、Fig 3 / 5、质量关口、报告 | CPU | `cvpr_results/{fig,report}`、`scripts/run_all.sh` | ✅ 15:25：25 / 25 PASS；`bash experiments/cvpr_results/fig/scripts/run_all.sh` 一键重生成 |
 | — | SCONE、FisherRF | — | `report/MISSING.md` | ⛔ BLOCKED（无可运行实现） |
 
 P15 结论（All-14，AUC@20 / AUC@50 / AUC@100 / Cov@20 / Final）：Ours 0.420 / 0.633 / 0.763 / 0.646 / 0.911；MAGICIAN 0.307 / 0.544 / 0.711 / 0.537 / 0.906；MACARONS† 0.352 / 0.540 / 0.660 / 0.538 / 0.810；Random† 0.144 / 0.248 / 0.353 / 0.226 / 0.517。Table 3：规划深度 1 → 2 主效应 AUC@100 +0.021 [+0.014, +0.029]（13 / 1 场景），K 1 → 4 主效应 +0.005 [−0.001, +0.009]（CI 含 0），交互 n.s.。事故：05:25 我的 MACARONS 显存测试占满 GPU 2，53 次 episode 启动失败后自动重试成功，无数据损失。
 
-## P16 EXP7 — MP3D-150 + UAVScenes（2026-11-10 起；任务书 `docs/tasks/cvpr_mp3d_UAVScenes_PARALLEL_EXECUTION.md`；产物 `experiments/cvpr_results/exp7/`）
+## P16 EXP7 — MP3D-150 + UAVScenes（2026-11-10 起；任务书 `docs/tasks/cvpr_mp3d_UAVScenes_PARALLEL_EXECUTION.md`；产物 `experiments/cvpr_results/fig/experiments/mp3d_uav/`）
 
 主方法冻结为 V3-T0@40K + D1。MP3D 协议：T0.12 网格，150 步，C_obs。冻结清单 `manifests/mp3d150_manifest.csv`，22 层 × 2 起点 = 44 条，其中 HO-12 为 24 条、VALSEL-10 为 20 条、T2-5 为 10 条。审计见 `report/EXP7_AUDIT.md`。
 
@@ -261,7 +261,7 @@ P15 结论（All-14，AUC@20 / AUC@50 / AUC@100 / Cov@20 / Final）：Ours 0.420
 | E7-7 | UAVScenes 加 MAGICIAN beam（v0 6 块 × 10）和 UAV-v1（AMvalley_01 / HKisland_00 封洞：射线检测空洞 + 相机柱裂缝，塞子面 + 侧壁）× 3 种方法 × 10 | gpu114 4 卡 | `episodes/uavscenes/raw/`、`results/uav_final_summary.md`、`fig/uavscenes/` | ✅ 11-11 15:00：240 / 240 条闭环，重放逐位相同；v1 地表下步数 0。UAV-final（CLEAN-4 + 2 块 v1）Ours / MAGICIAN / Random：AUC@20 0.445 / 0.313 / 0.202，AUC@100 0.794 / 0.668 / 0.361，Final 0.933 / 0.901 / 0.481；Ours − MAGICIAN 的 AUC@100 为 +0.126 [+0.108, +0.145]，6/6 块。报告 `report/UAVSCENES_RESULTS.md` §4 |
 | E7-8 | 归一化修正：v1 覆盖率 > 1（AMvalley_01_v1 最高 1.039）← 可见率按面积采样，评价器 GT 按格截断；`uav_visibility_official.py` 用评价器 GT 重算 | gpu114 | `uav_macpp/<tile>/visibility_official.json`、`report/UAV_PAUSED.md` | ⏸ 11-11 17:41 暂停：只完成 AMvalley_01_v1 = 0.9607（原 0.8638）；另外 4 块算到一半按 PID 停止，共 7 块待算（独占 4 卡约 1.5 h）；换算表未写 | **11-12 19:25 恢复**：剩余 7 块作为队列任务 `exp7_uavvis_*`，每卡独占 1 块（gpu114 GPU 0–3 + gpu115 GPU 0/2/3）；`uav_final.py --norm evaluator` 已写好 ✅ 21:39 UAV-final 所需的 6 块完成（v1：AMvalley_01_v1 0.9607，HKisland_00_v1 0.9613；v0 ≈ 1.0）。evalnorm 表：Ours / MAG / Random AUC@100 0.773 / 0.651 / 0.351，Ours − MAG +0.123 [+0.107, +0.142]；`report/UAVSCENES_RESULTS.md` §5；22:18 HKisland_00 = 1.0，8 / 8 块完成 |
 
-## P17 EXP8 — 计算效率基准（2026-11-11 01:40 起；任务书粘贴于对话；产物 `experiments/cvpr_results/efficiency/`）
+## P17 EXP8 — 计算效率基准（2026-11-11 01:40 起；任务书粘贴于对话；产物 `experiments/cvpr_results/fig/experiments/efficiency/`）
 
 | 编号 | 内容 | 资源 | 日志 / 结果 | 状态 |
 |---|---|---|---|---|
@@ -315,6 +315,12 @@ P15 结论（All-14，AUC@20 / AUC@50 / AUC@100 / Cov@20 / Final）：Ours 0.420
 | T1-V4.7 | Dunnottar s2 仰角 42°，距离、方位、裁切不变；目标点朝读者水平移 12 个单位，崖下轨迹不被裁掉。先出 8 张半尺寸预览（36–55°），再完整渲染 36 / 42 / 48°，采用 42°，36°（v47a）和 48°（v47c）留作备选。标签移开绿色轨迹。相机按 V4.5 规则重挑（9 / 16 / 22 / 30 / 60 / 88 / 90），其余 4 块不变 | gpu115 4 卡（预览 + 渲染 + 蒙皮约 8 分钟，相机层）+ CPU | `layout/fig1_teaser_v47{,a,c}.*`，`scripts/f1_compose_v47.py`，`v47_preview.sh`，`v47_dun.sh` | ✅ 11-15 → 用户补充：要的是 Dunnottar 放大右上角城堡、蓝色别太多；Alhambra 蓝色稍少 |
 | T1-V4.8 | 新脚本 `f1_view_search.py`：批量视角下精确计算首次看到步数的颜色占比，与 f1_skin 同法，参考视角逐位一致。Dunnottar 搜索 157 个视角：近现在方位角时蓝色 ≥ 0.64，采用 180° / 25° / margin 0.34、目标点在城堡与西崖之间，蓝 0.781 → 0.588，四色都有。Alhambra 搜索 48 个视角，采用 60° / 25° / margin 0.65，蓝 0.668 → 0.583，黄 0.246。参照 Pantheon 蓝 0.584。备选 v48ad / v48be。相机按 V4.5 规则重挑，C / D / E 不变 | gpu115 4 卡（搜索约 6 分钟，6 个完整渲染 + 蒙皮，相机层）+ CPU | `layout/fig1_teaser_v48{,ad,be}.*`，`scripts/f1_{view_search,compose_v48}.py`，`search/*.csv` | ✅ 11-15 → 用户选 v48ad（Alhambra v48a + Dunnottar v48d），要求统一地名位置、改图例文字 |
 | T1-V4.9 | v48ad 排版微调：5 个地名统一放在各自图块右上角（右边缘离右侧分割线 0.07 英寸，基线在顶边下 0.17 英寸）；图例第二项改为 "Newly Covered Surfaces (Steps)"，图例移到 Alhambra 左上角。渲染和相机都不变 | CPU | `layout/fig1_teaser_v49.*`，`scripts/f1_compose_v49.py` | ✅ 11-15 → 等用户反馈 |
+| T1-V5 | Fig. 6 并入 teaser（`fig1_teaser_v5`）：左 = V4.9 的 Eiffel / Redeemer 两块原样左移；右 = MAGICIAN vs Ours 第 20 步观测到的表面（真实纹理，未观测为浅灰），Eiffel s2 用与左侧同一相机，Neuschwanstein s3 按 Fig. 6 对称规则在 6 个视角中选 90°/35°。Redeemer s0 不放右侧：36 个视角下两者第 20 步可见表面都约 0.70–0.85，无可展示差异。红圈 = 我们看到而 MAGICIAN 没看到的最大连通区域（规则）。新脚本 `f1_v5_compare.py`、`f1_compose_v5.py`；MAGICIAN 蒙皮 `skin/*_MAG-B_v5.npz`（守卫检查通过） | gpu114 2 卡（蒙皮 + 视角搜索 + 终渲染约 10 分钟）+ CPU | `layout/fig1_teaser_v5.*` | ✅ 11-16 → 等用户反馈 |
+| T1-V5-1/2 | 按用户反馈：去掉 Redeemer，左 = V4.9 的 Alhambra + Eiffel（原样，D 平移贴到 A 的右分割线上）；右 = Neuschwanstein s3 整个场景，上 MAGICIAN / 下 Ours，同一相机，不写数字，蓝色标题，红圈按规则画。V5-1 用真实纹理，V5-2 用左图 0–20 段的蓝色蒙皮。`scripts/f1_compose_v51.py` | gpu114 1 卡（宽幅城堡渲染约 2 分钟）+ CPU | `layout/fig1_teaser_v5-{1,2}.*` | ✅ 11-16 → 等用户反馈 |
+| T1-V5-3 | 文件名更正 fig6_teaser_v5* → fig1_teaser_v5*。按用户反馈：左 = V4.9 的 Alhambra、Dunnottar / Pantheon、Eiffel 四块原样（整页几何 ×0.89，页面 6.875 × 2.33 in）；右 = Neuschwanstein s3 同一渲染，只画 ROI 表面（0–20 蓝 / 未看到浅灰），森林等背景去掉；下块标签 "Seen2Map (Ours)"；城堡缩放 0.94 与位置按规则选；红圈纯红无白边。`scripts/f1_compose_v53.py` | CPU | `layout/fig1_teaser_v5-3.*` | ✅ 11-17 → 等用户反馈 |
+| T1-V5-3b | 用户：Dunnottar 信息太少，多做几个场景挑。规则先定（RULE.md）：8 个未用场景，我们 ≥ MAGICIAN 的起点，tile-B 比例视角搜索，取评测结构占画面最大的视角。交付 6 个：Bannerman s3、Manhattan Bridge s3、Colosseum s0、Fushimi s4、Liberty s1、Pisa s3；Barts / Sestino 路径 0 % 可见（封闭建筑）落选 | gpu114 4 卡约 25 分钟 | `layout/v5-3_tileB_candidates/` | ✅ 11-17 → 等用户挑选 |
+| T1-V6 | 用户选 B = Colosseum s0（候选 B3），城堡视角往右上一点：方位 90→75、仰角 35→45（向右 15°、向上 10°；方位变小 = 相机右移，已核对）。城堡缩放 0.62（地面进入 ROI 框，比 V5-3 的 0.94 小），备选 75°/55°；向右 30° 两个视角地面伸出画面，守卫拦下落选 | gpu114 4 卡约 10 分钟 + CPU | `layout/fig1_teaser_v6.*`、`layout/v6_castle_views/` | ✅ 11-17 → 等用户反馈 |
+| T1-V6-1 | 用户：城堡用真实颜色，不要蓝色。只改 `--castle_mode tex`（前 20 步看到 = 真实纹理，没看到 = 浅灰），视角、缩放、红圈、文字都与 V6 相同；V6 逐像素复现已核对 | CPU | `layout/fig1_teaser_v6-1.*` | ✅ 11-17 → 等用户反馈 |
 
 ## P20 EXP9-SCONE — SCONE 基线（2026-11-14 起；任务书 `experiments/cvpr_results/scone_baseline/TASK_BOOK.md`；与已有的 `exp9_ablation_qualitative` 区分）
 
@@ -341,6 +347,7 @@ P15 结论（All-14，AUC@20 / AUC@50 / AUC@100 / Cov@20 / Final）：Ours 0.420
 | T4-R1 完成 | 11-14 21:33 全部完成：Latent-only-LR1 70/70，Full-LR1 70/70，固定状态 54/54；检查 6/6 PASS。Table 4 V3：`fig/table4/table4_v3.*`（`make_table4_v3.py`），报告 `exp9_ablation_qualitative/reports/04_TABLE4_RESULTS.md` §8。对齐后 All-14 闭环 Latent-only ≈ Explicit-only（AUC@100 −0.001，V2 为 −0.021）；预测上显式仍关键（Brier +91%，ES +86%）；Unseen-6 上显式仍领先（AUC@100 +0.018，0/6）；Full 每步与每 10 步闭环基本一致（AUC@100 +0.001） | 共约 4 h 墙钟（gpu115 4 卡 + gpu114） | 同上 | ✅ 等用户决定论文用 V3 |
 | F4-cbar | Fig. 4 v4 色尺清晰版（用户：composite 右侧色尺模糊）：Bannerman / Colosseum / QUCTc6BB5sX 三行按原色图、原范围、原字体重画，1200 dpi png + pdf + svg，两种刻度（同 composite / 取整），统一画布便于对齐；旧文件未覆盖 | CPU | `fig/fig4/fig4_v4_sources/final3_by_row/<row>/colorbar_depth_hires{,_round}.*`，`exp9_ablation_qualitative/scripts/fig4/fig4_v4_colorbars_hires.py` | ✅ 11-15 → 用户：直接复制图片，最终尺寸 高 1.3 × 宽 0.46 |
 | F4-cbar-paste | 按粘贴尺寸重做色尺：画布比例正好 0.46 : 1.3，样式同原单独色尺（刻度每 10 单位 / 1 m），两行标签，三张统一 6.75 pt（程序检查不出界），色条占高度 90%；2000 dpi png（920×2600）+ pdf + svg | CPU | `fig/fig4/fig4_v4_sources/final3_by_row/<row>/colorbar_depth_paste_1.3x0.46.*`，`scripts/fig4/fig4_v4_colorbars_paste.py` | ✅ 11-15 → 等用户反馈 |
+| F6-v5 | Fig. 6 重排（用户 11-16）：Pisa s0 · Redeemer s0（v3 面板）· Eiffel s2 270/45 · Bridge s3 90/20 · Barts s0 135/35 剔除背面（三列 v5 新渲染，渲染器 = v4 不变，视角在用户指定附近的小网格中选，`view_search/`）· MP3D Scene 1 = oLBMNvg9in8 L2 S50（v3 面板）· MP3D Scene 2 = 8194nk5LbLH L0 S19（v3 室内候选，VALSEL；11-16 用户更正，原误用 TbHJrupSAjP L2 S2）；可选第 3 列 Neuschwanstein s3（teaser 场景）。每列红圈 = Ours 有、MAGICIAN 空白的最大连通区域（teaser 规则；>50% 面板时腐蚀取核心，只 Barts 触发）。Pisa/Redeemer 是训练场景，图注不能写 all unseen。bridge s3 重渲染与 v4 逐字节相同。`exp9 scripts/fig6_v5/f6v5_{views,render,compose}.py` | gpu114 3 卡（视角搜索约 35 分钟 + 终渲染 2 分钟）+ CPU | `fig/fig6/fig6_v5/`（README） | ✅ 11-16；红圈改为纯红、无白边（用户），手工排版面板改为原图上直接合成（不重采样）；Scene 2 顶部长背景墙加横向胶囊圈（面板内，程序检查不碰文字）；Barts 两个圈：中间空洞（MAGICIAN 剪影内的空洞，下层大厅）+ 左侧窗墙（下沿收 75 px，两圈相隔 ≥ 1 pt）→ 等用户反馈 |
 
 ## P21 Experiment G — Generative vs Deterministic（2026-11-14 起；`ablation_study/experiment_G_generative_vs_deterministic/TASK_BOOK.md`）
 

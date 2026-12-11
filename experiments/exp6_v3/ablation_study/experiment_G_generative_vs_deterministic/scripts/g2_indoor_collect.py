@@ -1,6 +1,6 @@
 """Experiment G2 item 5 -- validation + aggregation of the MP3D-150 indoor closed loops (protocol G2-v1 section 5; CPU only).
 Rows = the 44 EXP7 manifest OURS rows (same levels / starts); outputs work_dirs/exp6_v3/experiment_G/g2/indoor/raw/<ARM>/V2M/<tag>/episode.json.
-Per episode: experiments/cvpr_results/exp7/scripts/collect_mp3d150.validate() UNCHANGED with method "OURS" (V1 shape, V2 C_obs replay,
+Per episode: experiments/cvpr_results/fig/experiments/mp3d_uav/scripts/collect_mp3d150.validate() UNCHANGED with method "OURS" (V1 shape, V2 C_obs replay,
 V3 legality, V5 provenance incl. D1 pose tables + EXP7 d config; for D0IN the module constant T0_SHA is set to the D0 sha for the call, the
 only substitution), V4 = start pose equal to the archived EXP7 OURS record of the same level / start, plus: planner.err G_MODE line with the
 arm's mode and K = 1, planner_info g_k = 1. G4 = archived EXP7 OURS canonical records (valid). Aggregation as EXP7: starts -> level mean ->
@@ -16,7 +16,7 @@ from multiprocessing import Pool
 import numpy as np
 
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
-sys.path.insert(0, os.path.join(R, "experiments/cvpr_results/exp7/scripts"))
+sys.path.insert(0, os.path.join(R, "experiments/cvpr_results/fig/experiments/mp3d_uav/scripts"))
 import collect_mp3d150 as C7  # noqa: E402
 
 GD = os.path.join(R, "experiments/exp6_v3/ablation_study/experiment_G_generative_vs_deterministic")

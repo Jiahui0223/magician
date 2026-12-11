@@ -21,7 +21,7 @@ OUT = os.path.join(R, "work_dirs", "exp6_v3", "multiview_coverage_study", "state
 CASES = os.path.join(R, "work_dirs", "exp6_v3", "multiview_coverage_study", "cases")
 E3_EPISODES = [("colosseum", k) for k in range(5)] + [("pisa", 1)]
 A1 = os.path.join(R, "work_dirs", "cvpr_results", "geometry_roi_audit", "a1")
-AUDIT = os.path.join(R, "experiments", "cvpr_results", "geometry_roi_audit", "results", "a1_gt_target.json")
+AUDIT = os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "protocol", "audit", "geometry_roi", "results", "a1_gt_target.json")
 
 
 def box_of(scene):

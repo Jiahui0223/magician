@@ -1,6 +1,6 @@
 # CVPR_TABLE1_ALIGNMENT — 本夜新增的 Table 1 行
 
-- **注册**：所有新行都通过 `experiments/cvpr_results/table1/MODEL_REGISTRY.yaml` 注册，由 Table 1 自己的 `t1_queue.sh` 运行。
+- **注册**：所有新行都通过 `experiments/cvpr_results/fig/experiments/closed_loop/MODEL_REGISTRY.yaml` 注册，由 Table 1 自己的 `t1_queue.sh` 运行。
 - **覆盖与导入**：每个 episode 经 `t1_out_cov` 做官方覆盖重放（与模拟器存档逐位一致），再由 `import_episodes.py --new` 导入规范记录。
 - **汇总**：最后用 Table 1 的 `validate.py`、`aggregate.py`（官方 + 单调）、`plot.py`、`results_analysis.py`、`compute_cost.py` 重新生成。
 - **旧数值**：未手工修改；旧行的数值没有变化，所有生成文件都可以从规范记录重新生成。

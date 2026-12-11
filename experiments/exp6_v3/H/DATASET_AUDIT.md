@@ -1,6 +1,6 @@
 # DATASET_AUDIT — H 的场景与起点（沿用 CVPR Table 1）
 
-- **场景注册**：`experiments/cvpr_results/table1/SCENE_REGISTRY.yaml`，冻结的划分见 `dataset_manifest_v1.json`。
+- **场景注册**：`experiments/cvpr_results/fig/experiments/closed_loop/SCENE_REGISTRY.yaml`，冻结的划分见 `dataset_manifest_v1.json`。
 
 | 组 | 场景 | episode / 策略 |
 |---|---|---|

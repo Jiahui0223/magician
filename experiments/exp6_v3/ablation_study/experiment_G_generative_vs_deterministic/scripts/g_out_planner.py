@@ -17,7 +17,7 @@ import t24_v2_out_planner as P24  # noqa: E402
 
 sys.path.insert(0, os.path.join(EXP5, "task3_full_depth_p1", "scripts"))
 sys.path.insert(0, os.path.join(X, "exp6_v3", "shared"))
-sys.path.insert(0, os.path.join(X, "cvpr_results", "scripts", "table3"))
+sys.path.insert(0, os.path.join(X, "cvpr_results", "fig", "scripts", "table3"))
 sys.path.insert(0, HERE)
 import p1_full as PF  # noqa: E402
 import planner_v3 as PV3  # noqa: E402

@@ -32,7 +32,7 @@ R=/bsuscratch/jiahuizhang/projects/occupancy/seen2scene; cd $R
 # 位姿表（magician 环境，一次性）
 CUDA_VISIBLE_DEVICES=0 env -u LD_PRELOAD -u PYTHONPATH /bsuscratch/jiahuizhang/envs/magician/bin/python experiments/exp6_v3/H/scripts/build_pose_tables.py
 # 闭环（Table 1 队列；任务行 V3-H1|V3-H2|V3-H3:<scene>:<start>）
-bash experiments/cvpr_results/table1/scripts/t1_queue.sh <GPU> experiments/cvpr_results/table1/configs/jobs_h.txt
+bash experiments/cvpr_results/fig/experiments/closed_loop/scripts/t1_queue.sh <GPU> experiments/cvpr_results/fig/experiments/closed_loop/configs/jobs_h.txt
 # 单条 episode
 V3_CKPT= H_POLICY= env -u LD_PRELOAD -u PYTHONPATH /bsuscratch/jiahuizhang/envs/magician/bin/python experiments/exp6_v3/H/scripts/sim_out_h.py \
   --v3-ckpt work_dirs/exp6_v3/task1_xattn/checkpoints/final.pt --policy h3 --group V2M --scene barts --start 0 --root <DIR>

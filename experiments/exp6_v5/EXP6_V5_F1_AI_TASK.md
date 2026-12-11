@@ -26,7 +26,7 @@
 
 ### 0.2 第一优先级（并行）
 
-- **P0（独立持续）**：`experiments/cvpr_results/table1/` 现有全场景评估继续运行，F1 不修改、不重启、不覆盖它，也不独占 GPU。只读它的 `PROTOCOL`/registry/评估器（如果已存在）。
+- **P0（独立持续）**：`experiments/cvpr_results/fig/experiments/closed_loop/` 现有全场景评估继续运行，F1 不修改、不重启、不覆盖它，也不独占 GPU。只读它的 `PROTOCOL`/registry/评估器（如果已存在）。
 - **P1**：在 F1 内做 checkpoint/code/config 审计、实现两个主训练分支、启动小规模适配。
 - **P2**：匹配数据/训练预算的 G1 + G2 诊断，输出逐 checkpoint 与逐状态比较。
 - **P3**：**保证有完整 100 steps 的 G3 Pilot**（见下文），得到实际 Final Coverage；如算力允许再扩大场景/起点。

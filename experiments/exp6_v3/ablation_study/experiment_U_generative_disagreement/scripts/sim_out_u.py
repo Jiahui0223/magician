@@ -1,6 +1,6 @@
 """Experiment U -- Macarons++ closed loop (magician env): task2 t24_out_sim.py unchanged (frozen M protocol: official settings
 grid and start poses, MAGICIAN legal neighbours + GT segment test in the simulator only, seeded observation, official coverage),
-planner child u_out_planner.py. Same structure as cvpr_results/scripts/table3/sim_out_kd.py.
+planner child u_out_planner.py. Same structure as cvpr_results/fig/scripts/table3/sim_out_kd.py.
 Usage: python sim_out_u.py --v3-ckpt PATH --policy c1|u1|u2|u3 --group V2M --scene S --start K [--moves N] --root DIR"""
 import os
 import subprocess

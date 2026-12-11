@@ -1,6 +1,6 @@
 # Experiment U -- Generative Disagreement for NBV. Protocol U-v1, FROZEN 2026-11-13 before any Experiment U model run
 # (fixed-state or closed loop). Changing anything below after the first run requires a new version + a deviation entry in README.md.
-# Base: protocol D-v1 (experiment_D_h3_lookahead/configs/d_config.yaml) and KD-v1 (cvpr_results/scripts/table3/kd_config.yaml).
+# Base: protocol D-v1 (experiment_D_h3_lookahead/configs/d_config.yaml) and KD-v1 (cvpr_results/fig/scripts/table3/kd_config.yaml).
 # Every policy runs the FROZEN d_policy.install path (h_policy.value_cov per view, frozen score_state, m_score.choose); only the
 # per-candidate score written into out["distp1"] (and the lookahead depth) differs.
 version: U-v1

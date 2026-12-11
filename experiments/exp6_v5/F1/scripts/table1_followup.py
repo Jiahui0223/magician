@@ -14,7 +14,7 @@ import yaml
 HERE = os.path.dirname(os.path.abspath(__file__))
 F1 = os.path.dirname(HERE)
 R = os.path.dirname(os.path.dirname(os.path.dirname(F1)))
-T1 = os.path.join(R, "experiments", "cvpr_results", "table1")
+T1 = os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop")
 E = os.path.join(R, "work_dirs", "cvpr_results", "table1", "episodes")
 G3 = os.path.join(R, "work_dirs", "exp6_v5", "F1", "g3", "episodes")
 MOD = {"GQ": "F1-GQ-v1@5k", "CONT": "F1-CONT-v1@2k", "B0": "B0", "MAG-B": "MAG-B"}

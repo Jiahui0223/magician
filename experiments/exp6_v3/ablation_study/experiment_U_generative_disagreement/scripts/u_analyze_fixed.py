@@ -15,7 +15,7 @@ import numpy as np
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 HERE = os.path.dirname(os.path.abspath(__file__))
 UD = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "scripts"))
+sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "fig", "scripts"))
 import cvpr_lib as L  # noqa: E402
 
 sys.path.insert(0, os.path.join(R, "experiments", "exp3b_macaronspp_transfer"))

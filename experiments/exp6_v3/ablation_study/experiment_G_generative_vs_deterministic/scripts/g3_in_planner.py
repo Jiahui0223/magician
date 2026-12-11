@@ -1,4 +1,4 @@
-"""Experiment G3 -- MP3D planner child (seen2scene env; protocol G3-v1): EXACTLY the EXP7 OURS child (cvpr_results/exp7/scripts/d_in_planner.py,
+"""Experiment G3 -- MP3D planner child (seen2scene env; protocol G3-v1): EXACTLY the EXP7 OURS child (cvpr_results/fig/experiments/mp3d_uav/scripts/d_in_planner.py,
 imported read-only) with the m_combine hooks installed BEFORE d_policy.install. env G3_MODE: raw | depth -> the t06 Planner's K is set to
 1 after construction (noise map 0 = key exp5-V2|task0cl|<tag>|t<t_r>|k0); the hooks draw maps 0..3 (= EXP7 OURS maps), combine the 4 decoded
 samples into one map and give it to D1 as its only sample; off -> hooks identities, K = 4 (regression only: must reproduce EXP7 OURS)."""
@@ -8,7 +8,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 X = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(HERE))))          # experiments/
-sys.path.insert(0, os.path.join(X, "cvpr_results", "exp7", "scripts"))
+sys.path.insert(0, os.path.join(X, "cvpr_results", "fig", "experiments", "mp3d_uav", "scripts"))
 import d_in_planner as DIP  # noqa: E402  (frozen EXP7 child; __main__ not executed)
 
 sys.path.insert(0, HERE)

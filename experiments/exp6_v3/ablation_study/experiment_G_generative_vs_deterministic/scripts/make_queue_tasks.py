@@ -1,5 +1,5 @@
 """Experiment G -- writes task files for the shared exclusive-GPU queue (work_dirs/cvpr_results/gpu_queue/pending/expG_*.sh; one task =
-one bash script run by experiments/cvpr_results/scripts/gpu_queue_worker.sh on one GPU; tasks are taken in name order).
+one bash script run by experiments/cvpr_results/fig/scripts/gpu_queue_worker.sh on one GPU; tasks are taken in name order).
   smoke      expG_a_*  closed-loop smokes (G1R regression vs V3-T0-K1D2, G0, D0 with a given checkpoint) + one fixed-state test
   fixed      expG_c_*  fixed-state workers (g_fixed.py over confirm then explore; trajectories claimed with O_EXCL, any number of workers)
   closed     expG_d_*  one task per D0 / G0 episode (All-14 x 5 official starts, 100 moves, official replay), dunnottar first
@@ -15,7 +15,7 @@ R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 GD = os.path.join(R, "experiments/exp6_v3/ablation_study/experiment_G_generative_vs_deterministic")
 Q = os.path.join(R, "work_dirs/cvpr_results/gpu_queue")
 D0_FINAL = os.path.join(R, "work_dirs/exp6_v3/experiment_G/d0/checkpoints/final.pt")
-sys.path.insert(0, os.path.join(R, "experiments/cvpr_results/scripts"))
+sys.path.insert(0, os.path.join(R, "experiments/cvpr_results/fig/scripts"))
 SCENE_ORDER = ["dunnottar", "colosseum", "bannerman", "pantheon", "redeemer", "liberty", "pisa", "fushimi", "alhambra", "neuschwanstein",
                "eiffel", "bridge", "barts", "sestino_museum"]        # = cvpr_lib.SCENE_ORDER (frozen)
 

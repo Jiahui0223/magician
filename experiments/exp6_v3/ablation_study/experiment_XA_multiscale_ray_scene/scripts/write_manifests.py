@@ -45,7 +45,7 @@ files = sorted(glob.glob(f"{R}/seen2scene/v3/xa/*.py") + glob.glob(f"{R}/seen2sc
 git = {"head": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=R).decode().strip(), "status": subprocess.check_output(["git", "status", "--short"], cwd=R).decode().splitlines()[:40]}
 dump("code_hashes.json", {"time": time.strftime("%F %T"), "git": git, "files": {rel(p): sha(p) for p in files if os.path.isfile(p)}})
 import yaml  # noqa: E402
-reg = yaml.safe_load(open(f"{R}/experiments/cvpr_results/table1/SCENE_REGISTRY.yaml"))["scenes"]
+reg = yaml.safe_load(open(f"{R}/experiments/cvpr_results/fig/experiments/closed_loop/SCENE_REGISTRY.yaml"))["scenes"]
 items = reg.items() if isinstance(reg, dict) else [(s["local_id"], s) for s in reg]
 split = {k: str(v["split"]).lower() for k, v in items if (v.get("runnable") or {}).get("overall")}
 g = {"Train-6": sorted(s for s in split if split[s].startswith("train")), "Dev-5": sorted(s for s in split if split[s].startswith("dev")), "Test-3": sorted(s for s in split if split[s].startswith("test"))}
@@ -64,7 +64,7 @@ for p in eps:
 t1in = f"{R}/work_dirs/exp6_v3/eval/closed_loop/indoor/T1/V2M"
 dump("checkpoints.json", {"T1_40K": {"path": "work_dirs/exp6_v3/task1_xattn/checkpoints/final.pt", "sha256": sha(f"{R}/work_dirs/exp6_v3/task1_xattn/checkpoints/final.pt")},
                           "baseline_T1_D1_outdoor": {"records": rel(tb), "episodes": len(eps), "sha256_of_official_curves": h.hexdigest()},
-                          "table1_csv_sha256": sha(f"{R}/experiments/cvpr_results/table1/TABLE1_FULL.csv"),
+                          "table1_csv_sha256": sha(f"{R}/experiments/cvpr_results/fig/experiments/closed_loop/TABLE1_FULL.csv"),
                           "baseline_T1_H0_indoor": {x: sha(f"{t1in}/{x}/episode.json") for x in ("Z6MFQCViBuw_L0_S6", "Z6MFQCViBuw_L0_S17", "oLBMNvg9in8_L1_S36", "oLBMNvg9in8_L1_S78", "QUCTc6BB5sX_L1_S34", "QUCTc6BB5sX_L1_S135")},
                           "T1_common_init_sha256": "6a9d6071a22564c362177bcd2fac0ea8652fe83f3e60de655f299eed0363b513"})
 print("manifests written", sorted(os.listdir(M)))

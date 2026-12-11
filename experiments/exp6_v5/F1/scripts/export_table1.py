@@ -21,7 +21,7 @@ def main():
     sel = S["official"]["selection"]["selected"]
     ext = S["official"]["groups"]["extended"]["models"]
     parent_sha = "343f41ab8d566c52007c881b5f32375c3253dd8f1c7a0d8a906d412a165e4516"
-    t1 = yaml.safe_load(open(os.path.join(R, "experiments", "cvpr_results", "table1", "MODEL_REGISTRY.yaml")))
+    t1 = yaml.safe_load(open(os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop", "MODEL_REGISTRY.yaml")))
     t1_ids = {m["id"] for m in t1["models"]}
     out = {"generated_by": "experiments/exp6_v5/F1/scripts/export_table1.py", "protocol": "experiments/exp6_v5/F1/PROTOCOL.md (f1-v1)",
            "selection_rule": S["official"]["selection"]["rule"], "entries": []}

@@ -14,15 +14,15 @@ SHA=$(sha256sum $E | cut -d' ' -f1)
 /bsuscratch/jiahuizhang/envs/seen2scene/bin/python - "$MID" "$SHA" <<'PY'
 import sys, re
 mid, sha = sys.argv[1], sys.argv[2]
-p = "experiments/cvpr_results/table1/MODEL_REGISTRY.yaml"; s = open(p).read()
+p = "experiments/cvpr_results/fig/experiments/closed_loop/MODEL_REGISTRY.yaml"; s = open(p).read()
 i = s.index(f"  - id: {mid}\n"); j = s.index("  - id:", i + 5) if "  - id:" in s[i + 5:] else len(s)
 blk = s[i:j].replace("status: PENDING_CHECKPOINT", "status: READY").replace("sha256: null", f"sha256: {sha}")
 s = s[:i] + blk + s[j:]
 open(p, "w").write(s)
 import yaml; d = yaml.safe_load(open(p)); m = next(x for x in d["models"] if x["id"] == mid); print(mid, m["status"], m["sha256"][:12])
 PY
-J=experiments/cvpr_results/table1/configs/jobs_y$((STEP/1000))k_dev.txt
+J=experiments/cvpr_results/fig/experiments/closed_loop/configs/jobs_y$((STEP/1000))k_dev.txt
 ( for k in 0 1 2 3 4; do for s in barts colosseum eiffel pantheon sestino_museum; do echo "$MID:$s:$k"; done; done ) > $J
 echo "{\"ts\": \"$(date -u +%FT%TZ)\", \"track\": \"Y\", \"event\": \"milestone_registered\", \"model\": \"$MID\", \"ema\": \"$E\", \"sha256\": \"$SHA\", \"jobfile\": \"$J\", \"workers_per_gpu\": $NW}" >> $EV
-timeout 60 ssh -o BatchMode=yes gpu114 "cd $R && for g in 0 1 2 3; do for w in \$(seq $NW); do setsid nohup bash experiments/cvpr_results/table1/scripts/t1_queue.sh \$g $J > /dev/null 2>&1 < /dev/null & sleep 1; done; done; echo started" 2>&1 | grep -v "WARN\|vulner\|upgrad"
+timeout 60 ssh -o BatchMode=yes gpu114 "cd $R && for g in 0 1 2 3; do for w in \$(seq $NW); do setsid nohup bash experiments/cvpr_results/fig/experiments/closed_loop/scripts/t1_queue.sh \$g $J > /dev/null 2>&1 < /dev/null & sleep 1; done; done; echo started" 2>&1 | grep -v "WARN\|vulner\|upgrad"
 echo "{\"ts\": \"$(date -u +%FT%TZ)\", \"track\": \"Y\", \"event\": \"eval_workers_started\", \"model\": \"$MID\", \"host\": \"gpu114\", \"workers\": $((4*NW))}" >> $EV

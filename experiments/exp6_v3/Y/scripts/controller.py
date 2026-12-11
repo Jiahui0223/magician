@@ -197,7 +197,7 @@ def track_d():
         if restarts < int(ctl.get("max_restarts", 2)):
             for g in ctl.get("gpus", [0, 1, 2, 3]):
                 for _ in range(int(ctl.get("workers", 2))):
-                    subprocess.Popen(["setsid", "nohup", "bash", os.path.join(R, "experiments", "cvpr_results", "table1", "scripts", "t1_queue.sh"), str(g), os.path.join(R, jf)],
+                    subprocess.Popen(["setsid", "nohup", "bash", os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop", "scripts", "t1_queue.sh"), str(g), os.path.join(R, jf)],
                                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL, cwd=R)
             st["restarts"] = restarts + 1
             event(DW, "D", "auto_restart_workers", remaining=remaining, attempt=restarts + 1)
@@ -205,7 +205,7 @@ def track_d():
     st.update({"run_id": "D_20261104", "track": "D", "phase": phase, "hostname": os.uname()[1].split(".")[0], "job_id": ctl.get("job_id", "3443137 (gpu115)"),
                "model_sha256": "639c9d3ae3f3c069dc0399dc4cdd44102be2bf20e70d666a6a529c6affc62bdb", "last_heartbeat_utc": now(), "counts": cnt,
                "failures": fails, "gave_up": gave, "workers_alive_this_node": len(alive), "jobfile": jf, "jobs_remaining": remaining,
-               "resume_command": f"bash experiments/cvpr_results/table1/scripts/t1_queue.sh <GPU> {jf}"})
+               "resume_command": f"bash experiments/cvpr_results/fig/experiments/closed_loop/scripts/t1_queue.sh <GPU> {jf}"})
     jwrite(os.path.join(DW, "STATUS.json"), st)
     md = [f"# STATUS — EXP6 V3 ablation D（{now()}，controller 自动更新）", "",
           f"- **阶段**：{phase}",

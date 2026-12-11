@@ -6,7 +6,7 @@ import yaml
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 W = os.path.join(R, "work_dirs", "exp6_v3", "ablation_study", "experiment_XB_bottleneck_audit", "states", "xb_b3")
 OUT = os.path.join(R, "experiments", "exp6_v3", "ablation_study", "experiment_XB_bottleneck_audit", "results", "B3_strata"); os.makedirs(OUT, exist_ok=True)
-SPLIT = {s["local_id"]: s["split"] for s in yaml.safe_load(open(os.path.join(R, "experiments", "cvpr_results", "table1", "SCENE_REGISTRY.yaml")))["scenes"]}
+SPLIT = {s["local_id"]: s["split"] for s in yaml.safe_load(open(os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop", "SCENE_REGISTRY.yaml")))["scenes"]}
 LAB = {"depth": ["[0,2)", "[2,5)", "[5,10)", "[10,25)", "[25,45)", "[45,70)"], "nseg": ["1", "2", ">=3"], "boundary": ["[0,.1)", "[.1,.3)", "[.3,1]"], "lu": ["[0,.1)", "[.1,.3)", "[.3,1]"]}
 MODELS = ("T1@none", "XA_SR@none", "XA_MI@none")
 def dom_of(r):

@@ -15,7 +15,7 @@ import sys
 import numpy as np
 
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
-sys.path.insert(0, os.path.join(R, "experiments/cvpr_results/scripts"))
+sys.path.insert(0, os.path.join(R, "experiments/cvpr_results/fig/scripts"))
 import cvpr_lib as L  # noqa: E402
 
 GD = os.path.join(R, "experiments/exp6_v3/ablation_study/experiment_G_generative_vs_deterministic")

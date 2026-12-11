@@ -1,7 +1,7 @@
 """Experiment U -- planner-side policy switch (seen2scene env, planner process only). Protocol U-v1 = configs/u_config.yaml.
 
 Nothing frozen is edited. The FROZEN d_policy.py (protocol D-v1) is imported read-only and installed unchanged, exactly as the
-CVPR Table 3 one-step rows do (cvpr_results/scripts/table3/kd_policy.py):
+CVPR Table 3 one-step rows do (cvpr_results/fig/scripts/table3/kd_policy.py):
   1. d_policy.lookahead is replaced by a depth-1 function that returns the one-step score s_one unchanged and predicts NO
      second-layer view (same as kd_policy._lookahead_depth1) -> after d_policy's wrapper, out["distp1"] = C1 score
      = mean_k of the per-sample h_policy.value_cov sum (lambda 0) = the score of the archived V3-T0-K4D1 rows.

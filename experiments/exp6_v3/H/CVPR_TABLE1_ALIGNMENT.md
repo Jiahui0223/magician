@@ -1,6 +1,6 @@
 # CVPR_TABLE1_ALIGNMENT — H 如何接入 CVPR Table 1
 
-1. **注册**：`experiments/cvpr_results/table1/MODEL_REGISTRY.yaml` 新增 V3-H1 / V3-H2 / V3-H3（role h）。
+1. **注册**：`experiments/cvpr_results/fig/experiments/closed_loop/MODEL_REGISTRY.yaml` 新增 V3-H1 / V3-H2 / V3-H3（role h）。
    - H0 是原 V3 行的**别名**，没有重复登记，也没有重新计算数值。
    - 每条注册都包含：checkpoint sha（与 V3 行相同）、策略代码 / 冻结配置的路径，以及推理设置（b2：D100 输入 / S10 评分，R10，K4，Euler10）。
 2. **运行**：由 Table 1 自己的队列 `scripts/t1_queue.sh` 运行。

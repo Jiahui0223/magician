@@ -18,7 +18,7 @@ import numpy as np
 
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 E = os.path.join(R, "work_dirs", "cvpr_results", "table1", "episodes")
-C = os.path.join(R, "experiments", "cvpr_results", "table1", "configs")
+C = os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop", "configs")
 DEV = ["barts", "colosseum", "eiffel", "pantheon", "sestino_museum"]
 TRAIN = ["bannerman", "dunnottar", "fushimi", "liberty", "pisa", "redeemer"]
 TEST = ["alhambra", "bridge", "neuschwanstein"]
@@ -72,7 +72,7 @@ def main():
     if a.dry:
         return
     json.dump(sel, open(os.path.join(R, "work_dirs", "exp6_v3", "overnight", "SELECTION.json"), "w"), indent=1)
-    reg = os.path.join(R, "experiments", "cvpr_results", "table1", "MODEL_REGISTRY.yaml")
+    reg = os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop", "MODEL_REGISTRY.yaml")
     s = open(reg).read()
     if "  - id: V3-YBEST-H3\n" not in s:
         ent = f'''  - id: V3-YBEST-H3
@@ -92,7 +92,7 @@ def main():
         i = s.index(c)
         s = s[:i].rstrip("\n") + "\n" + ent + "\n" + c + s[i + len(c):]
         open(reg, "w").write(s)
-        q = os.path.join(R, "experiments", "cvpr_results", "table1", "scripts", "t1_queue.sh")
+        q = os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop", "scripts", "t1_queue.sh")
         t = open(q).read()
         anchor = '    *) echo "unknown model $m"; return 2 ;;'
         t = t.replace(anchor, f'    V3-YBEST-H3) $MG $X/exp6_v3/H/scripts/sim_out_h.py --v3-ckpt $R/{os.path.relpath(ema, R)} --policy h3 --group V2M --scene $s --start $k --root $root ;;\n' + anchor)

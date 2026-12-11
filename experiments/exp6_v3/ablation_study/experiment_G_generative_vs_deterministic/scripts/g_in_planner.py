@@ -1,5 +1,5 @@
 """Experiment G2 item 5 -- MP3D planner child (seen2scene env; protocol G2-v1 section 5): EXACTLY the EXP7 OURS child
-(experiments/cvpr_results/exp7/scripts/d_in_planner.py, imported read-only: t23_v2_in_planner under p1_full b2 + planner_v3 + frozen D-v1
+(experiments/cvpr_results/fig/experiments/mp3d_uav/scripts/d_in_planner.py, imported read-only: t23_v2_in_planner under p1_full b2 + planner_v3 + frozen D-v1
 d_policy d1 with the EXP7 MP3D config, once-per-record capture) plus two switches set by sim_in_g.py:
   G_K     1 -> the t06 Planner's K (4 for V2K4) is set to 1 after construction: one noise map, key exp5-V2|task0cl|<tag>|t<t_r>|k0
           (= map 0 of the K = 4 set); 4 -> unchanged (regression only: must reproduce EXP7 OURS)
@@ -11,7 +11,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 X = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(HERE))))          # experiments/
-sys.path.insert(0, os.path.join(X, "cvpr_results", "exp7", "scripts"))
+sys.path.insert(0, os.path.join(X, "cvpr_results", "fig", "experiments", "mp3d_uav", "scripts"))
 import d_in_planner as DIP  # noqa: E402  (frozen EXP7 child; its __main__ is not executed)
 
 sys.path.insert(0, HERE)

@@ -1,5 +1,5 @@
 """Experiment G -- Macarons++ closed loop (magician env; protocol G-v1): task2 t24_out_sim.py unchanged (frozen M protocol), planner
-child g_out_planner.py. Same structure as cvpr_results/scripts/table3/sim_out_kd.py with K = 1, depth 2 (the frozen D-v1 d1 config
+child g_out_planner.py. Same structure as cvpr_results/fig/scripts/table3/sim_out_kd.py with K = 1, depth 2 (the frozen D-v1 d1 config
 file) fixed -- the Table 3 K = 1 path of V3-T0-K1D2 -- and one extra switch --g-mode flow|g0|d0.
 Usage: python sim_out_g.py --v3-ckpt PATH --g-mode flow|g0|d0 --group V2M --scene S --start K [--moves N] --root DIR"""
 import os

@@ -66,7 +66,7 @@ find experiments -maxdepth 5 -iname '*cvpr*' -o -iname '*table1*'
 find work_dirs -maxdepth 5 \( -iname '*v3*' -o -iname '*ema*' \) | head -100
 ```
 
-审阅：仓库 `plan.md`、`experiments/exp6_v3/` 下已有协议与训练入口、`ablation_study/experiment_A*/B*/C*` 目录、`experiments/exp6_v3/H/` 评分与 G3 入口、`experiments/cvpr_results/table1/`（真实路径若不同则以实际为准）及其 registry/validator/evaluator。现有历史 `FINAL_REPORT(6).md`、`TRAINING_COMPARISON.md` 可作事实参考，不能替代实际代码核验。
+审阅：仓库 `plan.md`、`experiments/exp6_v3/` 下已有协议与训练入口、`ablation_study/experiment_A*/B*/C*` 目录、`experiments/exp6_v3/H/` 评分与 G3 入口、`experiments/cvpr_results/fig/experiments/closed_loop/`（真实路径若不同则以实际为准）及其 registry/validator/evaluator。现有历史 `FINAL_REPORT(6).md`、`TRAINING_COMPARISON.md` 可作事实参考，不能替代实际代码核验。
 
 ### 1.2 锁定父 checkpoint 与训练可恢复状态
 
@@ -300,7 +300,7 @@ nvidia-smi --query-gpu=uuid,memory.used,memory.total,utilization.gpu,temperature
 
 ### 6.2 完整官方 Table 1 对齐
 
-实际 `cvpr_results/table1` 真实路径按审计确认。注册新行建议（精确 ID 以现有 schema 定）:
+实际 `cvpr_results/fig/experiments/closed_loop` 真实路径按审计确认。注册新行建议（精确 ID 以现有 schema 定）:
 
 ```text
 V3-Y45K-H0

@@ -1,5 +1,5 @@
 """Experiment G3 -- MP3D closed loop (magician env; protocol G3-v1): task2 t23_in_sim.py unchanged, child = g3_in_planner.py
-(the EXP7 OURS child + the m_combine hooks). Same construction as experiments/cvpr_results/exp7/scripts/sim_in_d.py; the EXP7 D config
+(the EXP7 OURS child + the m_combine hooks). Same construction as experiments/cvpr_results/fig/experiments/mp3d_uav/scripts/sim_in_d.py; the EXP7 D config
 (configs/d_config_mp3d.yaml) and pose tables are used unchanged.
 Usage: python sim_in_g.py --v3-ckpt PATH --g3-mode off|raw|depth --scan S --level L --start K --group V2M --out DIR [--moves N]"""
 import json
@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.join(X, "exp5_future_view", "task2", "scripts"))
 import t23_in_sim as T23  # noqa: E402
 
 S, C, S2E = T23.S, T23.C, T23.S2E
-D_CONFIG = os.path.join(X, "cvpr_results", "exp7", "configs", "d_config_mp3d.yaml")
+D_CONFIG = os.path.join(X, "cvpr_results", "fig", "experiments", "mp3d_uav", "configs", "d_config_mp3d.yaml")
 
 
 def child(group, key, tag, od, cfg):

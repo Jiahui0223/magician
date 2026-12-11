@@ -197,4 +197,4 @@ D-v2 以新模型 `V3-DV2-KSV` 登记进 CVPR Table 1，70 条全部通过 Table
 - `figures/`：固定状态、闭环曲线、逐 episode 差值、轨迹。
 - `logs/`：`EVENTS.md`（按时间的事实记录）、运行日志、诊断输出。
 - `scripts/`：`dv2.py`（实现）、`dv2_fixed.py`、`e3_planner.py` / `e3_sim.py` / `e3_queue.sh`、汇总与作图脚本。
-- 闭环原始输出在 `work_dirs/exp6_v3/ablation_study/experiment_E_stability_plateau/E3_dv2_closed_loop/`（不入库）；All-14 的规范记录在 `work_dirs/cvpr_results/table1/episodes/V3-DV2-KSV/`，汇总表在 `experiments/cvpr_results/table1/`。
+- 闭环原始输出在 `work_dirs/exp6_v3/ablation_study/experiment_E_stability_plateau/E3_dv2_closed_loop/`（不入库）；All-14 的规范记录在 `work_dirs/cvpr_results/table1/episodes/V3-DV2-KSV/`，汇总表在 `experiments/cvpr_results/fig/experiments/closed_loop/`。

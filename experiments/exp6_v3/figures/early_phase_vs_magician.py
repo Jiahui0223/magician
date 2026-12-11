@@ -11,7 +11,7 @@ from matplotlib.lines import Line2D
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 TB = os.path.join(R, "work_dirs", "cvpr_results", "table1", "episodes")
 OUT = os.path.join(R, "experiments", "exp6_v3", "figures")
-reg = yaml.safe_load(open(os.path.join(R, "experiments", "cvpr_results", "table1", "SCENE_REGISTRY.yaml")))["scenes"]
+reg = yaml.safe_load(open(os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "closed_loop", "SCENE_REGISTRY.yaml")))["scenes"]
 NAME = {s["local_id"]: s["official_name"] for s in reg}
 SPLIT = {s["local_id"]: s["split"] for s in reg}
 PAPER = {s["local_id"]: s["magician_paper"] for s in reg}

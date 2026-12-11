@@ -5,7 +5,23 @@
 ## 约定
 
 **目录**
-- `experiments/` 下只有实验文件夹：`exp_vis`、`exp1_infra` 到 `exp8_joint_semvoxflow`（2026-10-03 重新编号，见下面的第二张对照表），**不建 task 文件夹**。
+- 【2026-11-18 整理，现行规则】`experiments/` 下只保留带编号的实验文件夹和 `cvpr_results/`，外加三份索引：本 README、`MODEL_VERSIONS.md`、`CHECKPOINTS.md`（由 `checkpoint_registry.py` 生成）。
+  - 不带编号的实验已按所用模型并入编号实验，代码与文档里的路径引用已同步修改：
+
+    | 原目录 | 现位置 | 归属依据 |
+    |---|---|---|
+    | `exp_camera_pose` | `exp6_v2/camera_pose/` | 模型 B2、E2-D100，另加 V4、V5 |
+    | `exp_density_ab` | `exp6_v2/density_ab/` | B2、E2-S10、E2-D100 |
+    | `exp_temporal_refresh` | `exp6_v2/temporal_refresh/` | B2、E2-D100 |
+    | `exp_model_diagnostics` | `exp6_v2/model_diagnostics/` | 它提出的两组 A/B 就是上面两个实验 |
+    | `exp_unified_outdoor` | `exp6_v4/unified_outdoor/` | 暂停在 V4-S10 第 38000 步 |
+    | `exp_overnight_queue` | `exp6_v4/unified_outdoor/overnight_queue_20261103/` | 含 unified outdoor 的重启说明 |
+    | `exp_vis` | `exp2_baseline/vis/` | 当初插在 exp2 的 task5 与 task6 之间 |
+
+  - `exp4_consistency`、`exp6_semantics`、`exp7_final_eval`、`exp8_joint_semvoxflow` 是 9 月 26 日计划时建的空占位目录，从未使用，已移到 `work_dirs/archive/experiments_cleanup_20261118/`，下文旧表格中的这几行只作历史记录。
+  - 当前论文主模型是 **V3-T0**（`exp6_v3/task0_vae`，40k EMA）加 D1 规划器，不是 V3.1。
+  - `work_dirs/` 里同名的数据目录（如 `work_dirs/exp_camera_pose`）未改动。
+- 【历史】`experiments/` 下只有实验文件夹：`exp_vis`、`exp1_infra` 到 `exp8_joint_semvoxflow`（2026-10-03 重新编号，见下面的第二张对照表），**不建 task 文件夹**。
 - 【2026-10-08】在 exp3 和 exp4 之间插入 `exp3b_macaronspp_transfer`（EXP3b — MACARONS++ Transfer Baseline），其余编号不变（见第三张对照表）。
 - 【2026-10-03】例外：EXP3 下按算法版本分子目录（`pre_vhd/`、`vhd_v1/`、`vhd_v1_1/`、`vhd_v2/` …）；VHD 的新版本不再占用新的 EXP 编号。
 
@@ -500,7 +516,7 @@
 
 ## exp_vis（EXP_VIS）：世界假设可视化（插在 exp2-task5 和 task6 之间，设计见根目录 `vis.md`、`vis_step_experiment.md`）
 
-目的：同一个部分观测下，S0-F 的 K 个世界的差异是表面抖动还是结构不同的假设；这些差异会不会改变候选相机的评分和 Top-1。只做定性检查，不训练、不加模块，不改 EXP2 的代码路径。代码在 `experiments/exp_vis/`，输出在 `work_dirs/vis/`。
+目的：同一个部分观测下，S0-F 的 K 个世界的差异是表面抖动还是结构不同的假设；这些差异会不会改变候选相机的评分和 Top-1。只做定性检查，不训练、不加模块，不改 EXP2 的代码路径。代码在 `experiments/exp2_baseline/vis/`，输出在 `work_dirs/vis/`。
 
 【编号和目录调整，2026-09-29，你的决定】
 
@@ -512,7 +528,7 @@
 | （新）尺度变体 | task1-B2 | `work_dirs/vis/vis_xworld/macaronspp_scale/` |
 | – | task2 `vis_step`（采样轨迹，新） | `work_dirs/vis/vis_step/` |
 
-代码：task1 的脚本在 `experiments/exp_vis/vis_xworld/`（`run_vis1.py` 改名为 `run_xworld.py`），task2 在 `experiments/exp_vis/vis_step/`，共用 `experiments/exp_vis/vis_common.py`。
+代码：task1 的脚本在 `experiments/exp2_baseline/vis/vis_xworld/`（`run_vis1.py` 改名为 `run_xworld.py`），task2 在 `experiments/exp2_baseline/vis/vis_step/`，共用 `experiments/exp2_baseline/vis/vis_common.py`。
 
 ### task1 vis_xworld：同一观测、不同种子的多世界对比（原 VIS1）
 
@@ -526,11 +542,11 @@
 - GT 只作参考，不参与任何场景选择、候选选择或分歧定义。
 - **完成标准**：vis.md §5，外加与 S2 日志的核对全部相等，以及新进程重跑一个场景结果完全相同。
 - **预警判读**（只用于判读，不是停止条件）：结构占比 < 0.2 的场景 ≥ 3/4 → 预警 1；4 个场景的高分歧视角的分歧都 < 0.05 → 预警 2；出现 ≥2 个不同 Top-1 或两两 Top-5 重合 < 0.6 → 预警 3（只记录为证据，不据此说 VHD 有效）。
-- 【结果，2026-09-29】与 S2/S1 日志的核对 4/4 全部相等，新进程重跑逐位相同。结构占比 0.68–0.87（纯抖动 ≤ 0.02），预警 1、2 未触发；2/4 个场景的 Top-1 改变（其中既有小 gap 的重排，也有离群世界造成的大 gap 偏好），预警 3 触发。详见 `experiments/exp_vis/results.md`。
+- 【结果，2026-09-29】与 S2/S1 日志的核对 4/4 全部相等，新进程重跑逐位相同。结构占比 0.68–0.87（纯抖动 ≤ 0.02），预警 1、2 未触发；2/4 个场景的 Top-1 改变（其中既有小 gap 的重排，也有离群世界造成的大 gap 偏好），预警 3 触发。详见 `experiments/exp2_baseline/vis/results.md`。
 - 【你的决定，2026-09-30】A3 的主结果正式使用 view_low_seen（≥20% 光线在至少一个世界里命中表面，其中分歧最低者）；预先登记的"20% 光线进入 patch"规则在 4 个场景都选出了退化视角，保留为退化诊断。
 
 #### task1-B MACARONS++（原 VIS1-B；2026-09-30 复述后定稿）
-- **原则**【你的要求】：只做适配器扩展。MACARONS++ 的坐标、尺度、patch、相机和观测，都在 `experiments/exp_vis/vis_xworld/macaronspp/` 下通过独立的适配器转换成 task1-A 已有的数据接口。
+- **原则**【你的要求】：只做适配器扩展。MACARONS++ 的坐标、尺度、patch、相机和观测，都在 `experiments/exp2_baseline/vis/vis_xworld/macaronspp/` 下通过独立的适配器转换成 task1-A 已有的数据接口。
   - 不修改：`seen2scene/active/world_model.py`、EXP2 规划器、`nbv_run`、冻结的候选打分、光线投射和 world seeding，以及 3D-FRONT Dataset 的行为。如果非改不可，先停下来汇报。
   - 画图代码只允许把写死的 front3d 路径改成显式参数，front3d 的默认行为必须保留。
 - **回归门槛**：
@@ -565,7 +581,7 @@
   - 合格 patch：至少 67 个合法位姿有有效命中（3 个观测 + 64 个候选）；其中选非地面表面面积（高于地面层 0.20 以上）最大的一个。
   - 观测和候选：合格位姿按网格序号排序，种子 [2027, 场景名哈希] 打乱，前 3 个为观测，后 64 个为候选。
   - full-scan reference：该 patch 全部合格位姿融合而成；GT 为原始网格裁剪（只用于显示）。
-- 【结果，2026-09-30】3 个场景推理成功，硬性检查和新进程复现全部通过。观测复现 84–99%；补全带明显的 3D-FRONT 先验：sestino、barts 的 8 个世界都在底部铺满地面，pantheon 的柱子被补成开放墙角。结构占比 0.44–0.63。3 个场景的 Top-1 都一致，原因主要是候选离 patch 远、G_cov 由可见范围决定，按预警 4 只记为域偏移。A3 的 20% 门槛只有 3/1/3 个候选满足，barts 的主结果与 view_high_seen 是同一个候选。详见 `experiments/exp_vis/results.md`。
+- 【结果，2026-09-30】3 个场景推理成功，硬性检查和新进程复现全部通过。观测复现 84–99%；补全带明显的 3D-FRONT 先验：sestino、barts 的 8 个世界都在底部铺满地面，pantheon 的柱子被补成开放墙角。结构占比 0.44–0.63。3 个场景的 Top-1 都一致，原因主要是候选离 patch 远、G_cov 由可见范围决定，按预警 4 只记为域偏移。A3 的 20% 门槛只有 3/1/3 个候选满足，barts 的主结果与 view_high_seen 是同一个候选。详见 `experiments/exp2_baseline/vis/results.md`。
 
 - 【定位，2026-09-30 你的决定】task1-B（k=1）保留为**原始运行时尺度、不做任何缩放**的跨域基线，结果全部保留，不覆盖，用来说明直接迁移时的尺度局限。
 
@@ -591,7 +607,7 @@
   - 未观测区域中各世界与 GT（原始网格裁剪）的表面精度和召回（仅参考）。
 - **完成后先汇报，不继续改模型。**
 - 【eiffel，2026-09-30 你的决定】按建议执行：k=1 在固定位置只有 8 个合格视角（需要 67），记为原始尺度下输入无效；3 个观测和 64 个候选改在 k=2 的框上按 R2–R4、R9 抽取（同一个种子），k=3 复用；单独出一张与 `compare_k3.png` 布局相同的横排图（每行一个 k）。
-- 【结果，2026-09-30】3 个场景的 k=2、3 全部跑完，硬性检查、k=1 等价检查和新进程复现都通过。增大 k 后观测变连续（每像素约 1 个体素），结构占比从 0.44–0.63 升到 0.72–0.88，6 组中 5 组出现不同的 Top-1，A3 的 20% 门槛恢复正常；但与 GT 的一致程度没有系统性变好。eiffel 在 k=1 只有 8 个合格视角（需要 67），按规则停止；按你的决定补跑了 k=2、3（观测和候选在 k=2 抽取），k=3 时 4 个世界的 Top-1 分成 2 比 2。详见 `experiments/exp_vis/results.md`。
+- 【结果，2026-09-30】3 个场景的 k=2、3 全部跑完，硬性检查、k=1 等价检查和新进程复现都通过。增大 k 后观测变连续（每像素约 1 个体素），结构占比从 0.44–0.63 升到 0.72–0.88，6 组中 5 组出现不同的 Top-1，A3 的 20% 门槛恢复正常；但与 GT 的一致程度没有系统性变好。eiffel 在 k=1 只有 8 个合格视角（需要 67），按规则停止；按你的决定补跑了 k=2、3（观测和候选在 k=2 抽取），k=3 时 4 个世界的 Top-1 分成 2 比 2。详见 `experiments/exp2_baseline/vis/results.md`。
 
 ### task2 vis_step：采样轨迹（新；2026-09-29 复述后定稿）
 - **目的**：说明同一个种子的 50 步采样只是一条生成轨迹上的中间状态，多个世界假设来自不同的初始噪声（种子）。
@@ -622,7 +638,7 @@
   - 预测在第 13–18 步（σ ≈ 0.76–0.65）进入 D < 0.1；中间状态在 σ ≥ 0.59 时解码后只有一块地面。
   - 不同种子从第 1 步起就已分开：每个种子第 1 步的预测已更接近自己的最终世界。
   - 同种子 S10↔S50 的平均差异是不同种子的 0.39–0.58 倍，个别种子达到不同种子之间的水平。
-  - 详见 `experiments/exp_vis/results.md`。
+  - 详见 `experiments/exp2_baseline/vis/results.md`。
 
 ### task3 vis_stepcov：采样步数的影响随覆盖率如何变化（新；2026-09-29 复述后定稿，含你的调整）
 - **目的**：在不同覆盖率下，同一个观测、同一个种子，只把采样步数从 10 换成 50，看世界、候选排序和 Top-1 变多少，以及这种变化相对于换种子有多大。exp2-task4 选 S=10 时只在 p=0.1 上验证过，而 NBV 主要工作在更低的覆盖率。
@@ -664,12 +680,12 @@
   - (c) L1 在 S=10 下的 G_cov = task1 保存的值；
   - (d) 每一行的灰色证据逐点相同；
   - (e) 哈希可复现，新进程重跑逐位相同。
-- **目录**：代码在 `experiments/exp_vis/vis_stepcov/`，输出在 `work_dirs/vis/vis_stepcov/`。S2 继续暂停。
+- **目录**：代码在 `experiments/exp2_baseline/vis/vis_stepcov/`，输出在 `work_dirs/vis/vis_stepcov/`。S2 继续暂停。
 - 【结果，2026-09-30】全部硬性检查通过。
   - 同种子 S10↔S50 的世界分歧在各覆盖率下都约为 0.2，step/seed 比值从 0.41 降到 0.34。
   - 候选排序相关 0.91–0.96，同种子 Top-1 一致率 0.77–0.90，S10 决策的损失 0.03–0.08；换种子分别是 0.75–0.88、0.50–0.68、0.13–0.19。
   - 低覆盖率下 S=10 没有明显变差，只有排序相关略低（0.91）。
-  - 详见 `experiments/exp_vis/results.md`。
+  - 详见 `experiments/exp2_baseline/vis/results.md`。
 
 ---
 
@@ -1067,7 +1083,7 @@ exp4-task4 的相关性只是单步指标，论文需要闭环的结果。Random
 |---|---|---|---|---|---|
 | exp1_infra | 1–7 | **完成 (done)**：patch 已对齐并冻结，工作点 N=64、T=10 已冻结 | – | 2026-09-27 | `exp1_infra/exp1.md`，`exp1_infra/results.md` |
 | exp2_baseline | 1–7 | **完成 (done，2026-10-01，PASS)**：task1–7 全部通过；默认配置 S0-F + S=10 + 确定性 world seeding 冻结；规划器主表已定 | – | 2026-10-01 | `exp2_baseline/exp2.md`，`exp2_baseline/results.md` |
-| exp_vis（EXP_VIS） | task1 vis_xworld（A、B、B2）、task2 vis_step、task3 vis_stepcov | task1-A、task1-B、task1-B2（含 eiffel k=2、3）、task2、task3 完成；**等你决定是否做单视角的低观测档**（S2 已恢复并完成） | task1-B2 | 2026-09-30 | `experiments/exp_vis/results.md` |
+| exp_vis（EXP_VIS） | task1 vis_xworld（A、B、B2）、task2 vis_step、task3 vis_stepcov | task1-A、task1-B、task1-B2（含 eiffel k=2、3）、task2、task3 完成；**等你决定是否做单视角的低观测档**（S2 已恢复并完成） | task1-B2 | 2026-09-30 | `experiments/exp2_baseline/vis/results.md` |
 | exp3_geometry_vhd | T1–T5 | **完成 (done)**：T1–T4 PASS；T5 中 VHD-v1.1 显著差于 S2（−0.183），与 Random 相当；2026-10-08 你的决定：VHD 降为分析项，主线转向 S2；`exp3.md` 待写 | – | 2026-10-08 | `exp3_geometry_vhd/vhd_v1_1/results.md` |
 | exp3b_macaronspp_transfer | T1–T7 | preregistration v1.1 全部冻结；**T1 PASS**（P1 分层对等、干净 worktree `9521d69`、共享观测采样）；**T2 ✅ PASS after preregistered repair**（as-run FAIL 保留；T2-repair-v1.2 R3 PASS）；**R4 limitation gate = FAIL（永久保留；max \|Δcov_10\| 0.0032 > 0.0011）**；R4-b 光线翻转 0.13%；**R5 固定轨迹配对敏感性：PASS**；**历史射线敏感性问题：CLOSED**（2026-10-09）；**T3 ✅ PASS**（2026-10-09；解释已固定：最低 transfer viability + 永久保留的 domain-gap limitations）；**T4a ❌ FAIL**（early saturation：Oracle Cov@3 0.925 > 0.90；完整性全部通过，确定性 6/6；已归档）；**T4b confirmatory ⛔ BLOCKED**；**T4x-E1 完成**（post-hoc exploratory，执行 VALID；5 个 p0：AUC@10 S1 0.838、S2 0.834、Frontier 0.827、Random 0.660；S2 − S1 −0.003；地面先验引发异常选点）；**T4x 完成**（40 个 episode，post-hoc exploratory，执行 VALID）：AUC@10 S1 0.850、S2 0.852、Frontier 0.850、Random 0.633、Oracle 0.908；S2 − S1 +0.002 [−0.006, +0.009]（没有多世界增益）；S2 − Random +0.219；S2 − Frontier +0.002（持平）；T4x 已归档；Table A（Full-40）已整理；**T4c VHD-20 完成**（pre-specified diagnostic, executed post-hoc as exploratory；执行 VALID；20 个 episode 上 AUC@10：VHD-v1.1 0.853、VHD-v1 0.817、S2 0.864、Frontier 0.856、Random 0.680、Oracle 0.913；VHD-v1.1 − Random +0.173 [+0.102, +0.246]，VHD-v1.1 − S2 −0.011 [−0.037, +0.011]；Spearman v1.1 +0.44；冻结分类规则**不满足**，即 3D-FRONT 的失败模式未重现，但 R 协议早期饱和，只作描述；Table B 已归档，T4C 归档 b1bd7c55…）；**EXP3b-R 阶段暂时关闭**（你 2026-10-10 确认；Table A / Table B 冻结；关闭清单 `R_STAGE_CLOSED_SHA256SUMS` 079be972…）；**T5 feasibility branch：v1.3 已确认；V0–V3 实现验证全部通过**（2026-10-10，冻结 4479789b…，归档 b13e48fb…；没有计算任何 gate 指标）；原 T5 按冻结规则 PASS 不可达（eiffel/2/t0、colosseum/2/t0 世界不可用，原因分别是样本全部在场景框外和传感器量程），未正式运行；**T5-Preflight PASS after separately authorized execution-check repair**（原始 B4 FAIL 保留，你已正式接受）；T5-Diagnostic **已完成（探索性）**：完整性全部 PASS；A1 73 / A2 2；S2 − Random 遗憾 −0.47 [−0.78, −0.20]，S2 ≈ S1，S2 − Frontier 的 CI 包含 0，sestino 无收益；Q3 F@1 0.30；归档 cdcf0eb4；Baseline v2：**T6 已完成（探索性）**——完整性全部 PASS；AUC@10：MACARONS 0.235 > MAGICIAN 0.195 > S2 0.170 > S1 0.158 ≈ Frontier 0.157 > VHD-v1.1 0.142 > VHD-v1 0.134 > Random 0.120（Oracle 0.298）；你已接受 T6 = PASS (execution valid)。T7a（方案 B：6 个核心方法加 Oracle 参考；barts/pantheon/colosseum × 5 起点，100 步，R=10）已批准，pretest 通过，冻结 c685164c；第 1 轮于 10-11 22:00 STOP（colosseum 刷新显存超限，as-run 保留）；你批准方案 1，**第 2 轮** pretest H1–H5 通过、冻结 6af1a691，2026-10-12 17:29 启动；10-13 作业中断后按你的决定用 sbatch 续跑（保留 10 个、重跑 4 个）；**T7a 已完成（探索性）**——完整性 12 项全部 PASS；AUC@100：MAGICIAN 0.697 > Frontier 0.631 ≈ MACARONS 0.628 > S1 0.530 ≈ S2 0.520 > Random 0.366（Oracle 0.768）；归档 c637a6d3；**T7a 定案 = PASS（Execution Valid，Exploratory；你 2026-10-14 的决定）**，结论只针对这 3 个场景；只读补充：同场景前 10 步与 T6 逐位相同，排序变化主要来自第 11–100 步；checkpoint 关联已补记；T7b 不运行（不是 EXP4 的前置条件）；EXP3b-M 关闭 | T7a（关闭） | 2026-10-14 | `exp3b_macaronspp_transfer/results.md`，`protocol_card.md` |
 | exp4_multiworld_belief（**新 EXP4**，2026-10-14 你建立：EXP4 — Learning Reliable Generative Multi-World Beliefs for Active 3D Mapping；原 exp4_consistency 的空目录保留） | Task 1 生成器 / Task 2 C0·C1·C2 / Task 3 规划器 | **EXP4-P0 设计审查与 HPC 可行性审查：已完成（只读，不训练）**。6 份文件已提交，结论：有条件可开展；需要你决定数据划分（O3 + 修正案）、P1 批准粒度、是否释放交互作业的 GPU；第一个 GPU 项建议 S0 smoke ；**你新增 Task 0（数据集构建与验证）**：T0-0 设计 + CPU 只读审计完成（`exp4_multiworld_belief/task0/`），GPU pilot 待批准 ；T0-0 = PASS（Design and CPU Audit Completed，不是 GPU 正确性 Gate）；T0-1A 完成（协议 v1.0 + 清单 v1 冻结，修正案 A-EXP4-1 追加生效，Π* 精确规则，脚本 + CPU 检查）；T0-1B smoke 待批准 ；T0-1A = PASS（你确认）；**T0-1B smoke：S1–S4 通过（E1–E3 逐位等价，liberty 目标与 3 条轨迹完成），S5 验证脚本的 3D-FRONT 参照部分出 bug → STOP**（0.82 GPU 时） | Task 0：T0-1B STOP 于 S5 | 2026-10-14 | `exp4_multiworld_belief/exp4_*.md` |
@@ -1079,7 +1095,7 @@ exp4-task4 的相关性只是单步指标，论文需要闭环的结果。Random
 | exp6_v5_2（**EXP6 V5.2**，2026-11-02 你建立：Camera-Conditioned Ray Geometry Belief for Direct NBV Scoring，Idea 2，无 Flow / DistP1；任务书 `exp6_v5_2/EXP6_V5_2_ARCHITECTURE_AND_PILOT.md`） | 审计 → G0 → 单次训练（V5 warm-start + HazardHead，6k）→ G1 / G2 → G3 smoke → 全量 G3 | **完成 (2026-11-02 02:05)**：G0 全过、Flow / DistP1 调用 0；训练 1.1 GPU-h；全量 G3 两域显著退化：MP3D AUC 0.238 / 0.241（λ 0 / 0.1）vs V5 0.333、Final 0.31 vs 0.50；Macarons++ 0.608 / 0.611 vs 0.711；低于 MAGICIAN；λ 无作用；首中头跨场景泛化差（S-c 12 vox → 评估 55–104 vox）。下一步等待用户决定 | — | 2026-11-02 | `exp6_v5_2/reports/FINAL_REPORT.md`、`exp6_v5_2/STATUS.md` |
 | exp6_v5_2_scratch70k（**EXP6 V5.2-M Scratch70k**，2026-11-02 你建立：Idea 2 大容量从零训练，26,999,143 参数；任务书 `exp6_v5_2_scratch70k/EXP6_V52_SCRATCH70K_TASK.md`） | G0 → Scratch70k（8 卡 DDP）→ 20k / 40k / 70k 只读 G2 → 冻结门槛 → G3 smoke / full → 报告 | **完成 (2026-11-02 15:34)**：70k 一轮跑完（gpu115 + gpu112，8 rank，约 90 GPU-h）；best_train_holdout = 50k。多表面 belief 跨场景大幅改善（MP3D 第二+召回 0.48 vs 旧 V5.2 0.27、深遮挡 0.38 vs 0.13）；G2 Top-1 Dev-3 0.471 / MP3D 0.378（旧 V5.2 0.411 / 0.356，V5 0.540 / 0.467）；首中头评估场景 NLL 随训练变差，MP3D UNKNOWN 高置信 no-hit 绝对量增加（约一半在规划网格外）；门槛 FAIL（MP3D Top-1 < 0.40、Dev-3 no-hit 误判未改善）→ 只做 G3 smoke：Outdoor AUC 0.727 / 0.735（旧 V5.2 0.667、V5 0.731、B2 0.760），MP3D 无改善。下一步等待用户决定 | — | 2026-11-02 | `exp6_v5_2_scratch70k/FINAL_REPORT.md`、`STATUS.md` |
 | exp6_v2（**EXP6 V2 整理：B2 / E2**，2026-11-02 你建立；只做文件整理和验证） | 目录 / 配置 / 入口整理 → checkpoint 统一登记（含 V3–V5.2-M）→ 验证 | **完成，等待审查 (2026-11-02)**：配置加载、checkpoint 严格加载、参数 24,822,114；固定状态推理（Dev-3 + MP3D）未来深度 / DistP1 / 排序 / 预测统计与整理前及历史行逐位一致；2 步闭环与历史 episode 一致 | — | 2026-11-02 | `exp6_v2/README.md`、`MODEL_VERSIONS.md`、`CHECKPOINTS.md` |
-| exp_camera_pose（**Camera Pose Phase 1：C0 / C1 / C2**，2026-11-02 你建立） | 审计 → 协议 → 固定状态 → pilot → 条件 G3 | **完成：C1 NO-GO、C2 NO-GO**（C2：细格 / 联合位姿的一步 oracle 上限只 +1–8%）。C1 Frontier 先验在同一动作集合内重排序：固定状态一步收益变化 ≤ 0.03 pp；pilot mean ΔAUC B2 室内 +0.002 / 室外 −0.019，E2 室内 −0.020 / 室外 −0.029；C2 室外不支持、室内需新协议，未运行；建议转向 Depth / DAPS | — | 2026-11-02 | `exp_camera_pose/reports/FINAL_REPORT.md` |
+| exp_camera_pose（**Camera Pose Phase 1：C0 / C1 / C2**，2026-11-02 你建立） | 审计 → 协议 → 固定状态 → pilot → 条件 G3 | **完成：C1 NO-GO、C2 NO-GO**（C2：细格 / 联合位姿的一步 oracle 上限只 +1–8%）。C1 Frontier 先验在同一动作集合内重排序：固定状态一步收益变化 ≤ 0.03 pp；pilot mean ΔAUC B2 室内 +0.002 / 室外 −0.019，E2 室内 −0.020 / 室外 −0.029；C2 室外不支持、室内需新协议，未运行；建议转向 Depth / DAPS | — | 2026-11-02 | `exp6_v2/camera_pose/reports/FINAL_REPORT.md` |
 | exp6_semantics | 1–4 | 未开始；不在 2026-10-08 的新路线中，等你决定是否保留 | – | 2026-10-08 | – |
 | exp7_final_eval | 1–3 | 未开始；新路线中扩展为两个数据域的重新评测（3D-FRONT test200、MACARONS++ R/M 协议）和 MAGICIAN 对比 | – | 2026-10-08 | – |
 | exp8_joint_semvoxflow | 1 | 可选 | – | – | – |

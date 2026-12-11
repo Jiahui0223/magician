@@ -12,7 +12,7 @@ import os
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 GD = os.path.join(R, "experiments/exp6_v3/ablation_study/experiment_G_generative_vs_deterministic")
 Q = os.path.join(R, "work_dirs/cvpr_results/gpu_queue")
-E7 = os.path.join(R, "experiments/cvpr_results/exp7")
+E7 = os.path.join(R, "experiments/cvpr_results/fig/experiments/mp3d_uav")
 W7 = os.path.join(R, "work_dirs/cvpr_results/exp7")
 PYENV = (f"cd {R} && S2E=/bsuscratch/jiahuizhang/envs/seen2scene && export LD_PRELOAD=$S2E/lib/libtbb.so LD_LIBRARY_PATH=$S2E/lib PYTHONPATH={R} "
          f"CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True OMP_NUM_THREADS=4 PYTHONUNBUFFERED=1")

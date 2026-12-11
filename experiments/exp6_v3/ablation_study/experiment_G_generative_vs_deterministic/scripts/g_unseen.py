@@ -10,7 +10,7 @@ import numpy as np
 
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 G = os.path.join(R, "experiments", "exp6_v3", "ablation_study", "experiment_G_generative_vs_deterministic", "results", "table3")
-sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "scripts"))
+sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "fig", "scripts"))
 import cvpr_lib as L  # noqa: E402
 
 K = ["AUC@20", "AUC@50", "AUC@100", "Final"]

@@ -66,7 +66,7 @@
 ### A7. Coverage Evaluator 接口、统计方法、All-14 名单
 - 闭环：`exp5_future_view/task2/scripts/t24_out_sim.py`（冻结 M 协议 `m_t6_sim.EpisodeSim`：官方设置网格与 5 个官方起点，MAGICIAN `get_neighboring_poses → get_valid_neighbors →` GT 线段碰撞（只在模拟器侧），种子化观测，`gt_scene.scene_coverage`）。每步写 `coverage`（101 个值），覆盖有上限、点可替换，曲线可能下降，**不取 cummax**。
 - 回放：`t25_out_cov.py`（本实验经 `scripts/u_out_cov.py` 原样调用，只把临时帧目录换到 `work_dirs/exp6_v3/experiment_U/cov_tmp`）：按执行位姿重放，`cov_official` 必须与存档曲线逐位相等，否则 STOP。
-- 统计（`experiments/cvpr_results/scripts/cvpr_lib.py`）：`AUC@T = trapz(C[0..T])/T`，`Cov@T = C[T]`，`Final = C[100]`；场景内 5 起点平均，再场景等权；配对场景 bootstrap 10,000 次、seed 0。
+- 统计（`experiments/cvpr_results/fig/scripts/cvpr_lib.py`）：`AUC@T = trapz(C[0..T])/T`，`Cov@T = C[T]`，`Final = C[100]`；场景内 5 起点平均，再场景等权；配对场景 bootstrap 10,000 次、seed 0。
 - 名单（`table1/SCENE_REGISTRY.yaml` → `cvpr_lib.GROUPS`）：Train-6 = dunnottar, bannerman, redeemer, liberty, pisa, fushimi；Dev-5 = colosseum, pantheon, eiffel, barts, sestino_museum；Test-3 = alhambra, neuschwanstein, bridge（St. Sofia 不在 All-14）。All-14 **不能整体称为 unseen**：V3-T0 的训练数据来自 Train 场景。
 - 已核对的基线（`load_manifest`）：`V3-T0-D1` All-14 = **0.420 / 0.646 / 0.633 / 0.763 / 0.911**（AUC@20 / Cov@20 / AUC@50 / AUC@100 / Final），70/70，ckpt `7ed0ddd7`，与任务书一致；`V3-T0-K4D1`（= C1）= 0.399 / 0.621 / 0.609 / 0.740 / 0.889。
 

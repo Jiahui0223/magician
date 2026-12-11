@@ -60,11 +60,11 @@ MP3D 中期停滞 episode 数（共 10 个）：T0 7，T1 5，B2 4（`V3_COMPARI
   1. **单种子**：没有种子间方差估计。T1 的共享参数相对 T0 偏离 0.29，两组已经走了不同的训练轨迹，+0.01 ～ +0.02 的差值无法与训练随机性区分。
   2. **场景少**：MP3D 只有 5 个楼层，CI 包含 0。Macarons++ 6 个场景中只有 Final 一项显著，AUC 为 3 胜 3 负，Cov@20 ≈ 0。"有意义"是按 Task 3 §4 的阈值和胜场数判定的，并不要求 CI 不含 0。
   3. **机制证据弱**：G1 全部 ≈ 0，训练 dev 指标每个评估点都在 ±1% 以内。G2 在 MP3D 上有改善，在 Dev-3 上反而变差（regret +0.019，Early +0.045，CI 都含 0）。原报告的归因只做了权重诊断，没有做激活层面的分析（`V3_COMBINED_REPORT.md:78`）。
-  4. **场景不独立**：Dev-3 / Test-3 都不是盲集，Dev-3 同时用于 G2 和 G3。另外，系统级 Table 1 中没有登记 T0（`cvpr_results/table1/MODEL_REGISTRY.yaml:538`），因此 All-14 官方口径下没有 T1 − T0 的配对。
+  4. **场景不独立**：Dev-3 / Test-3 都不是盲集，Dev-3 同时用于 G2 和 G3。另外，系统级 Table 1 中没有登记 T0（`cvpr_results/fig/experiments/closed_loop/MODEL_REGISTRY.yaml:538`），因此 All-14 官方口径下没有 T1 − T0 的配对。
 - **结论**：这组结果只能说明"在从零训练、40k 步、单种子的设定下，加 XAttn 有一个小的、方向基本一致的闭环增量，可以作为假设"。它**不能**证明 Scene Cross-Attention 有独立价值；要下这个结论，至少需要多种子重复和更多场景。
 
 ## 4. CVPR Table 1 系统级对比（All-14，MAGICIAN 官方覆盖；与 §2 不是同一协议）
-来源：`cvpr_results/table1/TABLE1_PAPER.md:7,10,12,18`，`reports/RESULTS_ANALYSIS.md:23,29,130,136,243`。All-14 指 14 个场景 × 5 个起点，**其中包含 Train-6 训练场景**。V3 = V3-T1。**V3.1 = V3-T0 结构，只用室外数据（Train-6 去掉 S-c）从零训练 40k 步，accum 2，固定取 EMA@40k**（`MODEL_REGISTRY.yaml:468-481`；`exp6_v3.1/configs/outdoor_train.json:3`）。V3.1 与 T0 的训练数据和域都不同，**不能当作 T0 来读**。
+来源：`cvpr_results/fig/experiments/closed_loop/TABLE1_PAPER.md:7,10,12,18`，`reports/RESULTS_ANALYSIS.md:23,29,130,136,243`。All-14 指 14 个场景 × 5 个起点，**其中包含 Train-6 训练场景**。V3 = V3-T1。**V3.1 = V3-T0 结构，只用室外数据（Train-6 去掉 S-c）从零训练 40k 步，accum 2，固定取 EMA@40k**（`MODEL_REGISTRY.yaml:468-481`；`exp6_v3.1/configs/outdoor_train.json:3`）。V3.1 与 T0 的训练数据和域都不同，**不能当作 T0 来读**。
 | 模型 | AUC@20 | AUC@50 | AUC@100 | Cov@20 | Final | Train-6 AUC@20 / AUC@100 / Final | Dev+Test（8 个场景）AUC@20 / AUC@100 / Final |
 |---|---:|---:|---:|---:|---:|---|---|
 | MAG-B（Beam 10×10） | 0.307 | 0.544 | 0.711 | 0.537 | 0.906 | 0.326 / 0.761 / 0.945 | 0.293 / 0.674 / 0.877 |
@@ -91,4 +91,4 @@ MP3D 中期停滞 episode 数（共 10 个）：T0 7，T1 5，B2 4（`V3_COMPARI
 - `exp6_v3/task0_vae/report/T0_TRAINING.md`、`exp6_v3/task1_xattn/report/T1_TRAINING.md`
 - `exp6_v3/reports/{V3_COMBINED_REPORT.md, V3_COMPARISON_TABLES.md, g12_s_final.md, g3.md, g3.json}`、`exp6_v3/shared/{analyze_g3.py, out_cov_v3.py}`
 - `exp6_v3.1/README.md`、`exp6_v3.1/configs/outdoor_train.json`、`exp6_v4/report/FINAL_REPORT.md`
-- `cvpr_results/table1/{TABLE1_PAPER.md, reports/RESULTS_ANALYSIS.md, MODEL_REGISTRY.yaml, PROTOCOL.md}`
+- `cvpr_results/fig/experiments/closed_loop/{TABLE1_PAPER.md, reports/RESULTS_ANALYSIS.md, MODEL_REGISTRY.yaml, PROTOCOL.md}`

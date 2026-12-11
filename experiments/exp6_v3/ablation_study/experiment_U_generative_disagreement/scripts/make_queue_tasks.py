@@ -12,7 +12,7 @@ import shutil
 import sys
 
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
-sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "scripts"))
+sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "fig", "scripts"))
 import cvpr_lib as L  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))

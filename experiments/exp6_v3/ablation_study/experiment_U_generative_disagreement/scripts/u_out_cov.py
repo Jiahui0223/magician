@@ -1,6 +1,6 @@
 """Experiment U -- official coverage replay of one closed-loop episode (magician env, 1 GPU): task2/scripts/t25_out_cov.py run
 UNCHANGED (official MAGICIAN coverage replayed from the executed poses must equal the stored episode curve bitwise, else STOP),
-as cvpr_results/table1/scripts/t1_out_cov.py does, with the temporary replay frames under work_dirs/exp6_v3/experiment_U/cov_tmp.
+as cvpr_results/fig/experiments/closed_loop/scripts/t1_out_cov.py does, with the temporary replay frames under work_dirs/exp6_v3/experiment_U/cov_tmp.
 Usage: python u_out_cov.py --root EPISODE_ROOT --out METRICS_DIR --scene S --start K [--group V2M]"""
 import os
 import sys

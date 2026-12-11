@@ -32,7 +32,7 @@ experiments/exp6_v3/H/
 CVPR 主评估位置按实际仓库审计为准，历史项目预期为：
 
 ```text
-experiments/cvpr_results/table1/
+experiments/cvpr_results/fig/experiments/closed_loop/
 ```
 
 用户也称其 `CVPR-Results`。**必须先 `find` / 查配置确认真实存在的路径，而不是新建另一个大小写不同的目录。** 不允许覆盖或手动改动既有 `TABLE1.md`。接入已有 model registry、episode runner、coverage evaluator、aggregate、paired/bootstrap、plot 脚本，让它们自动产出新增行。
@@ -218,7 +218,7 @@ CVPR Table 1 现有 Beam 基线（原版 10×10、自己的真实 planner）作�
 
 **重要：实验 H 产生的独立文档不够，必须实际接入 CVPR 结果流水线。**
 
-1. 先只读检查 `experiments/cvpr_results/table1/` 内 `PROTOCOL.md`、`FROZEN_CONFIG.yaml`、`SCENE_REGISTRY.yaml`、`MODEL_REGISTRY.yaml`、`scripts/run_eval.py`、`scripts/aggregate.py`、`scripts/validate.py`（实际文件名不同则用真实名称）。
+1. 先只读检查 `experiments/cvpr_results/fig/experiments/closed_loop/` 内 `PROTOCOL.md`、`FROZEN_CONFIG.yaml`、`SCENE_REGISTRY.yaml`、`MODEL_REGISTRY.yaml`、`scripts/run_eval.py`、`scripts/aggregate.py`、`scripts/validate.py`（实际文件名不同则用真实名称）。
 2. **不得编辑或重命名历史模型行**，不得直接通过文本追加 Markdown 表格。新增模型注册信息（H0 若原已有 V3-T1 行，用明确 alias 映射到原行，不创建另一条同义重复数值；H1–H3 新的 model_id 分别为 `V3-H1`, `V3-H2`, `V3-H3`）。
 3. 实际在 Table 1 runner 中读取 H1/H2/H3 的 score/planner adapter（复用项目代码，不生成无法加载的伪模型 checkpoint）；注册的字段必须包含冻结 V3-T1 ckpt SHA、policy SHA、score config SHA、P1 D100 / S10、K/R/Euler、horizon、合法动作规则、seed、scenes、coverage evaluator 版本。
 4. 把每个 episode 的原始轨迹、逐步真实 Coverage、动作序列、model hash、policy hash、score trace、runtime 通过已有验证器写入或导入 Table 1 数据源，保留 H 子项目的 trace 作为可溯源副本。
