@@ -1,0 +1,24 @@
+{
+ "scene": "colosseum",
+ "start": 4,
+ "plateau_onset": 28,
+ "cov20": [
+  0.5914,
+  0.6358,
+  0.593
+ ],
+ "final": [
+  0.623,
+  0.8758,
+  0.8708
+ ],
+ "labels": [
+  "Seen2Map (Ours)",
+  "MAGICIAN",
+  "Seen2Map + visibility constraint"
+ ],
+ "page_in": [
+  6.875,
+  3.103
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "out": {
+  "n_units": 14,
+  "n_states": 1260,
+  "ours_faster_states": 1233,
+  "state_ratio_median": 1.8139929486608264,
+  "per_unit_ratio_min": 1.1792163166702057,
+  "per_unit_ratio_max": 2.1617114022892867,
+  "units_ours_faster": 14,
+  "per_unit": {
+   "dunnottar": {
+    "median_ratio_mag_over_ours": 1.5408265306887505,
+    "cycle_median_ratio": 1.3856661103752745,
+    "n": 90
+   },
+   "colosseum": {
+    "median_ratio_mag_over_ours": 2.1617114022892867,
+    "cycle_median_ratio": 1.9908499146460492,
+    "n": 90
+   },
+   "bannerman": {
+    "median_ratio_mag_over_ours": 1.8310916992457809,
+    "cycle_median_ratio": 1.6856241532166574,
+    "n": 90
+   },
+   "pantheon": {
+    "median_ratio_mag_over_ours": 2.0478126958312153,
+    "cycle_median_ratio": 1.8790956609017886,
+    "n": 90
+   },
+   "redeemer": {
+    "median_ratio_mag_over_ours": 1.7559604304788194,
+    "cycle_median_ratio": 1.6328768834399339,
+    "n": 90
+   },
+   "liberty": {
+    "median_ratio_mag_over_ours": 1.996316155548109,
+    "cycle_median_ratio": 1.8971241436100386,
+    "n": 90
+   },
+   "pisa": {
+    "median_ratio_mag_over_ours": 1.890046739037288,
+    "cycle_median_ratio": 1.7170950350011158,
+    "n": 90
+   },
+   "fushimi": {
+    "median_ratio_mag_over_ours": 1.8878361110872144,
+    "cycle_median_ratio": 1.775584718931956,
+    "n": 90
+   },
+   "alhambra": {
+    "median_ratio_mag_over_ours": 1.7802470410894073,
+    "cycle_median_ratio": 1.6590807942716304,
+    "n": 90
+   },
+   "neuschwanstein": {
+    "median_ratio_mag_over_ours": 2.092359823168757,
+    "cycle_median_ratio": 1.9318145208139825,
+    "n": 90
+   },
+   "eiffel": {
+    "median_ratio_mag_over_ours": 1.8257157308993703,
+    "cycle_median_ratio": 1.7062329675905916,
+    "n": 90
+   },
+   "bridge": {
+    "median_ratio_mag_over_ours": 1.3282240448958504,
+    "cycle_median_ratio": 1.2298217193828576,
+    "n": 90
+   },
+   "barts": {
+    "median_ratio_mag_over_ours": 1.3996229617870342,
+    "cycle_median_ratio": 1.5889213859745472,
+    "n": 90
+   },
+   "sestino_museum": {
+    "median_ratio_mag_over_ours": 1.1792163166702057,
+    "cycle_median_ratio": 1.1705565765713564,
+    "n": 90
+   }
+  }
+ },
+ "in": {
+  "n_units": 2,
+  "n_states": 280,
+  "ours_faster_states": 145,
+  "state_ratio_median": 1.0049875655635454,
+  "per_unit_ratio_min": 0.9423344369532182,
+  "per_unit_ratio_max": 1.0888996879077577,
+  "units_ours_faster": 1,
+  "per_unit": {
+   "2azQ1b91cZZ_L0_S60": {
+    "median_ratio_mag_over_ours": 0.9423344369532182,
+    "cycle_median_ratio": 0.8923834663627807,
+    "n": 140
+   },
+   "2azQ1b91cZZ_L1_S53": {
+    "median_ratio_mag_over_ours": 1.0888996879077577,
+    "cycle_median_ratio": 1.0551968289098619,
+    "n": 140
+   }
+  }
+ }
+}

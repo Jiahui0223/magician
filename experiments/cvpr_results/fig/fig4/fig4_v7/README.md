@@ -43,7 +43,7 @@
 - **想同时说明"已知射线 = 部分地图、未知射线才生成"**：L4 Sestino s3 t20 或 L3 Sestino s1 t10。候选视角里白色（已知）和橙色（未知）同框，正好对应图例。但它是室内展厅，与第 3 行的 MP3D 室内风格接近。
 - 无论选哪条，图注都要保留 "rows are chosen to show large disagreement, not typical"，以及 v6 的放大框说明。
 
-脚本：`exp9_ablation_qualitative/scripts/fig4/fig4_v7.py`（rank / render / sheet）、`fig4_v7_scan.py`、`fig4_v7_backface.py`。
+脚本：`fig/experiments/ablation_qualitative/scripts/fig4/fig4_v7.py`（rank / render / sheet）、`fig4_v7_scan.py`、`fig4_v7_backface.py`。
 
 ## Neuschwanstein 的各个时间步（`scene_neuschwanstein_{1,2,3}.png`，用户 2026-11-16 要求）
 列出 Neuschwanstein 全部合格状态，共 8 个，按（起点, 步）排序；s2 / s4 的起点在网格内部。由 `fig4_v7_scene.py` 生成，规则和渲染守卫与上面相同。

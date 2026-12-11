@@ -1,0 +1,62 @@
+{
+ "version": "v3_model_v1_t4_latent_only",
+ "note": "EXP9 Table 4 arm Latent-only (2026-11-11): byte copy of experiments/exp6_v3/configs/model_v3.json (sha d42e5d26..., V3-T0 = xattn.enabled false) except version / note and the added key cond. cond.explicit = false removes ALL 11 explicit-geometry channels ch (class one-hot 3, t_known / d_lo / d_hi / L_u 4, n_seg, d_z, cam_z, log t_cap); U-Net input 2 + 64 + 1 = 67. Built by scripts/table4/model_t4.py (T0 construction, then unet.inp re-created after torch.manual_seed(seed)).",
+ "input": {
+  "factor": 4,
+  "pad_to": 8,
+  "channels": [
+   "sdf",
+   "band",
+   "free"
+  ],
+  "valid_channel": true
+ },
+ "vae": {
+  "in_ch": 4,
+  "ch": [
+   32,
+   64
+  ],
+  "latent_ch": 16,
+  "groups": 8,
+  "act_ckpt": true,
+  "latent_stride_fine_voxels": 8
+ },
+ "ray": {
+  "n_points": 32,
+  "hidden": 64,
+  "out_ch": 64
+ },
+ "proj_ch": 11,
+ "flow": {
+  "x_ch": 2,
+  "euler_steps": 10,
+  "K": 4
+ },
+ "unet": {
+  "ch": [
+   64,
+   128,
+   192,
+   256
+  ],
+  "blocks_per_level": 2,
+  "attn_levels": [
+   3
+  ],
+  "heads": 4,
+  "t_emb": 256,
+  "groups": 16
+ },
+ "xattn": {
+  "enabled": false,
+  "heads": 4,
+  "budget": 512,
+  "n_freq": 8,
+  "fov_margin_deg": 10.0
+ },
+ "cond": {
+  "latent": true,
+  "explicit": false
+ }
+}

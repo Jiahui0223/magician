@@ -1,0 +1,109 @@
+dataset,group,comparison,metric,mean,ci95_lo,ci95_hi,ours_higher/lower/n,ci_excludes_0
+outdoor,Unseen-6,Ours - Random Walk†,AUC@20,+0.2755,+0.2323,+0.3191,6/0/6,yes
+outdoor,Unseen-6,Ours - Random Walk†,AUC@50,+0.3732,+0.3243,+0.4222,6/0/6,yes
+outdoor,Unseen-6,Ours - Random Walk†,AUC@100,+0.3918,+0.3404,+0.4426,6/0/6,yes
+outdoor,Unseen-6,Ours - Random Walk†,Cov@20,+0.4235,+0.3567,+0.4862,6/0/6,yes
+outdoor,Unseen-6,Ours - Random Walk†,Cov@50,+0.4424,+0.3864,+0.5029,6/0/6,yes
+outdoor,Unseen-6,Ours - Random Walk†,Final@100,+0.3684,+0.2517,+0.4579,6/0/6,yes
+outdoor,Unseen-6,Ours - SCONE,AUC@20,+0.1146,+0.0828,+0.1479,6/0/6,yes
+outdoor,Unseen-6,Ours - SCONE,AUC@50,+0.1940,+0.1331,+0.2733,6/0/6,yes
+outdoor,Unseen-6,Ours - SCONE,AUC@100,+0.2377,+0.1375,+0.3492,6/0/6,yes
+outdoor,Unseen-6,Ours - SCONE,Cov@20,+0.1967,+0.1525,+0.2537,6/0/6,yes
+outdoor,Unseen-6,Ours - SCONE,Cov@50,+0.2746,+0.1408,+0.4233,6/0/6,yes
+outdoor,Unseen-6,Ours - SCONE,Final@100,+0.2832,+0.1430,+0.4292,6/0/6,yes
+outdoor,Unseen-6,Ours - MACARONS†,AUC@20,+0.1017,+0.0677,+0.1375,6/0/6,yes
+outdoor,Unseen-6,Ours - MACARONS†,AUC@50,+0.1573,+0.0826,+0.2450,6/0/6,yes
+outdoor,Unseen-6,Ours - MACARONS†,AUC@100,+0.1789,+0.0932,+0.2832,6/0/6,yes
+outdoor,Unseen-6,Ours - MACARONS†,Cov@20,+0.1871,+0.1202,+0.2573,6/0/6,yes
+outdoor,Unseen-6,Ours - MACARONS†,Cov@50,+0.2033,+0.0891,+0.3501,6/0/6,yes
+outdoor,Unseen-6,Ours - MACARONS†,Final@100,+0.1788,+0.0749,+0.2859,6/0/6,yes
+outdoor,Unseen-6,Ours - FisherRF (Full),AUC@20,+0.2748,+0.2370,+0.3142,6/0/6,yes
+outdoor,Unseen-6,Ours - FisherRF (Full),AUC@50,+0.3787,+0.3442,+0.4103,6/0/6,yes
+outdoor,Unseen-6,Ours - FisherRF (Full),AUC@100,+0.3810,+0.3177,+0.4314,6/0/6,yes
+outdoor,Unseen-6,Ours - FisherRF (Full),Cov@20,+0.4296,+0.3864,+0.4641,6/0/6,yes
+outdoor,Unseen-6,Ours - FisherRF (Full),Cov@50,+0.4257,+0.3396,+0.4955,6/0/6,yes
+outdoor,Unseen-6,Ours - FisherRF (Full),Final@100,+0.3390,+0.2191,+0.4521,6/0/6,yes
+outdoor,Unseen-6,Ours - MAGICIAN,AUC@20,+0.1324,+0.0935,+0.1662,6/0/6,yes
+outdoor,Unseen-6,Ours - MAGICIAN,AUC@50,+0.1365,+0.0864,+0.1967,6/0/6,yes
+outdoor,Unseen-6,Ours - MAGICIAN,AUC@100,+0.0971,+0.0562,+0.1595,6/0/6,yes
+outdoor,Unseen-6,Ours - MAGICIAN,Cov@20,+0.1579,+0.1150,+0.2009,6/0/6,yes
+outdoor,Unseen-6,Ours - MAGICIAN,Cov@50,+0.1145,+0.0394,+0.2268,6/0/6,yes
+outdoor,Unseen-6,Ours - MAGICIAN,Final@100,+0.0294,-0.0009,+0.0679,4/2/6,no
+indoor,HO-12,Ours - Random Walk†,AUC@20,+0.0583,+0.0374,+0.0825,12/0/12,yes
+indoor,HO-12,Ours - Random Walk†,AUC@50,+0.1087,+0.0795,+0.1399,12/0/12,yes
+indoor,HO-12,Ours - Random Walk†,AUC@150,+0.1922,+0.1447,+0.2436,12/0/12,yes
+indoor,HO-12,Ours - Random Walk†,Cov@20,+0.0950,+0.0610,+0.1311,11/1/12,yes
+indoor,HO-12,Ours - Random Walk†,Cov@50,+0.1646,+0.1222,+0.2084,12/0/12,yes
+indoor,HO-12,Ours - Random Walk†,Final@150,+0.2747,+0.1939,+0.3588,12/0/12,yes
+indoor,HO-12,Ours - SCONE,AUC@20,+0.0064,-0.0032,+0.0165,8/4/12,no
+indoor,HO-12,Ours - SCONE,AUC@50,+0.0265,+0.0093,+0.0467,8/4/12,yes
+indoor,HO-12,Ours - SCONE,AUC@150,+0.0944,+0.0485,+0.1451,11/1/12,yes
+indoor,HO-12,Ours - SCONE,Cov@20,+0.0162,+0.0021,+0.0329,9/3/12,yes
+indoor,HO-12,Ours - SCONE,Cov@50,+0.0602,+0.0192,+0.1082,9/3/12,yes
+indoor,HO-12,Ours - SCONE,Final@150,+0.1583,+0.0882,+0.2311,11/1/12,yes
+indoor,HO-12,Ours - FisherRF (Full),AUC@20,+0.0634,+0.0458,+0.0804,12/0/12,yes
+indoor,HO-12,Ours - FisherRF (Full),AUC@50,+0.0953,+0.0672,+0.1218,12/0/12,yes
+indoor,HO-12,Ours - FisherRF (Full),AUC@150,+0.1587,+0.1006,+0.2199,12/0/12,yes
+indoor,HO-12,Ours - FisherRF (Full),Cov@20,+0.0935,+0.0667,+0.1206,12/0/12,yes
+indoor,HO-12,Ours - FisherRF (Full),Cov@50,+0.1305,+0.0762,+0.1879,12/0/12,yes
+indoor,HO-12,Ours - FisherRF (Full),Final@150,+0.2156,+0.1254,+0.3088,11/1/12,yes
+indoor,HO-12,Ours - MAGICIAN,AUC@20,+0.0203,+0.0114,+0.0291,11/1/12,yes
+indoor,HO-12,Ours - MAGICIAN,AUC@50,+0.0333,+0.0089,+0.0575,9/3/12,yes
+indoor,HO-12,Ours - MAGICIAN,AUC@150,+0.1068,+0.0700,+0.1442,12/0/12,yes
+indoor,HO-12,Ours - MAGICIAN,Cov@20,+0.0291,+0.0102,+0.0460,10/2/12,yes
+indoor,HO-12,Ours - MAGICIAN,Cov@50,+0.0543,+0.0012,+0.1075,10/2/12,yes
+indoor,HO-12,Ours - MAGICIAN,Final@150,+0.2053,+0.1381,+0.2701,12/0/12,yes
+outdoor,All-14,Ours - Random Walk†,AUC@20,+0.2767,+0.2415,+0.3100,14/0/14,yes
+outdoor,All-14,Ours - Random Walk†,AUC@50,+0.3858,+0.3533,+0.4189,14/0/14,yes
+outdoor,All-14,Ours - Random Walk†,AUC@100,+0.4108,+0.3791,+0.4423,14/0/14,yes
+outdoor,All-14,Ours - Random Walk†,Cov@20,+0.4194,+0.3772,+0.4612,14/0/14,yes
+outdoor,All-14,Ours - Random Walk†,Cov@50,+0.4693,+0.4299,+0.5069,14/0/14,yes
+outdoor,All-14,Ours - Random Walk†,Final@100,+0.3940,+0.3296,+0.4514,14/0/14,yes
+outdoor,All-14,Ours - SCONE,AUC@20,+0.1124,+0.0948,+0.1299,14/0/14,yes
+outdoor,All-14,Ours - SCONE,AUC@50,+0.2019,+0.1684,+0.2390,14/0/14,yes
+outdoor,All-14,Ours - SCONE,AUC@100,+0.2438,+0.1897,+0.2985,14/0/14,yes
+outdoor,All-14,Ours - SCONE,Cov@20,+0.2044,+0.1760,+0.2337,14/0/14,yes
+outdoor,All-14,Ours - SCONE,Cov@50,+0.2888,+0.2193,+0.3603,14/0/14,yes
+outdoor,All-14,Ours - SCONE,Final@100,+0.2820,+0.2007,+0.3629,14/0/14,yes
+outdoor,All-14,Ours - MACARONS†,AUC@20,+0.0682,+0.0427,+0.0952,13/1/14,yes
+outdoor,All-14,Ours - MACARONS†,AUC@50,+0.0934,+0.0489,+0.1451,12/2/14,yes
+outdoor,All-14,Ours - MACARONS†,AUC@100,+0.1033,+0.0528,+0.1631,12/2/14,yes
+outdoor,All-14,Ours - MACARONS†,Cov@20,+0.1074,+0.0572,+0.1620,12/2/14,yes
+outdoor,All-14,Ours - MACARONS†,Cov@50,+0.1131,+0.0485,+0.1931,12/2/14,yes
+outdoor,All-14,Ours - MACARONS†,Final@100,+0.1008,+0.0464,+0.1638,13/1/14,yes
+outdoor,All-14,Ours - FisherRF (Full),AUC@20,+0.2752,+0.2377,+0.3126,14/0/14,yes
+outdoor,All-14,Ours - FisherRF (Full),AUC@50,+0.3831,+0.3499,+0.4139,14/0/14,yes
+outdoor,All-14,Ours - FisherRF (Full),AUC@100,+0.3964,+0.3606,+0.4307,14/0/14,yes
+outdoor,All-14,Ours - FisherRF (Full),Cov@20,+0.4237,+0.3805,+0.4641,14/0/14,yes
+outdoor,All-14,Ours - FisherRF (Full),Cov@50,+0.4476,+0.3984,+0.4947,14/0/14,yes
+outdoor,All-14,Ours - FisherRF (Full),Final@100,+0.3674,+0.3010,+0.4292,14/0/14,yes
+outdoor,All-14,Ours - MAGICIAN,AUC@20,+0.1134,+0.0730,+0.1545,13/1/14,yes
+outdoor,All-14,Ours - MAGICIAN,AUC@50,+0.0892,+0.0478,+0.1320,12/2/14,yes
+outdoor,All-14,Ours - MAGICIAN,AUC@100,+0.0527,+0.0192,+0.0910,12/2/14,yes
+outdoor,All-14,Ours - MAGICIAN,Cov@20,+0.1091,+0.0586,+0.1576,13/1/14,yes
+outdoor,All-14,Ours - MAGICIAN,Cov@50,+0.0472,-0.0002,+0.1086,11/3/14,no
+outdoor,All-14,Ours - MAGICIAN,Final@100,+0.0044,-0.0266,+0.0322,6/8/14,no
+indoor,ALL-22,Ours - Random Walk†,AUC@20,+0.1159,+0.0745,+0.1610,22/0/22,yes
+indoor,ALL-22,Ours - Random Walk†,AUC@50,+0.1783,+0.1339,+0.2263,22/0/22,yes
+indoor,ALL-22,Ours - Random Walk†,AUC@150,+0.2308,+0.1932,+0.2687,22/0/22,yes
+indoor,ALL-22,Ours - Random Walk†,Cov@20,+0.1805,+0.1244,+0.2405,21/1/22,yes
+indoor,ALL-22,Ours - Random Walk†,Cov@50,+0.2375,+0.1913,+0.2856,22/0/22,yes
+indoor,ALL-22,Ours - Random Walk†,Final@150,+0.2637,+0.2122,+0.3178,22/0/22,yes
+indoor,ALL-22,Ours - SCONE,AUC@20,+0.0132,+0.0047,+0.0220,16/6/22,yes
+indoor,ALL-22,Ours - SCONE,AUC@50,+0.0425,+0.0268,+0.0598,17/5/22,yes
+indoor,ALL-22,Ours - SCONE,AUC@150,+0.0976,+0.0617,+0.1351,20/2/22,yes
+indoor,ALL-22,Ours - SCONE,Cov@20,+0.0381,+0.0231,+0.0536,19/3/22,yes
+indoor,ALL-22,Ours - SCONE,Cov@50,+0.0781,+0.0438,+0.1147,18/4/22,yes
+indoor,ALL-22,Ours - SCONE,Final@150,+0.1407,+0.0898,+0.1949,20/2/22,yes
+indoor,ALL-22,Ours - FisherRF (Full),AUC@20,+0.1271,+0.0874,+0.1701,22/0/22,yes
+indoor,ALL-22,Ours - FisherRF (Full),AUC@50,+0.1705,+0.1282,+0.2132,22/0/22,yes
+indoor,ALL-22,Ours - FisherRF (Full),AUC@150,+0.2008,+0.1587,+0.2404,22/0/22,yes
+indoor,ALL-22,Ours - FisherRF (Full),Cov@20,+0.1919,+0.1351,+0.2525,22/0/22,yes
+indoor,ALL-22,Ours - FisherRF (Full),Cov@50,+0.2001,+0.1520,+0.2442,22/0/22,yes
+indoor,ALL-22,Ours - FisherRF (Full),Final@150,+0.2089,+0.1491,+0.2696,21/1/22,yes
+indoor,ALL-22,Ours - MAGICIAN,AUC@20,+0.0606,+0.0335,+0.0925,21/1/22,yes
+indoor,ALL-22,Ours - MAGICIAN,AUC@50,+0.0696,+0.0416,+0.1003,19/3/22,yes
+indoor,ALL-22,Ours - MAGICIAN,AUC@150,+0.1055,+0.0802,+0.1318,22/0/22,yes
+indoor,ALL-22,Ours - MAGICIAN,Cov@20,+0.0891,+0.0495,+0.1367,20/2/22,yes
+indoor,ALL-22,Ours - MAGICIAN,Cov@50,+0.0704,+0.0339,+0.1062,19/3/22,yes
+indoor,ALL-22,Ours - MAGICIAN,Final@150,+0.1590,+0.1139,+0.2076,22/0/22,yes

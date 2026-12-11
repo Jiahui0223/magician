@@ -18,7 +18,7 @@ import sys
 import numpy as np
 
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
-sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "exp7", "scripts"))
+sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "mp3d_uav", "scripts"))
 import collect_mp3d150 as CM  # noqa: E402  (frozen EXP7 validator; only imported)
 
 W7_OURS = os.path.join(R, "work_dirs", "cvpr_results", "exp7", "episodes", "mp3d150", "OURS")

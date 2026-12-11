@@ -1,0 +1,108 @@
+{
+ "values": {
+  "plan_med": [
+   5.977558493614197,
+   3.259364604949951
+  ],
+  "plan_p95": [
+   7.107545614242554,
+   4.687296164035796
+  ],
+  "cycle_med": [
+   6.21287739276886,
+   3.6420968770980835
+  ],
+  "ecov": [
+   8.79348035482479,
+   14.660911550546235
+  ],
+  "ttt": [
+   231.20148062705994,
+   125.52008652687073
+  ],
+  "fixed": [
+   2.2312003780925087,
+   0.24347752048855736
+  ],
+  "views": [
+   698.0666666666667,
+   37.58412698412698
+  ],
+  "gain_only": [
+   2.1620711777359247,
+   15.767800621688366,
+   4.0060109458863735
+  ],
+  "full_view": [
+   4.9552100244909525,
+   134.60832508280873,
+   119.53109409660101
+  ],
+  "mem": [
+   1.3486504554748535,
+   3.962472677230835,
+   2.8795714378356934,
+   30.497273921966553
+  ],
+  "params": [
+   3.650657,
+   22.954434
+  ]
+ },
+ "side": {
+  "threshold": 0.8,
+  "ecov_ci": {
+   "MAGICIAN": [
+    8.162800979673346,
+    9.495528921591111
+   ],
+   "RAYSCOUT": [
+    13.665927987938343,
+    15.758899292691261
+   ]
+  },
+  "ecov_paired": {
+   "env": "out",
+   "method": "RAYSCOUT \u2212 MAGICIAN (paired units)",
+   "n_units": "14",
+   "units_total": "14",
+   "E_cov_pp_per_min_mean": "5.867431195721444",
+   "ci95_lo": "4.938811940178881",
+   "ci95_hi": "6.728903117220016",
+   "excl_t0_mean": "",
+   "median": "",
+   "note": "ratio mean 1.68, ours higher 14/14"
+  },
+  "ttt_success": {
+   "MAGICIAN": 1.0,
+   "RAYSCOUT": 1.0
+  },
+  "n_states": 1260,
+  "micro_states": 12,
+  "mag_beam_s": 3.600937933391995,
+  "mag_occ_s": 1.9643428755184962,
+  "mag_hist_s": 0.2668575025740124,
+  "ours_l1_s": 0.3878016091528393,
+  "ours_policy_s": 2.657451061029283,
+  "ttt_paired": {
+   "env": "out",
+   "threshold": "0.8",
+   "method": "paired time diff RAYSCOUT \u2212 MAGICIAN (both reached)",
+   "n_episodes": "14",
+   "success_rate": "",
+   "steps_median_censored_at_budget": "-4.0",
+   "time_median_s_censored_at_budget": "-89.60572731494904",
+   "time_median_s_reached_only": "CI [-122.8, -55.4] s",
+   "main_threshold": "ours faster 13/14"
+  }
+ },
+ "paired_states": {
+  "n_units": 14,
+  "n_states": 1260,
+  "ours_faster_states": 1233,
+  "state_ratio_median": 1.8139929486608264,
+  "per_unit_ratio_min": 1.1792163166702057,
+  "per_unit_ratio_max": 2.1617114022892867,
+  "units_ours_faster": 14
+ }
+}

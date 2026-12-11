@@ -46,7 +46,7 @@
 - 151 个覆盖值；从存储的 10% 采样点重放 C_obs，逐位相同（最大差 0）；每步动作在该步记录的合法列表中；起点与 EXP7 Ours 相同；
 - 原样调用 EXP7 `collect_mp3d150.validate`，全部通过且结论一致；
 - planner_info 为 f1c4、规划端守卫无拒绝、纹理渲染 zbuf 与传感器 zbuf 逐位相同（151 帧 / 条）。
-- 汇总时 Ours / MAGICIAN / Random 由曲线重算的楼层均值与 `exp7/results/mp3d150_summary.csv` 一致（最大差 0）；D3a 与本文件上方数值一致。
+- 汇总时 Ours / MAGICIAN / Random 由曲线重算的楼层均值与 `fig/experiments/mp3d_uav/results/mp3d150_summary.csv` 一致（最大差 0）；D3a 与本文件上方数值一致。
 
 **ALL-22（楼层等权）**：
 

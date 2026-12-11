@@ -1,0 +1,78 @@
+% Table S9 -- hyper-parameters of Seen2Map (V3-T0 + D1). Hand-written 2026-11-20; sources for every row in table_s9_hyperparameters.md.
+% Needs booktabs. "Sec.~X" placeholders are filled in when the supplementary is assembled.
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{minipage}[t]{0.495\textwidth}
+\vspace{0pt}
+\begin{tabular}{@{}p{0.29\linewidth}p{0.69\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l}{\textbf{Network (V3-T0)}} \\
+\midrule
+Scene input & partial TSDF of the agent's own depth (all valid pixels); voxel 0.011 model units, truncation 3 voxels; $4\times$ blocks $\rightarrow$ [mean SDF, surface fraction, free fraction, valid] \\
+VAE encoder & Conv$3^3$ ($4{\rightarrow}32$), Res3D(32), stride-2 Conv ($32{\rightarrow}64$), $2\times$Res3D(64), $1^3$ conv $\rightarrow \mu, \log\sigma^2$; 16 latent channels at $8\times$ voxel stride; GroupNorm(8) \\
+VAE decoder & mirror of the encoder, reconstructs the observed input state; training only \\
+Condition latent & $\mu$ (deterministic) \\
+Rays per view & $64\times114=7{,}296$ ($4\times4$ block centres of $456\times256$, FOV $60^\circ$) \\
+Ray encoder & 32 points per ray, features [$\mu$ (16), valid]; 3 Conv1d (64 ch, two stride 2) + linear $\rightarrow$ 64 \\
+Projection channels & 11 per ray (ray class, observed-surface and unknown-interval distances, unknown length, \#segments, ray/camera height, $\log t_{\mathrm{cap}}$) \\
+Flow condition & $11+64+1=76$ channels on a $64\times128$ ray grid \\
+Flow U-Net & widths (64, 128, 192, 256), 2 res.\ blocks/level (3 on the way up), 4-head self-attention at $8\times16$ and in the bottleneck, GroupNorm(16), FiLM time embedding (256) \\
+Cross-attention & none \\
+Output per ray & $(b, y)$: hit indicator and normalised hit position in unknown space \\
+Parameters & 23{,}539{,}622 (VAE enc.\ 559{,}680; VAE dec.\ 585{,}188, training only; ray enc.\ 60{,}864; U-Net 22{,}333{,}890); 22{,}954{,}434 at inference \\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Training}} \\
+\midrule
+Data & MP3D: 228 trajectories, 114 train floors (61 houses), 66{,}803 views; Macarons++ Train-6 (held-out starts removed): 138 trajectories, 25{,}225 views \\
+Selection data & MP3D VALSEL (9 trajectories, 6 val houses); Macarons++ S-c (42 held-out-start trajectories of Train-6) \\
+Steps / batch & 40{,}000 / 64 views (32 indoor + 32 outdoor from 4 + 4 states, $\le 8$ views per state) \\
+Objective & $\mathcal{L}_{\mathrm{FM}} + 1.0\,\mathcal{L}_{\mathrm{rec}} + \beta\,\mathrm{KL}$, $\beta: 0\rightarrow0.02$ over 5k steps; rectified flow, $\tau\sim\mathcal{U}(0,1)$, loss on labelled unknown rays \\
+Optimiser & AdamW, $\beta{=}(0.9, 0.99)$, weight decay 0.01, grad.\ clip 1.0 \\
+LR schedule & peak $10^{-4}$, 1k linear warm-up, cosine to 0 \\
+EMA & 0.999 per step; EMA weights deployed \\
+Augmentation & stale encoder input ($p{=}0.5$, $\Delta\in\{1..9\}$ steps); sub-pixel ray jitter $\pm2$ px; states with $t\le20$ weighted $\times2$ \\
+Precision / seed & bf16 autocast, fp32 weights; seed 0 \\
+Checkpoint & EMA at 40k (min.\ of the frozen energy-score selection rule on VALSEL + S-c) \\
+Hardware & $4\times$ NVIDIA L40S, 15.9\,h ($\approx$63.7 GPU-h), 1.33--1.38\,s/step, 33.2\,GB/GPU \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.495\textwidth}
+\vspace{0pt}
+\begin{tabular}{@{}p{0.29\linewidth}p{0.69\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l}{\textbf{Inference}} \\
+\midrule
+Hypotheses $K$ & 4 per candidate view \\
+Sampler & Euler, 10 steps, $\tau_i=i/10$, from $\epsilon\sim\mathcal{N}(0,I)$ on unknown rays \\
+Noise & $K$ seeded noise maps shared by all candidate (and second-layer) views; renewed with the latent \\
+Input / scoring density & map from all valid depth pixels (input); simulator's 10\% sample points (novelty test) \\
+Latent refresh & every 10 steps (R10); projection channels every step \\
+Map extent & outdoor: whole scene box; indoor: local region re-centred at each refresh \\
+Precision & bf16 autocast, fp32 Euler state; $\le$64 view$\times$sample pairs per batch \\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Planner D1 (CDGR)}} \\
+\midrule
+First layer & all simulator-legal moves on the official settings pose grid (MAGICIAN neighbours: $\pm1$ position or $\pm1$ elevation/azimuth bin; unvisited first; GT segment test in the simulator only) \\
+Second layer & grid neighbours of each first-layer pose, unvisited first, segments through the observed surface dropped; exhaustive \\
+Depth / beam / $\lambda$ & 2 / none (exhaustive) / 0 \\
+Per-sample value & novel predicted surface in $1.0$-unit cells; novel = no observed point within $\epsilon_{\mathrm{cov}}=1.0$ runtime unit; weight $\min(1,(z/z_0)^2)$, $z_0$ = half the mean scene-box side \\
+Path value & per-sample union over the two poses, mean over $K$; score of a move = max over its children \\
+Choice & argmax (lowest index on ties); seeded random move if all scores are 0; re-plan every step \\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Simulator and evaluation}} \\
+\midrule
+Outdoor & Macarons++, 14 scenes $\times$ 5 official starts; $C_0$ + 100 moves; sensor $456\times256$, $60^\circ$, perfect depth, range 70 units \\
+Outdoor coverage & official MAGICIAN coverage: 10\% of valid pixels, capped per-cell store, $\epsilon=1.0$ unit, divided by the scene visibility ratio \\
+Indoor & MP3D-150: 22 val floors $\times$ 2 starts; 150 moves on a $\approx$1\,m grid (5 elevations $\times$ 8 azimuths) \\
+Indoor coverage & $C_{\mathrm{obs}}$: 300k GT surface points, $\epsilon=0.08$ model units ($\approx$6--13\,cm), normalised by the visible points \\
+Metrics & AUC@$T$, Cov@$T$, Final (Sec.~X); scene-equal means; scene-paired bootstrap 95\% CI (10{,}000, seed 0) \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\caption{Hyper-parameters and implementation details of Seen2Map. Distances are in runtime units of the simulator (Macarons++: MAGICIAN scene units; MP3D: $7\times$ metres) unless stated otherwise; model units are runtime units divided by a per-scene scale. The Train-6 scenes (part of the 14 outdoor evaluation scenes) are in the training data; the Unseen-6 scenes and the MP3D HO-12 houses are not. S-c contains held-out start poses of the Train-6 scenes. Second-layer predictions reuse the latent and noise of the current step and are never written into the map. A source file and line for every entry are listed in the accompanying \texttt{table\_s9\_hyperparameters.md}.}
+\label{tab:supp_hyperparameters}
+\end{table*}

@@ -1,0 +1,38 @@
+{
+ "base_style": "style.json (v5, unchanged)",
+ "versions": {
+  "v5-1": {
+   "connector": "arrow",
+   "legend_lines": 2,
+   "leg_h": 0.3
+  },
+  "v5-2": {
+   "connector": "line",
+   "legend_lines": 1,
+   "leg_h": 0.17
+  },
+  "v5-3": {
+   "connector": "thin",
+   "legend_lines": 1,
+   "leg_h": 0.17
+  },
+  "v5-3b": {
+   "connector": "tube",
+   "legend_lines": 1,
+   "leg_h": 0.17
+  }
+ },
+ "layout_in": {
+  "fig_w": 6.875,
+  "head": 0.12,
+  "zoom_gap": 0.05,
+  "scene_gap": 0.045
+ },
+ "connector": "black, white halo; v5-1 arrows lw 0.55, v5-2 lines lw 0.5 (x panel scale)",
+ "fig_h_in": {
+  "v5-1": 3.203,
+  "v5-2": 3.073,
+  "v5-3": 3.073,
+  "v5-3b": 3.073
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "s7a_colosseum_s4": {
+  "az": 45.0,
+  "el": 30.0,
+  "margin": 0.8,
+  "focus": "union",
+  "eye": [
+   157.83796863109302,
+   90.4124018691631,
+   -10.000003814697266
+  ],
+  "tgt": [
+   0.0,
+   16.811348348855972,
+   -10.000003814697266
+  ],
+  "fov_render": 54.37192161061713,
+  "crop_box_px": [
+   0.0,
+   216.2,
+   1157.5,
+   933.9
+  ],
+  "Seen2Map": {
+   "path_hidden_share": 0.066,
+   "auc100": 0.5811446591954745,
+   "final": 0.622952179739432,
+   "view_seen_share_by": {
+    "5": 0.408,
+    "10": 0.521,
+    "20": 0.647,
+    "50": 0.746,
+    "100": 0.755
+   },
+   "guard": {
+    "max_cam_center_dev": 9.5367431640625e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/colosseum_s4.json"
+  },
+  "Seen2Map+D-v2": {
+   "path_hidden_share": 0.0,
+   "auc100": 0.7332011126399679,
+   "final": 0.8707906252902379,
+   "view_seen_share_by": {
+    "5": 0.408,
+    "10": 0.509,
+    "20": 0.683,
+    "50": 0.961,
+    "100": 0.998
+   },
+   "guard": {
+    "max_cam_center_dev": 7.62939453125e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "record": "work_dirs/cvpr_results/supplementary/episodes/V3-T0-DV2/colosseum_s4.json"
+  },
+  "MAGICIAN": {
+   "path_hidden_share": 0.0,
+   "auc100": 0.740774464460066,
+   "final": 0.8757673009037078,
+   "view_seen_share_by": {
+    "5": 0.419,
+    "10": 0.501,
+    "20": 0.604,
+    "50": 0.919,
+    "100": 0.997
+   },
+   "guard": {
+    "max_cam_center_dev": 7.62939453125e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/colosseum_s4.json"
+  }
+ },
+ "s7c": {
+  "panel_0": {
+   "npz": "s7c_neuschwanstein_s3_t0",
+   "red_back_faces": true,
+   "back_share_of_image": 0.0005120766325536063,
+   "sky_share": 0.7297072977582846,
+   "guard_vs_stored_svc_depth": {
+    "mask_agree": 1.0,
+    "max_abs_dz": 0.0
+   },
+   "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/neuschwanstein_s3.json",
+   "final_by_method": {
+    "Seen2Map": 0.9641620151772218,
+    "MAGICIAN": 0.9544708395433885
+   }
+  },
+  "panel_1": {
+   "npz": "s7c_neuschwanstein_s2_t0",
+   "red_back_faces": false,
+   "back_share_of_image": 0.99953836957846,
+   "sky_share": 0.0,
+   "guard_vs_stored_svc_depth": {
+    "mask_agree": 1.0,
+    "max_abs_dz": 0.0
+   },
+   "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/neuschwanstein_s2.json",
+   "final_by_method": {
+    "Seen2Map": 0.7229964106347239,
+    "MAGICIAN": 0.6652804272479501
+   }
+  },
+  "panel_2": {
+   "npz": "s7c_neuschwanstein_s2_t0",
+   "red_back_faces": true,
+   "back_share_of_image": 0.99953836957846,
+   "sky_share": 0.0,
+   "guard_vs_stored_svc_depth": {
+    "mask_agree": 1.0,
+    "max_abs_dz": 0.0
+   },
+   "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/neuschwanstein_s2.json",
+   "final_by_method": {
+    "Seen2Map": 0.7229964106347239,
+    "MAGICIAN": 0.6652804272479501
+   }
+  }
+ }
+}

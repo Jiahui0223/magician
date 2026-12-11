@@ -1,0 +1,5 @@
+group,method,n_decisions,plan_median_s,cycle_median_s
+Unseen-6,OURS,2700,3.2879,3.6713
+Unseen-6,MAG,2700,6.1783,6.4163
+All-14,OURS,6300,3.2117,3.5901
+All-14,MAG,6300,6.0611,6.3291

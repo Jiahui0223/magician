@@ -1,0 +1,405 @@
+{
+ "fig6_v5": {
+  "size_in": [
+   6.875,
+   3.451
+  ],
+  "panel_h_in": 1.0104,
+  "title_pt": 6.5,
+  "columns": {
+   "outdoor_pisa_s0": {
+    "source": "v3",
+    "ellipse_panel_px": [
+     150.5,
+     130.8,
+     200.2,
+     245.6
+    ],
+    "region_px": 17463,
+    "region_share_of_gt_px": 0.1181,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.1325,
+    "mag_only_share_of_gt_px": 0.0928,
+    "title": "Pisa Cathedral",
+    "cov20": {
+     "mag": 0.61391510813,
+     "ours": 0.677213348732
+    },
+    "title_w_in": 0.521,
+    "col_w_in": 0.722,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_redeemer_s0": {
+    "source": "v3",
+    "ellipse_panel_px": [
+     292.5,
+     108.1,
+     261.8,
+     200.3
+    ],
+    "region_px": 17246,
+    "region_share_of_gt_px": 0.1152,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.1643,
+    "mag_only_share_of_gt_px": 0.0199,
+    "title": "Christ the Redeemer",
+    "cov20": {
+     "mag": 0.559290814569,
+     "ours": 0.748471696656
+    },
+    "title_w_in": 0.74,
+    "col_w_in": 0.781,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_eiffel_s2": {
+    "source": "v5",
+    "ellipse_panel_px": [
+     225.5,
+     197.0,
+     92.4,
+     302.1
+    ],
+    "region_px": 10008,
+    "region_share_of_gt_px": 0.113,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.1444,
+    "mag_only_share_of_gt_px": 0.0482,
+    "title": "Eiffel Tower",
+    "cov20": {
+     "mag": 0.588516724796,
+     "ours": 0.680865602448
+    },
+    "title_w_in": 0.463,
+    "col_w_in": 0.722,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_bridge_s3": {
+    "source": "v5",
+    "ellipse_panel_px": [
+     234.0,
+     454.7,
+     452.0,
+     280.6
+    ],
+    "region_px": 87159,
+    "region_share_of_gt_px": 0.4349,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.4246,
+    "mag_only_share_of_gt_px": 0.1922,
+    "title": "Manhattan Bridge",
+    "cov20": {
+     "mag": 0.461172698625,
+     "ours": 0.639209138534
+    },
+    "title_w_in": 0.652,
+    "col_w_in": 0.784,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_barts_s0": {
+    "source": "v5",
+    "ellipse_panel_px": [
+     324.0,
+     391.5,
+     258.5,
+     207.8
+    ],
+    "region_px": 22685,
+    "region_share_of_gt_px": 0.0993,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.4293,
+    "mag_only_share_of_gt_px": 0.0038,
+    "title": "Barts",
+    "cov20": {
+     "mag": 0.535324214263,
+     "ours": 0.889631408583
+    },
+    "title_w_in": 0.185,
+    "col_w_in": 0.932,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": [
+     123.0,
+     222.0,
+     229.9,
+     283.3
+    ],
+    "ellipse2_separation": "bottom edge pulled in by 75 px, keeps 0.823 of the region"
+   },
+   "indoor_oLBMNvg9in8_L2_S50": {
+    "source": "v3",
+    "ellipse_panel_px": [
+     420.5,
+     354.5,
+     231.0,
+     222.6
+    ],
+    "region_px": 17215,
+    "region_share_of_gt_px": 0.09,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.0779,
+    "mag_only_share_of_gt_px": 0.0346,
+    "title": "MP3D Scene 1",
+    "cov20": {
+     "mag": 0.256097934826,
+     "ours": 0.291610890276
+    },
+    "title_w_in": 0.536,
+    "col_w_in": 0.925,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "indoor_8194nk5LbLH_L0_S19": {
+    "source": "v3c",
+    "ellipse_panel_px": [
+     249.4,
+     319.0,
+     482.8,
+     293.6
+    ],
+    "region_px": 45005,
+    "region_share_of_gt_px": 0.1915,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.4287,
+    "mag_only_share_of_gt_px": 0.0497,
+    "title": "MP3D Scene 2",
+    "cov20": {
+     "mag": 0.239664,
+     "ours": 0.681319
+    },
+    "title_w_in": 0.543,
+    "col_w_in": 1.644,
+    "capsule_panel_px": [
+     4.3,
+     6.1,
+     689.4,
+     85.9,
+     39.9
+    ],
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   }
+  }
+ },
+ "fig6_v5_castle": {
+  "size_in": [
+   6.875,
+   2.785
+  ],
+  "panel_h_in": 0.7884,
+  "title_pt": 5.41,
+  "columns": {
+   "outdoor_pisa_s0": {
+    "source": "v3",
+    "ellipse_panel_px": [
+     150.5,
+     130.8,
+     200.2,
+     245.6
+    ],
+    "region_px": 17463,
+    "region_share_of_gt_px": 0.1181,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.1325,
+    "mag_only_share_of_gt_px": 0.0928,
+    "title": "Pisa Cathedral",
+    "cov20": {
+     "mag": 0.61391510813,
+     "ours": 0.677213348732
+    },
+    "title_w_in": 0.521,
+    "col_w_in": 0.564,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_redeemer_s0": {
+    "source": "v3",
+    "ellipse_panel_px": [
+     292.5,
+     108.1,
+     261.8,
+     200.3
+    ],
+    "region_px": 17246,
+    "region_share_of_gt_px": 0.1152,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.1643,
+    "mag_only_share_of_gt_px": 0.0199,
+    "title": "Christ the Redeemer",
+    "cov20": {
+     "mag": 0.559290814569,
+     "ours": 0.748471696656
+    },
+    "title_w_in": 0.74,
+    "col_w_in": 0.609,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_neuschwanstein_s3": {
+    "source": "v4",
+    "ellipse_panel_px": [
+     747.9,
+     271.0,
+     638.2,
+     512.0
+    ],
+    "region_px": 93204,
+    "region_share_of_gt_px": 0.226,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.2503,
+    "mag_only_share_of_gt_px": 0.0279,
+    "title": "Neuschwanstein Castle",
+    "cov20": {
+     "mag": 0.447626752309,
+     "ours": 0.628592230144
+    },
+    "title_w_in": 0.837,
+    "col_w_in": 1.406,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_eiffel_s2": {
+    "source": "v5",
+    "ellipse_panel_px": [
+     225.5,
+     197.0,
+     92.4,
+     302.1
+    ],
+    "region_px": 10008,
+    "region_share_of_gt_px": 0.113,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.1444,
+    "mag_only_share_of_gt_px": 0.0482,
+    "title": "Eiffel Tower",
+    "cov20": {
+     "mag": 0.588516724796,
+     "ours": 0.680865602448
+    },
+    "title_w_in": 0.463,
+    "col_w_in": 0.564,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_bridge_s3": {
+    "source": "v5",
+    "ellipse_panel_px": [
+     234.0,
+     454.7,
+     452.0,
+     280.6
+    ],
+    "region_px": 87159,
+    "region_share_of_gt_px": 0.4349,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.4246,
+    "mag_only_share_of_gt_px": 0.1922,
+    "title": "Manhattan Bridge",
+    "cov20": {
+     "mag": 0.461172698625,
+     "ours": 0.639209138534
+    },
+    "title_w_in": 0.652,
+    "col_w_in": 0.612,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "outdoor_barts_s0": {
+    "source": "v5",
+    "ellipse_panel_px": [
+     324.0,
+     391.5,
+     258.5,
+     207.8
+    ],
+    "region_px": 22685,
+    "region_share_of_gt_px": 0.0993,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.4293,
+    "mag_only_share_of_gt_px": 0.0038,
+    "title": "Barts",
+    "cov20": {
+     "mag": 0.535324214263,
+     "ours": 0.889631408583
+    },
+    "title_w_in": 0.185,
+    "col_w_in": 0.727,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": [
+     123.0,
+     218.0,
+     229.9,
+     275.3
+    ],
+    "ellipse2_separation": "bottom edge pulled in by 83 px, keeps 0.810 of the region"
+   },
+   "indoor_oLBMNvg9in8_L2_S50": {
+    "source": "v3",
+    "ellipse_panel_px": [
+     420.5,
+     354.5,
+     231.0,
+     222.6
+    ],
+    "region_px": 17215,
+    "region_share_of_gt_px": 0.09,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.0779,
+    "mag_only_share_of_gt_px": 0.0346,
+    "title": "MP3D Scene 1",
+    "cov20": {
+     "mag": 0.256097934826,
+     "ours": 0.291610890276
+    },
+    "title_w_in": 0.536,
+    "col_w_in": 0.722,
+    "capsule_panel_px": null,
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   },
+   "indoor_8194nk5LbLH_L0_S19": {
+    "source": "v3c",
+    "ellipse_panel_px": [
+     249.4,
+     319.0,
+     482.8,
+     293.6
+    ],
+    "region_px": 45005,
+    "region_share_of_gt_px": 0.1915,
+    "core_erosion_px": 0,
+    "ours_only_share_of_gt_px": 0.4287,
+    "mag_only_share_of_gt_px": 0.0497,
+    "title": "MP3D Scene 2",
+    "cov20": {
+     "mag": 0.239664,
+     "ours": 0.681319
+    },
+    "title_w_in": 0.543,
+    "col_w_in": 1.283,
+    "capsule_panel_px": [
+     5.4,
+     2.2,
+     686.6,
+     89.8,
+     43.8
+    ],
+    "ellipse2_panel_px": null,
+    "ellipse2_separation": null
+   }
+  }
+ },
+ "rule": "EXP9 Fig. 6 v5 -- composite + red highlight ellipses (seen2scene env, CPU only; no rendering, panels are read as PNG).\nColumns (user 2026-11-16): Pisa s0 | Christ the Redeemer s0 | Eiffel Tower s2 | Manhattan Bridge s3 | Barts s0 | MP3D Scene 1 | MP3D Scene 2\n  v3 panels (unchanged): pisa, redeemer, MP3D Scene 1 = oLBMNvg9in8 L2 S50 (fig6_v4/v3_kept/panels = fig6_v3_sources/panels)\n  v3 indoor candidate panel (unchanged): MP3D Scene 2 = 8194nk5LbLH L0 S19 (fig6_v3_sources/indoor_candidates/panels; VALSEL)\n  v5 panels (f6v5_render.py): eiffel s2, bridge s3, barts s0 (barts: back faces culled, as fig6_v4/interior_cull)\n  optional variant (--with_castle): Neuschwanstein s3 as column 3 (fig6_v4 panel; it is also the Fig. 1 teaser scene)\nRed ellipse (rows 2 and 3, same place in both rows; same camera within a column):\n  ours_only = panel pixels where the Ours panel shows observed surface and the MAGICIAN panel shows none (white = no observed surface;\n  a pixel is \"surface\" if any channel < 255; pure-white texture can only hide pixels, never create MAGICIAN-empty ones);\n  close (3x3, CLOSE_IT iterations), keep the largest connected region, ellipse around its bounding box (x 1.10 / 1.06), clamped inside the panel.\n  If that ellipse would cover > 50 % of the panel (only Barts: MAGICIAN missed most of the room), the region is eroded in 5 px steps\n  until the ellipse of its largest core (dilated back, inside the region) covers <= 25 % of the panel.\n  = the rule of the Fig. 1 teaser V5-1 (f1_compose_v5.ours_only_ellipse) on the panel pixels.  No hand placement.\nCov@20 under rows 2-3 as in v3/v4 (outdoor: official coverage; indoor: C_obs), from the validated mask manifests.\nOutputs: fig/fig6/fig6_v5/fig6_v5{,_castle}.{pdf,png}, panels_circled/<case>__{mag,ours}.png (ellipse burnt in, for hand layout),\nellipses.json."
+}

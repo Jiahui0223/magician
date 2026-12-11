@@ -125,7 +125,7 @@ ps -eo pid,args | awk '$2=="bash" && $3 ~ /frf_full_queue2?\.sh$/'
 - **新增**：
   - 可达性过滤 `FRF_REACH_FILTER=1`，对应官方 `gaussian.py:1244-1257`，说明见 `PROTOCOL_ADAPTATION.md` F1b 第 5 条；
   - 任务生成器 `scripts/frf_queue_tasks.py`：每条 episode 生成一个任务 = 闭环 + 官方回放；metrics 已存在、或同名任务在 pending / running / done 中的，一律跳过；任务内部用 mkdir 加锁。
-- **只用共享队列** `work_dirs/cvpr_results/gpu_queue`：worker 脚本是 `experiments/cvpr_results/scripts/gpu_queue_worker.sh`，gpu114 和 gpu115 上各 4 个 worker，每张 GPU 同时只跑一个任务。**不直接起 GPU 进程，不用 Slurm。**
+- **只用共享队列** `work_dirs/cvpr_results/gpu_queue`：worker 脚本是 `experiments/cvpr_results/fig/scripts/gpu_queue_worker.sh`，gpu114 和 gpu115 上各 4 个 worker，每张 GPU 同时只跑一个任务。**不直接起 GPU 进程，不用 Slurm。**
 - **冒烟**（2026-11-12 19:28–19:32，gpu115 GPU 1，redeemer s1，20 步）：两个变体都是 rc = 0、回放逐位一致、过滤器开启。
   - f1c4：cov@20 0.4061；
   - v4：cov@20 0.2184；

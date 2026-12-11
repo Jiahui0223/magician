@@ -1,0 +1,141 @@
+{
+ "variant": "fig1_teaser_v5-3",
+ "inputs": {
+  "scale": 0.89,
+  "castle": "neuschwanstein_s3_v51wide_b",
+  "c_max": 1.0,
+  "margin": 0.03,
+  "bottom": 0.05,
+  "band_lw": 1.1125,
+  "tag": "fig1_teaser_v5-3",
+  "occ_alpha": 0.32,
+  "occ_min_px": 10.0,
+  "bg": "transparent",
+  "legend_x": 0.08900000000000001,
+  "legend_y": 0.026699999999999998,
+  "legend_w": 0.9256000000000001
+ },
+ "tiles": {
+  "A": {
+   "left": "alhambra_s1_v48a_az060",
+   "skin": "alhambra_s1_V3-T0-D1_v48a",
+   "gamma": 1.0,
+   "path_hidden_share": 0.0,
+   "bin_area_share": [
+    0.586,
+    0.133,
+    0.244,
+    0.003
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.21,
+    "p90": 0.832,
+    "max": 1.116
+   }
+  },
+  "B": {
+   "left": "dunnottar_s2_v48d_az180",
+   "skin": "dunnottar_s2_V3-T0-D1_v48d",
+   "gamma": 0.6,
+   "path_hidden_share": 0.414,
+   "bin_area_share": [
+    0.588,
+    0.284,
+    0.088,
+    0.022
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.125,
+    "p90": 0.813,
+    "max": 1.586
+   }
+  },
+  "C": {
+   "left": "pantheon_s1_v44_az315",
+   "skin": "pantheon_s1_V3-T0-D1_v42",
+   "gamma": 1.0,
+   "path_hidden_share": 0.0,
+   "bin_area_share": [
+    0.584,
+    0.105,
+    0.302,
+    0.001
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.135,
+    "p90": 0.354,
+    "max": 0.832
+   }
+  },
+  "D": {
+   "left": "eiffel_s2_v44_az045",
+   "skin": "eiffel_s2_V3-T0-D1_v42",
+   "gamma": 1.0,
+   "path_hidden_share": 0.092,
+   "bin_area_share": [
+    0.697,
+    0.254,
+    0.034,
+    0.0
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.189,
+    "p90": 0.463,
+    "max": 0.998
+   }
+  }
+ },
+ "right": {
+  "castle": "neuschwanstein_s3_v51wide_b",
+  "camera": {
+   "az": [
+    90.0
+   ],
+   "el": [
+    35.0
+   ],
+   "margin": 0.72,
+   "shift": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "ss": 2
+  },
+  "page_in": [
+   6.875,
+   2.3318
+  ],
+  "placement": {
+   "c": 0.94,
+   "px": [
+    912,
+    569
+   ],
+   "x0": 5.2634,
+   "y_top": 0.34,
+   "y_bot": 1.3335,
+   "w_in": 1.52,
+   "h_in": 0.9483,
+   "sc": 0.0016,
+   "seam_a": 1.5427,
+   "seam_yL": 1.3418,
+   "seam_yR": 1.2742
+  },
+  "ellipse_display_px_c1": [
+   688.5,
+   309.0,
+   607.2,
+   509.86
+  ],
+  "ellipse_region_share_of_frame": 0.0508,
+  "visible_roi_seen_by_20": {
+   "mag": 0.549,
+   "ours": 0.816
+  },
+  "cov20_official_record_only": {
+   "mag": 0.44762675230947596,
+   "ours": 0.6285922301436727
+  }
+ }
+}

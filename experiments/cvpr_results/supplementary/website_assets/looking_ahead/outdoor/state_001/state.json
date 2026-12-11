@@ -1,0 +1,974 @@
+{
+ "id": "outdoor_state_001",
+ "domain": "outdoor",
+ "dataset": "MACARONS++",
+ "scene_id": "alhambra",
+ "scene_name": "Alhambra",
+ "start": 0,
+ "step": 10,
+ "views_observed": 11,
+ "fop_case": "outdoor_case_002",
+ "planner": {
+  "name": "D1",
+  "model": "Seen2Map (V3-T0 checkpoint, sha256 7ed0ddd7...)",
+  "score_definition": "D1 two-step lookahead score (lambda = 0), as computed by d_policy.py: Q(c) = max over second views c2 of mean over the K = 4 samples k of V_k({c, c2}); c2 ranges over the settings-grid neighbours of c (6 moves + 4 rotations; unvisited first; c itself and moves whose straight segment crosses the known surface band are excluded); if c has no admissible neighbour, Q(c) is its one-step mean value. V_k(S) = sum over the 1 x 1 x 1 runtime-unit cells that contain a predicted first hit of a view in S (sample k) lying inside the planning domain and farther than 1 runtime unit from every observed sample point (the stored 10 % depth samples of steps 0..t), each cell weighted by the max over its hits of min((z / z0)^2, 1), z = predicted z-depth, z0 = constant of the scene.",
+  "score_unit": "depth-weighted count of new 1 x 1 x 1 scene-unit cells (weight <= 1; z0 = 39.51 scene units)",
+  "selection_rule": "m_score.choose: argmax of the D1 scores, lowest index on ties (fallback only if every score is 0)",
+  "lookahead_depth": 2,
+  "samples_used_for_score": 4,
+  "sample_shown_in_images": 0,
+  "candidate_index": "0-based planner index (c0 ... c8)"
+ },
+ "depth_visualization": {
+  "unit": "scene units",
+  "unit_long": "Macarons++ scene units (non-metric; runtime frame = mesh OBJ x 10)",
+  "min_depth": 0.0,
+  "max_depth": 70.0,
+  "colormap": "viridis_r",
+  "nohit_color": "#BFBFBF",
+  "colorbar": "depth_colorbar.png"
+ },
+ "new_geometry_visualization": {
+  "new_color": "#269D7B",
+  "next_view_new_color": "#8CCFB8",
+  "no_new_color": "#E3E6EA",
+  "nohit_color": "#BFBFBF",
+  "hidden_alpha": 0.35,
+  "frustum_selected": "#9472CF",
+  "frustum_other": "#9AA1AB"
+ },
+ "overview": {
+  "width": 1600,
+  "height": 900,
+  "base": "scene_base.png",
+  "all": "scene_all.png",
+  "current_camera_px": [
+   1163.2,
+   550.4
+  ],
+  "view": {
+   "azimuth_deg": 326.00000442801604,
+   "elevation_deg": 35.0
+  }
+ },
+ "selected_candidate": "c4",
+ "candidates": [
+  {
+   "id": "c0",
+   "index": 0,
+   "pose_idx": [
+    4,
+    4,
+    9,
+    1,
+    5
+   ],
+   "frustum_px": {
+    "apex": [
+     1057.2,
+     591.4
+    ],
+    "corners": [
+     [
+      853.5,
+      561.5
+     ],
+     [
+      1085.4,
+      471.8
+     ],
+     [
+      1129.3,
+      620.6
+     ],
+     [
+      897.4,
+      710.3
+     ]
+    ]
+   },
+   "predicted_gain": 721.8807870508792,
+   "rank": 5,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 255.53426804020904,
+   "one_step_gain_sample0": 173.36071349298666,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.19517543859649122,
+   "new_ray_share_sample0": 0.18023574561403508,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c0_pred_depth.png",
+    "new_in_view": "c0_new_in_view.png",
+    "new_layer": "c0_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c0_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c1",
+   "index": 1,
+   "pose_idx": [
+    5,
+    3,
+    9,
+    1,
+    5
+   ],
+   "frustum_px": {
+    "apex": [
+     1163.2,
+     608.5
+    ],
+    "corners": [
+     [
+      959.4,
+      578.7
+     ],
+     [
+      1191.3,
+      489.0
+     ],
+     [
+      1235.2,
+      637.7
+     ],
+     [
+      1003.3,
+      727.4
+     ]
+    ]
+   },
+   "predicted_gain": 400.77369398357587,
+   "rank": 9,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 40.65151974323019,
+   "one_step_gain_sample0": 59.77789666121805,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.23876096491228072,
+   "new_ray_share_sample0": 0.21038925438596492,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c1_pred_depth.png",
+    "new_in_view": "c1_new_in_view.png",
+    "new_layer": "c1_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c1_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c2",
+   "index": 2,
+   "pose_idx": [
+    5,
+    4,
+    9,
+    0,
+    5
+   ],
+   "frustum_px": {
+    "apex": [
+     1163.2,
+     550.4
+    ],
+    "corners": [
+     [
+      971.2,
+      594.9
+     ],
+     [
+      1203.1,
+      505.2
+     ],
+     [
+      1279.1,
+      634.1
+     ],
+     [
+      1047.2,
+      723.9
+     ]
+    ]
+   },
+   "predicted_gain": 533.1347677533664,
+   "rank": 7,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 158.4400029187873,
+   "one_step_gain_sample0": 180.06919305476134,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.5127467105263158,
+   "new_ray_share_sample0": 0.49300986842105265,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c2_pred_depth.png",
+    "new_in_view": "c2_new_in_view.png",
+    "new_layer": "c2_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c2_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c3",
+   "index": 3,
+   "pose_idx": [
+    5,
+    4,
+    9,
+    1,
+    4
+   ],
+   "frustum_px": {
+    "apex": [
+     1163.2,
+     550.4
+    ],
+    "corners": [
+     [
+      1028.9,
+      457.5
+     ],
+     [
+      1308.4,
+      463.1
+     ],
+     [
+      1305.7,
+      619.6
+     ],
+     [
+      1026.1,
+      614.0
+     ]
+    ]
+   },
+   "predicted_gain": 881.6301037193688,
+   "rank": 3,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 315.4532143871215,
+   "one_step_gain_sample0": 313.84533937969985,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.22176535087719298,
+   "new_ray_share_sample0": 0.22012061403508773,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c3_pred_depth.png",
+    "new_in_view": "c3_new_in_view.png",
+    "new_layer": "c3_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c3_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c4",
+   "index": 4,
+   "pose_idx": [
+    5,
+    4,
+    9,
+    1,
+    6
+   ],
+   "frustum_px": {
+    "apex": [
+     1163.2,
+     550.4
+    ],
+    "corners": [
+     [
+      967.8,
+      594.9
+     ],
+     [
+      1063.4,
+      444.2
+     ],
+     [
+      1137.2,
+      571.0
+     ],
+     [
+      1041.6,
+      721.8
+     ]
+    ]
+   },
+   "predicted_gain": 1147.8604001227068,
+   "rank": 1,
+   "is_selected": true,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 582.9151803779694,
+   "one_step_gain_sample0": 571.6803828471748,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.375,
+   "new_ray_share_sample0": 0.3723958333333333,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": 373.4439189538731,
+   "images": {
+    "pred_depth": "c4_pred_depth.png",
+    "new_in_view": "c4_new_in_view.png",
+    "new_layer": "c4_new_layer.png",
+    "gt_depth": "c4_gt_depth.png",
+    "next_new_layer": "c4_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c5",
+   "index": 5,
+   "pose_idx": [
+    5,
+    4,
+    9,
+    2,
+    5
+   ],
+   "frustum_px": {
+    "apex": [
+     1163.2,
+     550.4
+    ],
+    "corners": [
+     [
+      971.2,
+      466.2
+     ],
+     [
+      1203.1,
+      376.5
+     ],
+     [
+      1203.1,
+      505.2
+     ],
+     [
+      971.2,
+      594.9
+     ]
+    ]
+   },
+   "predicted_gain": 417.5316660073365,
+   "rank": 8,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 3.5594391106772436,
+   "one_step_gain_sample0": 3.351423370439718,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.00041118421052631577,
+   "new_ray_share_sample0": 0.0005482456140350877,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c5_pred_depth.png",
+    "new_in_view": "c5_new_in_view.png",
+    "new_layer": "c5_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c5_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c6",
+   "index": 6,
+   "pose_idx": [
+    5,
+    4,
+    10,
+    1,
+    5
+   ],
+   "frustum_px": {
+    "apex": [
+     1235.4,
+     611.7
+    ],
+    "corners": [
+     [
+      1031.6,
+      581.9
+     ],
+     [
+      1263.5,
+      492.2
+     ],
+     [
+      1307.4,
+      641.0
+     ],
+     [
+      1075.5,
+      730.7
+     ]
+    ]
+   },
+   "predicted_gain": 1007.4426577764827,
+   "rank": 2,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 446.8562378698291,
+   "one_step_gain_sample0": 397.2659885095305,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.4683388157894737,
+   "new_ray_share_sample0": 0.45586622807017546,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c6_pred_depth.png",
+    "new_in_view": "c6_new_in_view.png",
+    "new_layer": "c6_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c6_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c7",
+   "index": 7,
+   "pose_idx": [
+    5,
+    5,
+    9,
+    1,
+    5
+   ],
+   "frustum_px": {
+    "apex": [
+     1163.2,
+     492.2
+    ],
+    "corners": [
+     [
+      959.4,
+      462.4
+     ],
+     [
+      1191.3,
+      372.7
+     ],
+     [
+      1235.2,
+      521.4
+     ],
+     [
+      1003.3,
+      611.1
+     ]
+    ]
+   },
+   "predicted_gain": 824.5909974427699,
+   "rank": 4,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 221.80151740433112,
+   "one_step_gain_sample0": 220.53207510296676,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.06085526315789474,
+   "new_ray_share_sample0": 0.05633223684210526,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c7_pred_depth.png",
+    "new_in_view": "c7_new_in_view.png",
+    "new_layer": "c7_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c7_next_new_layer.png"
+   }
+  },
+  {
+   "id": "c8",
+   "index": 8,
+   "pose_idx": [
+    6,
+    4,
+    9,
+    1,
+    5
+   ],
+   "frustum_px": {
+    "apex": [
+     1269.1,
+     509.4
+    ],
+    "corners": [
+     [
+      1065.4,
+      479.6
+     ],
+     [
+      1297.3,
+      389.8
+     ],
+     [
+      1341.2,
+      538.6
+     ],
+     [
+      1109.3,
+      628.3
+     ]
+    ]
+   },
+   "predicted_gain": 687.9426050526974,
+   "rank": 6,
+   "is_selected": false,
+   "eligible_for_selection": true,
+   "visited_before": false,
+   "one_step_gain": 188.1611661124819,
+   "one_step_gain_sample0": 213.8170341437367,
+   "unknown_ray_share": 1.0,
+   "generated_hit_share": 0.16625548245614036,
+   "new_ray_share_sample0": 0.14788925438596492,
+   "actual_gain": null,
+   "actual_one_step_gain_eval_only": null,
+   "images": {
+    "pred_depth": "c8_pred_depth.png",
+    "new_in_view": "c8_new_in_view.png",
+    "new_layer": "c8_new_layer.png",
+    "gt_depth": null,
+    "next_new_layer": "c8_next_new_layer.png"
+   }
+  }
+ ],
+ "combined": {
+  "description": "D1 scores each candidate c together with its best next view c2 (two consecutive views, per-sample union of their new cells, mean over the 4 samples). predicted_gain = the score of this best pair; the planner executes only c (it re-plans at the next step).",
+  "paths": [
+   {
+    "root": "c0",
+    "second_view_pose_idx": [
+     4,
+     4,
+     10,
+     1,
+     5
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1129.4,
+      652.7
+     ],
+     "corners": [
+      [
+       925.7,
+       622.9
+      ],
+      [
+       1157.6,
+       533.2
+      ],
+      [
+       1201.5,
+       681.9
+      ],
+      [
+       969.6,
+       771.7
+      ]
+     ]
+    },
+    "score": 721.8807870508792,
+    "per_sample_union_value": [
+     583.7031664280796,
+     923.6547603117125,
+     382.12449692316443,
+     998.0407245405604
+    ],
+    "root_one_step_gain": 255.53426804020904,
+    "nodes_scored": 9
+   },
+   {
+    "root": "c1",
+    "second_view_pose_idx": [
+     5,
+     3,
+     9,
+     1,
+     6
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1163.2,
+      608.5
+     ],
+     "corners": [
+      [
+       967.8,
+       653.1
+      ],
+      [
+       1063.4,
+       502.3
+      ],
+      [
+       1137.2,
+       629.1
+      ],
+      [
+       1041.6,
+       779.9
+      ]
+     ]
+    },
+    "score": 400.77369398357587,
+    "per_sample_union_value": [
+     409.4048070769296,
+     436.12448754004276,
+     182.9815470539896,
+     574.5839342633413
+    ],
+    "root_one_step_gain": 40.65151974323019,
+    "nodes_scored": 9
+   },
+   {
+    "root": "c2",
+    "second_view_pose_idx": [
+     5,
+     5,
+     9,
+     0,
+     5
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1163.2,
+      492.2
+     ],
+     "corners": [
+      [
+       971.2,
+       536.7
+      ],
+      [
+       1203.1,
+       447.0
+      ],
+      [
+       1279.1,
+       576.0
+      ],
+      [
+       1047.2,
+       665.7
+      ]
+     ]
+    },
+    "score": 533.1347677533664,
+    "per_sample_union_value": [
+     511.914954898201,
+     598.853931232791,
+     406.85522190060885,
+     614.914962981865
+    ],
+    "root_one_step_gain": 158.4400029187873,
+    "nodes_scored": 8
+   },
+   {
+    "root": "c3",
+    "second_view_pose_idx": [
+     5,
+     4,
+     10,
+     1,
+     4
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1235.4,
+      611.7
+     ],
+     "corners": [
+      [
+       1101.1,
+       518.9
+      ],
+      [
+       1380.6,
+       524.5
+      ],
+      [
+       1377.9,
+       680.9
+      ],
+      [
+       1098.3,
+       675.3
+      ]
+     ]
+    },
+    "score": 881.6301037193688,
+    "per_sample_union_value": [
+     910.7078285199474,
+     782.6374970254313,
+     1081.6807837013296,
+     751.4943056307669
+    ],
+    "root_one_step_gain": 315.4532143871215,
+    "nodes_scored": 9
+   },
+   {
+    "root": "c4",
+    "second_view_pose_idx": [
+     5,
+     4,
+     9,
+     1,
+     7
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1163.2,
+      550.4
+     ],
+     "corners": [
+      [
+       1050.8,
+       652.3
+      ],
+      [
+       973.7,
+       498.1
+      ],
+      [
+       1049.2,
+       597.1
+      ],
+      [
+       1126.3,
+       751.3
+      ]
+     ]
+    },
+    "score": 1147.8604001227068,
+    "per_sample_union_value": [
+     1033.1694146178224,
+     1235.2623767758869,
+     703.8793979637318,
+     1619.1304111333861
+    ],
+    "root_one_step_gain": 582.9151803779694,
+    "nodes_scored": 9
+   },
+   {
+    "root": "c5",
+    "second_view_pose_idx": [
+     5,
+     4,
+     9,
+     2,
+     6
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1163.2,
+      550.4
+     ],
+     "corners": [
+      [
+       987.5,
+       534.8
+      ],
+      [
+       1083.2,
+       384.0
+      ],
+      [
+       1083.2,
+       512.6
+      ],
+      [
+       987.5,
+       663.4
+      ]
+     ]
+    },
+    "score": 417.5316660073365,
+    "per_sample_union_value": [
+     432.3173049683625,
+     749.521586876086,
+     226.45240304196122,
+     261.83536914293666
+    ],
+    "root_one_step_gain": 3.5594391106772436,
+    "nodes_scored": 9
+   },
+   {
+    "root": "c6",
+    "second_view_pose_idx": [
+     5,
+     4,
+     10,
+     1,
+     4
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1235.4,
+      611.7
+     ],
+     "corners": [
+      [
+       1101.1,
+       518.9
+      ],
+      [
+       1380.6,
+       524.5
+      ],
+      [
+       1377.9,
+       680.9
+      ],
+      [
+       1098.3,
+       675.3
+      ]
+     ]
+    },
+    "score": 1007.4426577764827,
+    "per_sample_union_value": [
+     963.2124164056354,
+     1051.1100984015266,
+     1021.547724298325,
+     993.9003920004443
+    ],
+    "root_one_step_gain": 446.8562378698291,
+    "nodes_scored": 8
+   },
+   {
+    "root": "c7",
+    "second_view_pose_idx": [
+     5,
+     5,
+     10,
+     1,
+     5
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1235.4,
+      553.6
+     ],
+     "corners": [
+      [
+       1031.6,
+       523.8
+      ],
+      [
+       1263.5,
+       434.1
+      ],
+      [
+       1307.4,
+       582.8
+      ],
+      [
+       1075.5,
+       672.5
+      ]
+     ]
+    },
+    "score": 824.5909974427699,
+    "per_sample_union_value": [
+     834.2467231882929,
+     862.0217067161416,
+     620.5048209828954,
+     981.5907388837501
+    ],
+    "root_one_step_gain": 221.80151740433112,
+    "nodes_scored": 8
+   },
+   {
+    "root": "c8",
+    "second_view_pose_idx": [
+     6,
+     4,
+     9,
+     1,
+     6
+    ],
+    "second_view_is_candidate": null,
+    "second_view_frustum_px": {
+     "apex": [
+      1269.1,
+      509.4
+     ],
+     "corners": [
+      [
+       1073.7,
+       554.0
+      ],
+      [
+       1169.4,
+       403.2
+      ],
+      [
+       1243.2,
+       530.0
+      ],
+      [
+       1147.5,
+       680.8
+      ]
+     ]
+    },
+    "score": 687.9426050526974,
+    "per_sample_union_value": [
+     615.4496124991683,
+     820.9217190502206,
+     357.7009785423296,
+     957.6981101190711
+    ],
+    "root_one_step_gain": 188.1611661124819,
+    "nodes_scored": 9
+   }
+  ],
+  "chosen": {
+   "candidate": "c4",
+   "second_view_pose_idx": [
+    5,
+    4,
+    9,
+    1,
+    7
+   ]
+  }
+ },
+ "checks": {
+  "scores_match_planner_log": true,
+  "selected_matches_log": true,
+  "next_pose_is_selected": true,
+  "replay_checks": {
+   "grid_sha256_equal_log": true,
+   "one_step_values_bitwise_equal_log": true,
+   "h0_distp1_bitwise_equal_log": true,
+   "d1_scores_bitwise_equal_log": true,
+   "per_root_equal_log": true,
+   "pick_is_argmax_lowest": true,
+   "ckpt_sha256": true,
+   "n_calls_step_t": 4,
+   "n_second_layer_views": 46,
+   "best_path_q_recomputed_bitwise": true,
+   "score_equals_best_q": true,
+   "next_pose_is_pick": true,
+   "all_ok": true
+  }
+ }
+}

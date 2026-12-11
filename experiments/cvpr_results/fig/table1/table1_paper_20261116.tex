@@ -1,0 +1,58 @@
+% Table 1 as delivered by the user on 2026-11-16 (paper version, hand-formatted; All-14 Macarons++ x 5 starts / MP3D ALL-22 x 2 starts).
+% Stored verbatim below. Every value, bold and underline is re-derived from the episode records by
+% experiments/cvpr_results/fig/scripts/make_table1_1.py (check result: fig/table1_1/table1_check.csv); do not edit the numbers by hand.
+% Table 1: Main quantitative comparison
+\begin{table*}[t]
+    \caption{\textbf{Quantitative comparison on indoor and outdoor active 3D mapping benchmarks.} We report the area under the coverage curve (AUC) and surface coverage at different exploration steps. Outdoor evaluation uses 100 steps on Macarons++, while indoor evaluation uses 150 steps on MP3D. Higher is better; bold and underlined values indicate the best and second-best results, respectively.}
+    \label{tab:main}
+    \centering
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}lcccccccccccc@{}}
+        \toprule
+        & \multicolumn{6}{c}{\textbf{Outdoor $\cdot$ 100 steps}}
+        & \multicolumn{6}{c}{\textbf{Indoor $\cdot$ 150 steps}} \\
+        \cmidrule(lr){2-7} \cmidrule(l){8-13}
+        Method & AUC@20 & AUC@50 & AUC@100 & Cov@20 & Cov@50 & Final@100
+               & AUC@20 & AUC@50 & AUC@150 & Cov@20 & Cov@50 & Final@150 \\
+        \midrule
+
+        Random Walk$^\dagger$
+        & 0.144 & 0.248 & 0.353 & 0.226 & 0.384 & 0.517
+        & 0.121 & 0.181 & 0.309 & 0.173 & 0.270 & 0.436 \\
+
+        SCONE
+        & 0.308 & 0.431 & 0.520
+        & 0.441 & 0.565 & 0.629
+        & \underline{0.224} & \underline{0.317} & \underline{0.442}
+        & \underline{0.315} & 0.430 & \underline{0.559} \\
+
+        MACARONS$^\dagger$
+        & \underline{0.352} & 0.540 & 0.660
+        & \underline{0.538} & 0.741 & 0.810
+        & \textcolor{gray}{--} & \textcolor{gray}{--} & \textcolor{gray}{--}
+        & \textcolor{gray}{--} & \textcolor{gray}{--} & \textcolor{gray}{--} \\
+
+        FisherRF (Full)
+        & 0.145 & 0.250 & 0.367
+        & 0.222 & 0.406 & 0.543
+        & 0.110 & 0.189 & 0.339
+        & 0.162 & 0.308 & 0.490 \\
+
+        MAGICIAN
+        & 0.307 & \underline{0.544} & \underline{0.711}
+        & 0.537 & \underline{0.806} & \underline{0.906}
+        & 0.176 & 0.290 & 0.434
+        & 0.264 & \underline{0.437} & 0.540 \\
+
+        \midrule
+        \textbf{Seen2Map\textsuperscript{Ours}}
+        & \textbf{0.420} & \textbf{0.633} & \textbf{0.763}
+        & \textbf{0.646} & \textbf{0.854} & \textbf{0.911}
+        & \textbf{0.237} & \textbf{0.360} & \textbf{0.539}
+        & \textbf{0.353} & \textbf{0.508} & \textbf{0.699} \\
+        \bottomrule
+    \end{tabular}%
+    }
+\end{table*}

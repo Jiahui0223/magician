@@ -1,0 +1,116 @@
+{
+ "az": 135.0,
+ "el": 35.0,
+ "scores": {
+  "135/35": {
+   "gt_px": 13817,
+   "l0_exactly_one": 6636,
+   "l0_mag_only": 122,
+   "l0_ours_only": 6514,
+   "silhouette_exactly_one": 6051,
+   "probe_px": [
+    137,
+    149
+   ]
+  }
+ },
+ "aspect": 1.084692339034518,
+ "aspect_unclamped": 1.084692339034518,
+ "cull_backfaces": true,
+ "view_rule": "v5: user-directed local view (f6v5_views.py contact sheet); renderer and masks = fig6_v4",
+ "center": [
+  3.628114700317383,
+  14.021255493164062,
+  -0.10847997665405273
+ ],
+ "camera": {
+  "azimuth_deg": 135.0,
+  "elevation_deg": 35.0,
+  "eye_distance": 105.97444152832031,
+  "look_at": [
+   3.628114700317383,
+   14.021255493164062,
+   -0.10847997665405273
+  ],
+  "world_units_per_output_px": 0.023038044640080847,
+  "ortho_min_x": -18.397943821807406,
+  "ortho_max_x": 20.029514637847445,
+  "ortho_min_y": -17.640052166839144,
+  "ortho_max_y": 20.787406292815707,
+  "znear": 80.64591217041016,
+  "zfar": 127.67472839355469,
+  "R": [
+   [
+    0.7071067690849304,
+    -0.4055797755718231,
+    -0.5792279839515686
+   ],
+   [
+    -0.0,
+    0.8191521167755127,
+    -0.5735763907432556
+   ],
+   [
+    0.7071067690849304,
+    0.4055797755718231,
+    0.5792279839515686
+   ]
+  ],
+  "T": [
+   -2.488758087158203,
+   -9.97005844116211,
+   116.18104553222656
+  ],
+  "tiling_check": {
+   "tile_px": 128,
+   "max_tile_projection_offset_px": 0.0001220703125,
+   "rule_v4": "in-tile sampled points",
+   "max_tile_projection_offset_px_all_points": 0.00274658203125,
+   "share_px_other_face_tile_vs_half_tile": 3.910636223736219e-05
+  },
+  "layer0_vs_plain_render": {
+   "rule": "layer 0 of the K-layer tiles vs the 1-layer tiled render (same tiles)",
+   "share_px_other_face": 0.0
+  },
+  "overlay_check": {
+   "n_points_tested": 2082,
+   "n_projected_inside": 2082,
+   "n_depth_match_eps": 910,
+   "depth_match_share_of_inside": 0.4370797276496887
+  },
+  "azimuth_rule_score": "union_observed_px",
+  "natural_aspect": 1.084692339034518,
+  "panel_aspect": 1.084692339034518,
+  "panel_px": [
+   556,
+   603
+  ],
+  "render_px": [
+   1668,
+   1809
+  ],
+  "supersampling": 3,
+  "k_layers": 48,
+  "bbox_screen_px": [
+   32.1953125,
+   1635.8046875,
+   34.78851318359375,
+   1774.2115478515625
+  ],
+  "cull_backfaces": true,
+  "projection": "orthographic (FoVOrthographicCameras)",
+  "layer_points": {
+   "n_layer_points": 3086306,
+   "share_beyond_tau": 0.0
+  },
+  "share_gt_pixels_all_k_layers_filled": 0.0,
+  "gpu_peak_gb": 2.0510592,
+  "wall_s": 75.34195685386658
+ },
+ "pixel_share_of_gt_pixels": {
+  "gt": 1.0,
+  "mag": 0.3965594458464122,
+  "ours": 0.8254629138972581
+ },
+ "mesh_sha256": "261af81baa70ad3557a99fb7e06563101a259819dfcea10123b15a85911a45e6"
+}

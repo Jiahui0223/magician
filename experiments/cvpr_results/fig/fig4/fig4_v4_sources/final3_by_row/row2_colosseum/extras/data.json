@@ -1,0 +1,156 @@
+{
+ "case": "outdoor_colosseum_s3_t0",
+ "colormap": "viridis_r",
+ "cpu_guards": {
+  "A1_candidate_pose": true,
+  "A2_candidate_full_image_vs_svc_t1_zbuf": true,
+  "A3_candidate_gt_cells_vs_state_real_depth": true,
+  "A4_gt_hit_points_cpu_vs_raster": true,
+  "C1_current_full_image_vs_svc_t_zbuf": true,
+  "R_eq_svc_t_legal_R_pick": true,
+  "T_eq_svc_t_legal_T_pick": true,
+  "candidate_gt_cells_bitwise": true,
+  "current_zbuf_eq_stored_bitwise": true,
+  "real_depth_eq_svc_t1_zbuf_2_4": true,
+  "real_valid_eq_svc_t1_mask_lt70": true,
+  "render_cand_R_eq_state_R": true,
+  "render_cand_T_eq_state_T": true,
+  "render_pick_eq_state_pick": true,
+  "svc_t1_R_eq_candidate_R": true,
+  "svc_t1_pose_idx_eq_legal_idx_pick": true
+ },
+ "cur_depth_ownscale": [
+  5.0,
+  70.0
+ ],
+ "cur_depth_share_outside_row_scale": 0.036026200873362446,
+ "depth_unit": "scene units",
+ "domain": "outdoor",
+ "flip_share_on_unknown": 0.1614716402657128,
+ "gt_hits_unknown_in_roi_share": 0.977697,
+ "invalid_colour": "#D9D9D9",
+ "known_identical_share_case": 1.0,
+ "known_rays_samples_identical_share_pool": 1.0,
+ "known_rays_vs_gt": {
+  "known_empty_rays": 3092,
+  "known_empty_rays_gt_no_surface_share": 0.5986416558861578,
+  "known_surface_median_abs_diff_to_gt": 0.09107447663977197,
+  "known_surface_p90_abs_diff_to_gt": 0.22283465745728112,
+  "known_surface_rays": 290
+ },
+ "known_share": 0.46354166666666663,
+ "n_eligible": 35,
+ "pick": 5,
+ "pool_median_flip": 0.046061,
+ "rank": 32,
+ "render_meta": {
+  "camera": "sensor FoVPerspectiveCameras(R, T of the svc record), fov 60, znear 1, zfar 750, 256 x 456",
+  "candidate_rgb_vs_v3": null,
+  "case": "outdoor_colosseum_s3_t0",
+  "cuda_device": "NVIDIA L40S",
+  "cuda_visible_devices": "0",
+  "domain": "outdoor",
+  "gpu_peak_allocated_gb": 1.8789525032043457,
+  "guards": {
+   "A1_candidate_pose": {
+    "R_eq_legal_R_pick": true,
+    "T_eq_legal_T_pick": true,
+    "pose_idx_eq_legal_idx_pick": true
+   },
+   "A2_candidate_full_image_vs_svc_t1_zbuf": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 116736,
+    "n_both_hit": 64152,
+    "ok": true
+   },
+   "A3_candidate_gt_cells_vs_state_real_depth": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 7296,
+    "n_both_hit": 3459,
+    "ok": true
+   },
+   "A4_gt_hit_points_cpu_vs_raster": {
+    "max_dist": 1.5989604942008798e-05,
+    "max_rel_dist": 5.850395233835988e-07,
+    "n": 3459,
+    "ok": true
+   },
+   "C1_current_full_image_vs_svc_t_zbuf": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 116736,
+    "n_both_hit": 62745,
+    "ok": true
+   }
+  },
+  "host": "gpu114",
+  "pick": 5,
+  "render_candidate": {
+   "renderer": "MAGICIAN get_rgb_renderer + adjust_contrast (scene contrast factor 1.200), ambient 0.85"
+  },
+  "render_current": {
+   "renderer": "MAGICIAN get_rgb_renderer + adjust_contrast (scene contrast factor 1.200), ambient 0.85"
+  },
+  "scene": "colosseum",
+  "scene_info": {
+   "ambient": 0.85,
+   "content_hi": [
+    52.55794143676758,
+    22.569499969482422,
+    39.30487060546875
+   ],
+   "content_lo": [
+    -51.314247131347656,
+    -10.721260070800781,
+    -43.033241271972656
+   ],
+   "contrast_factor": 1.2,
+   "mesh": "/bsuscratch/jiahuizhang/projects/occupancy/MAGICIAN/data/Macarons++/colosseum/colosseum_rgb.obj",
+   "n_faces": 1509784,
+   "roi_hi": [
+    52.55924701690674,
+    22.795193195343018,
+    39.30678606033325
+   ],
+   "roi_lo": [
+    -51.31645202636719,
+    -10.7681405544281,
+    -43.03718090057373
+   ]
+  },
+  "sets": [
+   "B"
+  ],
+  "start": 3,
+  "state_npz": "work_dirs/cvpr_results/overnight_20261110/intermediates/fig4/colosseum_s3.npz",
+  "svc_candidate": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_colosseum_s3_r0/svc_colosseum_s3_t1.npz",
+  "svc_current": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_colosseum_s3_r0/svc_colosseum_s3_t0.npz",
+  "t": 0,
+  "wall_s": 17.888460397720337
+ },
+ "row": "b",
+ "scene": "colosseum",
+ "selected_as": "(b) large disagreement: 90th percentile flip share (GT hits in ROI, 0.2-0.8 unknown)",
+ "selection_csv": "experiments/cvpr_results/fig/experiments/ablation_qualitative/manifests/fig4_selection_outdoor_maxp90_inbox_mixed.csv",
+ "selection_rule": "max_p90_inbox_mixed",
+ "set": "setB",
+ "start": 3,
+ "state_npz": "work_dirs/cvpr_results/overnight_20261110/intermediates/fig4/colosseum_s3.npz",
+ "svc_candidate": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_colosseum_s3_r0/svc_colosseum_s3_t1.npz",
+ "svc_current": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_colosseum_s3_r0/svc_colosseum_s3_t0.npz",
+ "t": 0,
+ "tint": "#D55E00",
+ "tint_alpha": 0.45,
+ "unknown_outline_depth": "#111111",
+ "unknown_share": 0.5364583333333334,
+ "vmax": 70.0,
+ "vmin": 16.0
+}

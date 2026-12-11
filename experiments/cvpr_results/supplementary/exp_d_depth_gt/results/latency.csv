@@ -1,0 +1,8 @@
+config,method_id,decision_median_s,decision_p25_s,decision_p75_s,policy_search_median_s,n_decisions
+depth 1 (one-step),V3-T0-K4D1,2.2,1.541,3.165,0.3,2700
+depth 2 (Seen2Map),V3-T0-D1,8.745,6.961,10.388,5.428,2700
+depth 3,V3-T0-DEPTH3-B3,15.105,11.829,18.342,12.749,2700
+depth 4,V3-T0-DEPTH4-B3,20.796,16.291,26.282,18.506,2700
+depth 5,V3-T0-DEPTH5-B3,23.481,19.067,28.595,21.543,2700
+"GT depth, one-step",V3-T0-DEPTH1-GT,3.392,2.679,4.582,1.619,2700
+"GT depth, two-step",V3-T0-D1-GT,3.567,2.709,4.528,1.8,2700

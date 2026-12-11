@@ -123,7 +123,7 @@
 cd /bsuscratch/jiahuizhang/projects/occupancy/seen2scene
 M="env -u LD_PRELOAD -u PYTHONPATH /bsuscratch/jiahuizhang/envs/magician/bin/python -I"
 bash -c "$M experiments/cvpr_results/scone_baseline/scripts/scone_queue_tasks.py full --write"   # 写入共享队列；已完成的任务会自动跳过
-/bsuscratch/jiahuizhang/envs/seen2scene/bin/python experiments/cvpr_results/scripts/make_compare_full_v2.py   # 汇总、出表、画曲线
+/bsuscratch/jiahuizhang/envs/seen2scene/bin/python experiments/cvpr_results/fig/scripts/make_compare_full_v2.py   # 汇总、出表、画曲线
 ```
 
 ## 6. 尚未完成 / 待决定

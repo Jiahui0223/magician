@@ -132,7 +132,7 @@ FisherRF 中有几处使用绝对单位：
 需要**新增纹理渲染**。现在的 `mp3d_sim.Sensor` 只有 `MeshRasterizer`，网格以 `skip_materials=True` 载入（`mp3d_sim.py:84, 190-227`）。做法：
 - 在包装脚本中，用 MP3D `matterport_mesh/*/*.obj` 自带的纹理，构造一个 PyTorch3D MeshRenderer。由于每个场景有多张贴图，要用 TexturesAtlas 或者先合并纹理。
 - 使用与 zbuf **完全相同**的 R、T、RasterizationSettings，渲染出 RGB，与 zbuf 逐像素对齐。
-- 包装方式与 EXP7 `cvpr_results/exp7/scripts/sim_in_d.py` 相同：t23 / t12 一律不改，只覆盖 `child()`。
+- 包装方式与 EXP7 `cvpr_results/fig/experiments/mp3d_uav/scripts/sim_in_d.py` 相同：t23 / t12 一律不改，只覆盖 `child()`。
 
 风险：MP3D 贴图的显存占用和渲染时间，以及 OBJ 的多材质解析。
 

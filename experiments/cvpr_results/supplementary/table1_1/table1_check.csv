@@ -1,0 +1,73 @@
+block,method,metric,paper_table1,paper_mark,recomputed,recomputed_mark,status
+outdoor,Random Walk†,AUC@20,0.144,,0.14375,,OK
+outdoor,Random Walk†,AUC@50,0.248,,0.24758,,OK
+outdoor,Random Walk†,AUC@100,0.353,,0.35268,,OK
+outdoor,Random Walk†,Cov@20,0.226,,0.22639,,OK
+outdoor,Random Walk†,Cov@50,0.384,,0.38431,,OK
+outdoor,Random Walk†,Final@100,0.517,,0.51668,,OK
+indoor,Random Walk†,AUC@20,0.121,,0.12106,,OK
+indoor,Random Walk†,AUC@50,0.181,,0.18138,,OK
+indoor,Random Walk†,AUC@150,0.309,,0.30854,,OK
+indoor,Random Walk†,Cov@20,0.173,,0.17296,,OK
+indoor,Random Walk†,Cov@50,0.270,,0.27015,,OK
+indoor,Random Walk†,Final@150,0.436,,0.43566,,OK
+outdoor,SCONE,AUC@20,0.308,,0.30808,,OK
+outdoor,SCONE,AUC@50,0.431,,0.43143,,OK
+outdoor,SCONE,AUC@100,0.520,,0.51966,,OK
+outdoor,SCONE,Cov@20,0.441,,0.44143,,OK
+outdoor,SCONE,Cov@50,0.565,,0.56474,,OK
+outdoor,SCONE,Final@100,0.629,,0.62873,,OK
+indoor,SCONE,AUC@20,0.224,u,0.22380,u,OK
+indoor,SCONE,AUC@50,0.317,u,0.31717,u,OK
+indoor,SCONE,AUC@150,0.442,u,0.44181,u,OK
+indoor,SCONE,Cov@20,0.315,u,0.31534,u,OK
+indoor,SCONE,Cov@50,0.430,,0.42958,,OK
+indoor,SCONE,Final@150,0.559,u,0.55859,u,OK
+outdoor,MACARONS†,AUC@20,0.352,u,0.35230,u,OK
+outdoor,MACARONS†,AUC@50,0.540,,0.54001,,OK
+outdoor,MACARONS†,AUC@100,0.660,,0.66021,,OK
+outdoor,MACARONS†,Cov@20,0.538,u,0.53840,u,OK
+outdoor,MACARONS†,Cov@50,0.741,,0.74051,,OK
+outdoor,MACARONS†,Final@100,0.810,,0.80988,,OK
+indoor,MACARONS†,AUC@20,,,,,OK
+indoor,MACARONS†,AUC@50,,,,,OK
+indoor,MACARONS†,AUC@150,,,,,OK
+indoor,MACARONS†,Cov@20,,,,,OK
+indoor,MACARONS†,Cov@50,,,,,OK
+indoor,MACARONS†,Final@150,,,,,OK
+outdoor,FisherRF (Full),AUC@20,0.145,,0.14525,,OK
+outdoor,FisherRF (Full),AUC@50,0.250,,0.25025,,OK
+outdoor,FisherRF (Full),AUC@100,0.367,,0.36715,,OK
+outdoor,FisherRF (Full),Cov@20,0.222,,0.22208,,OK
+outdoor,FisherRF (Full),Cov@50,0.406,,0.40598,,OK
+outdoor,FisherRF (Full),Final@100,0.543,,0.54328,,OK
+indoor,FisherRF (Full),AUC@20,0.110,,0.10985,,OK
+indoor,FisherRF (Full),AUC@50,0.189,,0.18919,,OK
+indoor,FisherRF (Full),AUC@150,0.339,,0.33854,,OK
+indoor,FisherRF (Full),Cov@20,0.162,,0.16150,,OK
+indoor,FisherRF (Full),Cov@50,0.308,,0.30753,,OK
+indoor,FisherRF (Full),Final@150,0.490,,0.49041,,OK
+outdoor,MAGICIAN,AUC@20,0.307,,0.30709,,OK
+outdoor,MAGICIAN,AUC@50,0.544,u,0.54413,u,OK
+outdoor,MAGICIAN,AUC@100,0.711,u,0.71084,u,OK
+outdoor,MAGICIAN,Cov@20,0.537,,0.53675,,OK
+outdoor,MAGICIAN,Cov@50,0.806,u,0.80639,u,OK
+outdoor,MAGICIAN,Final@100,0.906,u,0.90633,u,OK
+indoor,MAGICIAN,AUC@20,0.176,,0.17635,,OK
+indoor,MAGICIAN,AUC@50,0.290,,0.29010,,OK
+indoor,MAGICIAN,AUC@150,0.434,,0.43383,,OK
+indoor,MAGICIAN,Cov@20,0.264,,0.26432,,OK
+indoor,MAGICIAN,Cov@50,0.437,u,0.43728,u,OK
+indoor,MAGICIAN,Final@150,0.540,,0.54028,,OK
+outdoor,Seen2Map (Ours),AUC@20,0.420,b,0.42046,b,OK
+outdoor,Seen2Map (Ours),AUC@50,0.633,b,0.63337,b,OK
+outdoor,Seen2Map (Ours),AUC@100,0.763,b,0.76350,b,OK
+outdoor,Seen2Map (Ours),Cov@20,0.646,b,0.64580,b,OK
+outdoor,Seen2Map (Ours),Cov@50,0.854,b,0.85357,b,OK
+outdoor,Seen2Map (Ours),Final@100,0.911,b,0.91069,b,OK
+indoor,Seen2Map (Ours),AUC@20,0.237,b,0.23699,b,OK
+indoor,Seen2Map (Ours),AUC@50,0.360,b,0.35972,b,OK
+indoor,Seen2Map (Ours),AUC@150,0.539,b,0.53937,b,OK
+indoor,Seen2Map (Ours),Cov@20,0.353,b,0.35342,b,OK
+indoor,Seen2Map (Ours),Cov@50,0.508,b,0.50768,b,OK
+indoor,Seen2Map (Ours),Final@150,0.699,b,0.69931,b,OK

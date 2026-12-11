@@ -122,7 +122,7 @@ def check_out(a):
     res["legality_replay_ok"], res["coverage_rereplay_equal"], res["oracle"] = bool(legal_ok), bool(cov_ok), oracle
     import csv
     c, others = np.asarray(ep["coverage"], np.float64), {}
-    for r in csv.DictReader(open(os.path.join(EXP, "cvpr_results", "manifest", "episodes.csv"))):
+    for r in csv.DictReader(open(os.path.join(EXP, "cvpr_results", "fig", "experiments", "protocol", "manifest", "episodes.csv"))):
         if r["scene_id"] == a.scene and int(r["start_id"]) == a.start and r["run_status"] == "COMPLETE" and \
                 r["method_id"] in ("RANDOM", "MACARONS", "MAG-B", "V3-T0-D1"):
             c2 = np.asarray([float(r[f"c{t}"]) for t in range(101)])
@@ -189,7 +189,7 @@ def check_in(a):
     # 3. same start as the other methods of EXP7
     import csv
     others = {}
-    for r in csv.DictReader(open(os.path.join(EXP, "cvpr_results", "exp7", "manifests", "mp3d150_manifest.csv"))):
+    for r in csv.DictReader(open(os.path.join(EXP, "cvpr_results", "fig", "experiments", "mp3d_uav", "manifests", "mp3d150_manifest.csv"))):
         p = os.path.join(REPO, r["output_path"])
         if r["scene_id"] == L.key and int(r["start_id"]) == int(a.start) and os.path.exists(p):
             e2 = json.load(open(p))

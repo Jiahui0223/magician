@@ -1,0 +1,149 @@
+{
+ "case": "indoor_QUCTc6BB5sX_L1_S34_t40",
+ "colormap": "viridis_r",
+ "cpu_guards": {
+  "A1_candidate_pose": true,
+  "A2_candidate_full_image_vs_svc_t1_zbuf": true,
+  "A3_candidate_gt_cells_vs_state_real_depth": true,
+  "A4_gt_hit_points_cpu_vs_raster": true,
+  "C1_current_full_image_vs_svc_t_zbuf": true,
+  "R_eq_svc_t_legal_R_pick": true,
+  "T_eq_svc_t_legal_T_pick": true,
+  "candidate_gt_cells_bitwise": true,
+  "current_zbuf_eq_stored_bitwise": true,
+  "real_depth_eq_svc_t1_zbuf_2_4": true,
+  "real_valid_eq_svc_t1_mask_lt70": true,
+  "render_cand_R_eq_state_R": true,
+  "render_cand_T_eq_state_T": true,
+  "render_pick_eq_state_pick": true,
+  "svc_t1_R_eq_candidate_R": true,
+  "svc_t1_pose_idx_eq_legal_idx_pick": true
+ },
+ "cur_depth_ownscale": [
+  0.8,
+  7.2
+ ],
+ "cur_depth_share_outside_row_scale": 0.11583276216586703,
+ "depth_unit": "m",
+ "domain": "indoor",
+ "flip_share_on_unknown": 0.24078091106290672,
+ "gt_hits_unknown_in_roi_share": 0.94575,
+ "invalid_colour": "#D9D9D9",
+ "known_identical_share_case": 1.0,
+ "known_rays_samples_identical_share_pool": 1.0,
+ "known_rays_vs_gt": {
+  "known_empty_rays": 0,
+  "known_empty_rays_gt_no_surface_share": NaN,
+  "known_surface_median_abs_diff_to_gt": 0.004224681917558981,
+  "known_surface_p90_abs_diff_to_gt": 0.01647452696463305,
+  "known_surface_rays": 4530
+ },
+ "known_share": 0.6208881578947368,
+ "n_eligible": 24,
+ "pick": 4,
+ "pool_median_flip": 0.072928,
+ "rank": 22,
+ "render_meta": {
+  "camera": "sensor FoVPerspectiveCameras(R, T of the svc record), fov 60, znear 1, zfar 750, 256 x 456",
+  "candidate_rgb_vs_v3": null,
+  "case": "indoor_QUCTc6BB5sX_L1_S34_t40",
+  "cuda_device": "NVIDIA L40S",
+  "cuda_visible_devices": "0",
+  "domain": "indoor",
+  "gpu_peak_allocated_gb": 0.17917633056640625,
+  "guards": {
+   "A1_candidate_pose": {
+    "R_eq_legal_R_pick": true,
+    "T_eq_legal_T_pick": true,
+    "pose_idx_eq_legal_idx_pick": true
+   },
+   "A2_candidate_full_image_vs_svc_t1_zbuf": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 116736,
+    "n_both_hit": 116696,
+    "ok": true
+   },
+   "A3_candidate_gt_cells_vs_state_real_depth": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 7296,
+    "n_both_hit": 7295,
+    "ok": true
+   },
+   "A4_gt_hit_points_cpu_vs_raster": {
+    "max_dist": 2.8094388242240944e-05,
+    "max_rel_dist": 2.6448537265540035e-06,
+    "n": 7295,
+    "ok": true
+   },
+   "C1_current_full_image_vs_svc_t_zbuf": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 116736,
+    "n_both_hit": 116719,
+    "ok": true
+   }
+  },
+  "host": "gpu114",
+  "pick": 4,
+  "render_candidate": {
+   "corner_maxabs_m": 4.7662353530597557e-07,
+   "n_faces_visible": 1071,
+   "renderer": "TexturedRGB settings (SoftPhong + AmbientLights 0.85, TexturesAtlas R=4) on the faces visible from the pose",
+   "textured_zbuf_eq_full_mesh_zbuf": true
+  },
+  "render_current": {
+   "corner_maxabs_m": 4.7662353530597557e-07,
+   "n_faces_visible": 943,
+   "renderer": "TexturedRGB settings (SoftPhong + AmbientLights 0.85, TexturesAtlas R=4) on the faces visible from the pose",
+   "textured_zbuf_eq_full_mesh_zbuf": true
+  },
+  "scene": "QUCTc6BB5sX_L1",
+  "scene_info": {
+   "ambient": 0.85,
+   "atlas_R": 4,
+   "ceiling_cut_m": 2.0,
+   "corner_maxabs_m": 4.999999987376214e-07,
+   "display_rule": "face centroid inside the level xy box, floor - 0.5 m < height < floor + min(2.0 m, 0.8 x level height)",
+   "floor_m": 0.019599125326968392,
+   "height_m": 3.3481177979015633,
+   "mesh": "/bsuhome/jiahuizhang/scratch/data/matterport3d/v1/scans/QUCTc6BB5sX/matterport_mesh/0685d2c5313948bd94e920b5b9e1a7b2/0685d2c5313948bd94e920b5b9e1a7b2.obj",
+   "n_faces_display": 76639,
+   "n_faces_resolved_by_knn": 8,
+   "n_faces_sensor": 133180
+  },
+  "sets": [
+   "B"
+  ],
+  "start": 34,
+  "state_npz": "work_dirs/cvpr_results/exp9_ablation_qualitative/fig4/indoor/QUCTc6BB5sX_L1_S34_t40.npz",
+  "svc_candidate": "work_dirs/cvpr_results/exp7/episodes/mp3d150/raw/OURS/V2M/QUCTc6BB5sX_L1_S34/svc/svc_t41.npz",
+  "svc_current": "work_dirs/cvpr_results/exp7/episodes/mp3d150/raw/OURS/V2M/QUCTc6BB5sX_L1_S34/svc/svc_t40.npz",
+  "t": 40,
+  "wall_s": 16.724422931671143
+ },
+ "row": "d",
+ "scene": "QUCTc6BB5sX_L1",
+ "selected_as": "(b) large disagreement: 90th percentile flip share (GT hits in ROI, 0.2-0.8 unknown)",
+ "selection_csv": "experiments/cvpr_results/fig/experiments/ablation_qualitative/manifests/fig4_selection_indoor_maxp90_inbox_mixed.csv",
+ "selection_rule": "max_p90_inbox_mixed",
+ "set": "setB",
+ "start": 34,
+ "state_npz": "work_dirs/cvpr_results/exp9_ablation_qualitative/fig4/indoor/QUCTc6BB5sX_L1_S34_t40.npz",
+ "svc_candidate": "work_dirs/cvpr_results/exp7/episodes/mp3d150/raw/OURS/V2M/QUCTc6BB5sX_L1_S34/svc/svc_t41.npz",
+ "svc_current": "work_dirs/cvpr_results/exp7/episodes/mp3d150/raw/OURS/V2M/QUCTc6BB5sX_L1_S34/svc/svc_t40.npz",
+ "t": 40,
+ "tint": "#D55E00",
+ "tint_alpha": 0.45,
+ "unknown_outline_depth": "#111111",
+ "unknown_share": 0.37911184210526316,
+ "vmax": 8.1,
+ "vmin": 1.0
+}

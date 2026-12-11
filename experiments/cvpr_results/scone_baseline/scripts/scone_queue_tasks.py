@@ -1,5 +1,5 @@
 """EXP9-SCONE -- writes task files for the shared exclusive-GPU queue (work_dirs/cvpr_results/gpu_queue/pending, name-ordered;
-one task per GPU; CUDA_VISIBLE_DEVICES set by experiments/cvpr_results/scripts/gpu_queue_worker.sh). Tasks are named scone_*.
+one task per GPU; CUDA_VISIBLE_DEVICES set by experiments/cvpr_results/fig/scripts/gpu_queue_worker.sh). Tasks are named scone_*.
 Modes:
   smoke   Phase C: 1 outdoor (colosseum start 0, 20 moves) + 1 indoor (oLBMNvg9in8_L1 start 36, 20 moves), each followed by
           scone_smoke_check.py (evaluation side).
@@ -59,7 +59,7 @@ fi
 tail -1 {o}/logs/cov_{tag}.log; echo "end $(date '+%F %T')"
 """
     i = os.path.join(W, "indoor")
-    rows = [r for r in csv.DictReader(open(os.path.join(R, "experiments", "cvpr_results", "exp7", "manifests", "mp3d150_manifest.csv")))
+    rows = [r for r in csv.DictReader(open(os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "mp3d_uav", "manifests", "mp3d150_manifest.csv")))
             if r["method"] == "MAG-B"]
     assert len(rows) == 44, len(rows)
     for n, r in enumerate(rows):

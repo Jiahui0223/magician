@@ -1,0 +1,70 @@
+{
+ "research_case": "outdoor_bridge_s2_t30",
+ "limitation": "28 % of the rays see surfaces outside the scene box (not predicted); generated hits 15 units off (median)",
+ "scene_id": "bridge",
+ "start": 2,
+ "exploration_step": 30,
+ "candidate_id": "c6",
+ "metrics_shown_sample": {
+  "unknown_rays": {
+   "n": 3664,
+   "hit_agreement": 0.7693777292576419,
+   "hit_f1": 0.7253818654533637,
+   "pred_hit_share": 0.3075873362445415,
+   "gt_hit_share": 0.5322052401746725,
+   "median_abs_depth_err_both_hit": 11.629482900751182,
+   "n_both_hit": 1116
+  },
+  "all_rays": {
+   "n": 7296,
+   "hit_agreement": 0.7087445175438597,
+   "hit_f1": 0.6463637876518555,
+   "pred_hit_share": 0.26795504385964913,
+   "gt_hit_share": 0.5556469298245614,
+   "median_abs_depth_err_both_hit": 2.8481790464129606,
+   "n_both_hit": 1942
+  },
+  "ray_outcome_shares": {
+   "generated_hit_in_unobserved_space": 0.11047149122807018,
+   "unknown_segment_empty_known_surface_shown": 0.04399671052631579,
+   "unknown_ray_no_hit": 0.3477247807017544,
+   "not_predicted_known_or_empty_ray": 0.49780701754385964
+  },
+  "generated_hits": {
+   "n": 806,
+   "gt_has_surface_share": 0.9913151364764268,
+   "median_abs_depth_err": 14.765468096275804,
+   "median_gt_depth": 29.40082550048828
+  },
+  "k4_hit_flip_share_on_unknown": 0.09334061135371179
+ },
+ "disagreement_breakdown": {
+  "pred_nohit_gt_hit": {
+   "unknown": {
+    "share": 0.11430921052631579,
+    "gt_surface_outside_model_domain_share": 0.8980815347721822
+   },
+   "known": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   },
+   "empty": {
+    "share": 0.17516447368421054,
+    "gt_surface_outside_model_domain_share": 1.0
+   }
+  },
+  "pred_hit_gt_nohit": {
+   "unknown": {
+    "share": 0.0015076754385964911
+   },
+   "known": {
+    "share": 0.00027412280701754384
+   },
+   "empty": {
+    "share": 0.0
+   }
+  },
+  "pred_nohit_gt_hit_outside_domain_share_all": 0.2778234649122807
+ },
+ "selection": "rule-based typical candidate (same rule as the 8 cases), not chosen for the website"
+}

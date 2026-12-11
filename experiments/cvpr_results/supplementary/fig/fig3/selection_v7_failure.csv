@@ -1,0 +1,2 @@
+scene,start,split,ours_cov20,mag_cov20,diff_cov20,ours_auc20,mag_auc20,ours_final,mag_final,note
+colosseum,4,MAGICIAN-seen,0.5914,0.6358,-0.0445,0.4554,0.4526,0.6230,0.8758,

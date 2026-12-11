@@ -1,0 +1,160 @@
+{
+ "case": "outdoor_bannerman_s3_t0",
+ "colormap": "viridis_r",
+ "cpu_guards": {
+  "A1_candidate_pose": true,
+  "A2_candidate_full_image_vs_svc_t1_zbuf": true,
+  "A3_candidate_gt_cells_vs_state_real_depth": true,
+  "A4_gt_hit_points_cpu_vs_raster": true,
+  "C1_current_full_image_vs_svc_t_zbuf": true,
+  "R_eq_svc_t_legal_R_pick": true,
+  "T_eq_svc_t_legal_T_pick": true,
+  "candidate_gt_cells_bitwise": true,
+  "current_zbuf_eq_stored_bitwise": true,
+  "real_depth_eq_svc_t1_zbuf_2_4": true,
+  "real_valid_eq_svc_t1_mask_lt70": true,
+  "render_cand_R_eq_state_R": true,
+  "render_cand_T_eq_state_T": true,
+  "render_pick_eq_state_pick": true,
+  "svc_t1_R_eq_candidate_R": true,
+  "svc_t1_pose_idx_eq_legal_idx_pick": true
+ },
+ "cur_depth_ownscale": [
+  7.0,
+  60.0
+ ],
+ "cur_depth_share_outside_row_scale": 0.0,
+ "depth_unit": "scene units",
+ "domain": "outdoor",
+ "flip_share_on_unknown": 0.1513157894736842,
+ "gt_hits_unknown_in_roi_share": 0.995726,
+ "invalid_colour": "#D9D9D9",
+ "known_identical_share_case": NaN,
+ "known_rays_samples_identical_share_pool": 1.0,
+ "known_rays_vs_gt": {
+  "known_empty_rays": 0,
+  "known_empty_rays_gt_no_surface_share": NaN,
+  "known_surface_median_abs_diff_to_gt": NaN,
+  "known_surface_p90_abs_diff_to_gt": NaN,
+  "known_surface_rays": 0
+ },
+ "known_share": 0.0,
+ "n_eligible": 69,
+ "pick": 5,
+ "pool_median_flip": 0.043922,
+ "rank": 63,
+ "render_meta": {
+  "camera": "sensor FoVPerspectiveCameras(R, T of the svc record), fov 60, znear 1, zfar 750, 256 x 456",
+  "candidate_rgb_vs_v3": {
+   "n_pixels": 116736,
+   "pixels_differing": 0,
+   "v3_camview": "work_dirs/cvpr_results/exp9_ablation_qualitative/fig4_v3/camview/outdoor_bannerman_s3_t0.npz"
+  },
+  "case": "outdoor_bannerman_s3_t0",
+  "cuda_device": "NVIDIA L40S",
+  "cuda_visible_devices": "0",
+  "domain": "outdoor",
+  "gpu_peak_allocated_gb": 1.5989632606506348,
+  "guards": {
+   "A1_candidate_pose": {
+    "R_eq_legal_R_pick": true,
+    "T_eq_legal_T_pick": true,
+    "pose_idx_eq_legal_idx_pick": true
+   },
+   "A2_candidate_full_image_vs_svc_t1_zbuf": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 116736,
+    "n_both_hit": 71526,
+    "ok": true
+   },
+   "A3_candidate_gt_cells_vs_state_real_depth": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 7296,
+    "n_both_hit": 4446,
+    "ok": true
+   },
+   "A4_gt_hit_points_cpu_vs_raster": {
+    "max_dist": 1.575302616839977e-05,
+    "max_rel_dist": 5.127713120235018e-07,
+    "n": 4446,
+    "ok": true
+   },
+   "C1_current_full_image_vs_svc_t_zbuf": {
+    "frac_bitwise_equal": 1.0,
+    "mask_agreement": 1.0,
+    "max_abs_dz": 0.0,
+    "max_rel_dz": 0.0,
+    "n": 116736,
+    "n_both_hit": 104202,
+    "ok": true
+   }
+  },
+  "host": "gpu114",
+  "pick": 5,
+  "render_candidate": {
+   "renderer": "MAGICIAN get_rgb_renderer + adjust_contrast (scene contrast factor 1.000), ambient 0.85"
+  },
+  "render_current": {
+   "renderer": "MAGICIAN get_rgb_renderer + adjust_contrast (scene contrast factor 1.000), ambient 0.85"
+  },
+  "scene": "bannerman",
+  "scene_info": {
+   "ambient": 0.85,
+   "content_hi": [
+    48.93684005737305,
+    44.00165939331055,
+    51.6832389831543
+   ],
+   "content_lo": [
+    -44.70415115356445,
+    -16.587440490722656,
+    -58.5860595703125
+   ],
+   "contrast_factor": 1.0,
+   "mesh": "/bsuscratch/jiahuizhang/projects/occupancy/MAGICIAN/data/Macarons++/bannerman/bannerman_rgb.obj",
+   "n_faces": 1233464,
+   "roi_hi": [
+    48.937082290649414,
+    44.44167613983154,
+    51.683316230773926
+   ],
+   "roi_lo": [
+    -44.70438003540039,
+    -16.598052978515625,
+    -58.586883544921875
+   ]
+  },
+  "sets": [
+   "A"
+  ],
+  "start": 3,
+  "state_npz": "work_dirs/cvpr_results/overnight_20261110/intermediates/fig4/bannerman_s3.npz",
+  "svc_candidate": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_bannerman_s3_r0/svc_bannerman_s3_t1.npz",
+  "svc_current": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_bannerman_s3_r0/svc_bannerman_s3_t0.npz",
+  "t": 0,
+  "wall_s": 11.799091100692749
+ },
+ "row": "b",
+ "scene": "bannerman",
+ "selected_as": "(b) large disagreement: 90th percentile flip share (GT hits in ROI)",
+ "selection_csv": "experiments/cvpr_results/fig/experiments/ablation_qualitative/manifests/fig4_selection_outdoor_maxp90_inbox.csv",
+ "selection_rule": "max_p90_inbox",
+ "set": "setA",
+ "start": 3,
+ "state_npz": "work_dirs/cvpr_results/overnight_20261110/intermediates/fig4/bannerman_s3.npz",
+ "svc_candidate": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_bannerman_s3_r0/svc_bannerman_s3_t1.npz",
+ "svc_current": "work_dirs/cvpr_results/table1/g3/closed_loop/outdoor/V3-T0-D1/V2M/svc/V2M_bannerman_s3_r0/svc_bannerman_s3_t0.npz",
+ "t": 0,
+ "tint": "#D55E00",
+ "tint_alpha": 0.45,
+ "unknown_outline_depth": "#111111",
+ "unknown_share": 1.0,
+ "vmax": 70.0,
+ "vmin": 0.0
+}

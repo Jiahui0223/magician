@@ -1,0 +1,5 @@
+item,description,result
+V3 reproduction,Dev-5 Brier / ES / Regret and All-14 AUC@20 / AUC@100 / Final of the 5 V3 rows == table4_v3.csv,PASS
+Table 1 v4,deployed Both row on Unseen-6 == Table 1 v4 Seen2Map outdoor AUC@20 / AUC@100 / Final (3 decimals),PASS
+Geometry only,aligned and deployed rows identical (it does not read the latent),PASS
+fixed states,"Unseen-Dev-3 = ['barts', 'eiffel', 'sestino_museum']: 211 states; Dev-5: 495 states",PASS

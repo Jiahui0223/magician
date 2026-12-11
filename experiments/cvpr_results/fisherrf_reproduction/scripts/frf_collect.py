@@ -21,8 +21,8 @@ import numpy as np
 R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 F = os.path.join(R, "work_dirs", "cvpr_results", "fisherrf_reproduction")
 OUT = os.path.join(R, "experiments", "cvpr_results", "fisherrf_reproduction", "results")
-sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "scripts"))
-sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "exp7", "scripts"))
+sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "fig", "scripts"))
+sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "mp3d_uav", "scripts"))
 import cvpr_lib as L  # noqa: E402
 
 
@@ -86,7 +86,7 @@ def outdoor():
 def indoor():
     import collect_mp3d150 as CM
     K = ["AUC@20", "AUC@50", "AUC@100", "AUC@150", "Cov@20", "Cov@50", "Cov@100", "Final"]
-    man = [r for r in csv.DictReader(open(os.path.join(R, "experiments", "cvpr_results", "exp7", "manifests", "mp3d150_manifest.csv"))) if r["method"] == "OURS"]
+    man = [r for r in csv.DictReader(open(os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "mp3d_uav", "manifests", "mp3d150_manifest.csv"))) if r["method"] == "OURS"]
     eps, bad = {}, []
     for r in man:
         tag = f"{r['scene_id']}_S{r['start_id']}"
@@ -111,7 +111,7 @@ def indoor():
         done = [s for s in levels if s in lvm]
         res[name] = {"levels": f"{len(done)}/{len(levels)}", "FisherRF": {kk: float(np.mean([lvm[s][kk] for s in done])) for kk in K} if done else None}
     other = {}
-    for r in csv.DictReader(open(os.path.join(R, "experiments", "cvpr_results", "exp7", "results", "mp3d150_levels.csv"))):
+    for r in csv.DictReader(open(os.path.join(R, "experiments", "cvpr_results", "fig", "experiments", "mp3d_uav", "results", "mp3d150_levels.csv"))):
         other.setdefault(r["method"], {})[r["scene_id"]] = {kk: float(r[kk]) for kk in K}
     if len(lvm) == 22:
         res["paired_ALL-22"] = {f"FisherRF - {m}": {kk: boot([lvm[s][kk] - other[m][s][kk] for s in sorted(lvm)]) for kk in K} for m in ("OURS", "MAG-B", "RANDOM")}

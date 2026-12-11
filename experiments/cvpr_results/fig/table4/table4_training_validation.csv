@@ -1,0 +1,7 @@
+method_id,row,split,step,fm_loss,brier,fair_es_arclength_vox,false_wall,hit_ratio,source
+V3-T0-EXPLICIT-ONLY-D1,Explicit-only,indoor val,40000,0.09479287589828782,0.0910655534653738,7.418151676684958,0.0915014335175421,1.026577349546511,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+V3-T0-EXPLICIT-ONLY-D1,Explicit-only,outdoor scenes,40000,0.02881980920065922,0.03441807590330141,6.977113812809803,0.02073698785349968,0.9566336172936359,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+V3-T0-LATENT-ONLY-D1,Latent-only,indoor val,40000,0.13452064552939433,0.11474857535738427,11.534255539854286,0.07365708992416797,0.9798806365611757,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+V3-T0-LATENT-ONLY-D1,Latent-only,outdoor scenes,40000,0.04516842619700326,0.046076486629193746,9.917301042477375,0.02061280726448997,0.9072607266270322,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+V3-T0-D1,Full RayForge,indoor val,40000,0.0900374690068953,0.07875612046209166,6.366302684783083,0.07157901781154351,1.0059021511279422,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+V3-T0-D1,Full RayForge,outdoor scenes,40000,0.02721392279677803,0.029190587512522525,6.443975451725504,0.01739709398267899,0.9689910141767364,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl

@@ -69,7 +69,7 @@ V2 的分块相机自检会抽样约 2000 个网格点，把每个分块相机�
 - **室内差距普遍小**，与 V3 的观察一致。Δ 最大的 3 条：oLBMNvg9in8 L3 S8 和 L2 S95（都是 +0.085）、TbHJrupSAjP L2 S86（+0.084），都属于完全留出的 HO 楼层。
 - **划分说明**：Unseen-6 中，alhambra / neuschwanstein / bridge 是我们的 Test-3，eiffel / barts / sestino 是 Dev，用于选模参考。所有方法都没有在这 6 个场景上训练。
 
-## 脚本（`experiments/cvpr_results/exp9_ablation_qualitative/scripts/fig6_v4/`）
+## 脚本（`experiments/cvpr_results/fig/experiments/ablation_qualitative/scripts/fig6_v4/`）
 
 | 脚本 | 作用 | 环境 |
 |---|---|---|

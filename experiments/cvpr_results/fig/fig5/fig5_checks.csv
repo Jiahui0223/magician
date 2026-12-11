@@ -1,0 +1,14 @@
+check,item,description,result,detail
+timing,OURS-K1D1,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 955/1400"
+timing,OURS-K2D1,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 1012/1400"
+timing,OURS-K4D1,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 1064/1400"
+timing,OURS-K8D1,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 1043/1400"
+timing,OURS-K1D2,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 1133/1400"
+timing,OURS-K2D2,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 1219/1400"
+timing,OURS-K4D2,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 1400/1400"
+timing,OURS-K8D2,"14 replays x 100 steps, window t=10..99 = 1,260 decisions, NVIDIA L40S, 0 GPU processes before each run",PASS,"runs 14, decisions 1260, hosts ['gpu114'], gpus ['NVIDIA L40S'], gpu-procs-before [0], picks 1262/1400"
+determinism,OURS-K4D2,re-measured K4D2 (= recorded planner) reproduces every recorded pick,PASS,1400/1400
+magician,MAG-B set Q,"EXP8-R2 set Q = MAGICIAN on the same 14 V3-T0-D1 trajectories, 1,260 decisions, L40S",PASS,"runs 14, decisions 1260, hosts ['gpu117'], picks 416/1400 (differ by design: MAGICIAN's own choice on Ours' states)"
+consistency,OURS-K4D2,"re-measured K4D2 pooled median vs EXP8-R2 set P (same 14 trajectories, different node: gpu114 vs gpu116)",INFO,"EXP9 3.230 s vs R2 3.259 s, diff -0.030 s (-0.9 %); per-trajectory median diff mean -0.016 s, range [-0.035, +0.017]; R2 picks 1400/1400"
+accuracy,8 cells,plotted AUC@20 / AUC@100 == Table 3 CSV == recomputation from manifest/episodes.csv,PASS,max abs diff 0.0e+00
+accuracy,MAG-B,MAGICIAN AUC == Table 1 All-14 (70 episodes),PASS,max abs diff 0.0e+00

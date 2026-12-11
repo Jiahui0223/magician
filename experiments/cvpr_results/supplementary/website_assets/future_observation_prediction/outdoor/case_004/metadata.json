@@ -1,0 +1,206 @@
+{
+ "domain": "outdoor",
+ "dataset": "MACARONS++",
+ "scene_id": "alhambra",
+ "scene_name": "Alhambra",
+ "start": 3,
+ "split": "Unseen-6 scene, no method trained on it (our split: Test)",
+ "exploration_step": 30,
+ "views_observed": 31,
+ "stage": "intermediate",
+ "candidate_id": "c2",
+ "candidate_index": 2,
+ "n_candidates": 8,
+ "candidate_pose_idx": [
+  5,
+  4,
+  0,
+  0,
+  0
+ ],
+ "camera": {
+  "R_world_to_view": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.4999997913837433,
+    -0.8660255074501038
+   ],
+   [
+    -0.0,
+    0.8660255670547485,
+    0.4999997615814209
+   ]
+  ],
+  "T_world_to_view": [
+   10.5,
+   49.09557342529297,
+   65.87307739257812
+  ],
+  "convention": "PyTorch3D row vectors: X_view = X_world @ R + T; centre = -T @ R^T; forward = R[:, 2]; runtime frame y-up",
+  "centre": [
+   -10.5,
+   32.49998880569569,
+   -75.45454480644094
+  ],
+  "forward": [
+   0.0,
+   -0.8660255074501038,
+   0.4999997615814209
+  ],
+  "intrinsics": {
+   "sensor_hw": [
+    256,
+    456
+   ],
+   "fov_deg_short_side": 60.0,
+   "model": "PyTorch3D FoVPerspectiveCameras"
+  }
+ },
+ "model": {
+  "name": "Seen2Map (V3-T0 + D1 planner)",
+  "checkpoint_sha256": "7ed0ddd72bb91d1e8c6563f3192201c24a49fe862b49d2387ea8770915145ab6",
+  "sampling": "flow matching, 10 Euler steps, K = 4 noise maps",
+  "shown_sample": "k = 0 (first of the planner's K = 4 seeded noise maps; not chosen by quality)",
+  "latent": "encoded from P_t (refresh step: the latent is exactly that of the shown map)"
+ },
+ "depth": {
+  "definition": "camera z-depth of the first surface along each scoring ray",
+  "grid": "64 x 114 scoring rays (one per 4 x 4 sensor block)",
+  "gt_source": "depth recorded by the simulator after the agent executed this view (service record t + 1), pixels (4r + 2, 4c + 2)",
+  "pred_source": "decoded sample: generative first hit on UNKNOWN rays; on the other rays the decoder keeps the partial map's known surface or no hit",
+  "unit": "Macarons++ scene units (non-metric; runtime frame = mesh OBJ x 10)",
+  "min_depth": 0.0,
+  "max_depth": 70.0,
+  "colormap": "viridis_r",
+  "normalization": "linear, identical for prediction and GT",
+  "nohit_color": "#BFBFBF",
+  "nohit_meaning": "no surface within the 70-unit sensor range (10 m indoors): background, or surface beyond range",
+  "image_placement_px": {
+   "x0": 1,
+   "y0": 76,
+   "w": 798,
+   "h": 448,
+   "upscale": "7x nearest, no interpolation",
+   "padding": "transparent"
+  },
+  "unknown_ray_share": 0.4479166666666667,
+  "pred_nohit_share": 0.00027412280701754384,
+  "gt_nohit_share": 0.006030701754385965,
+  "gt_beyond_range_share": 0.0,
+  "gt_background_share": 0.006030701754385965
+ },
+ "metrics_shown_sample": {
+  "unknown_rays": {
+   "n": 3268,
+   "hit_agreement": 0.9865361077111383,
+   "hit_f1": 0.9932224276032039,
+   "pred_hit_share": 0.9993880048959608,
+   "gt_hit_share": 0.9871481028151775,
+   "median_abs_depth_err_both_hit": 1.5636176238332276,
+   "n_both_hit": 3224
+  },
+  "all_rays": {
+   "n": 7296,
+   "hit_agreement": 0.9936951754385965,
+   "hit_f1": 0.9968376185893029,
+   "pred_hit_share": 0.9997258771929824,
+   "gt_hit_share": 0.9939692982456141,
+   "median_abs_depth_err_both_hit": 0.17631916033991502,
+   "n_both_hit": 7250
+  },
+  "ray_outcome_shares": {
+   "generated_hit_in_unobserved_space": 0.41091008771929827,
+   "unknown_segment_empty_known_surface_shown": 0.03673245614035088,
+   "unknown_ray_no_hit": 0.00027412280701754384,
+   "not_predicted_known_or_empty_ray": 0.5520833333333334
+  },
+  "generated_hits": {
+   "n": 2998,
+   "gt_has_surface_share": 0.9859906604402935,
+   "median_abs_depth_err": 1.7163032572481498,
+   "median_gt_depth": 21.287405967712402
+  },
+  "k4_hit_flip_share_on_unknown": 0.04773561811505508
+ },
+ "disagreement_breakdown": {
+  "pred_nohit_gt_hit": {
+   "unknown": {
+    "share": 0.00027412280701754384,
+    "gt_surface_outside_model_domain_share": 0.0
+   },
+   "known": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   },
+   "empty": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   }
+  },
+  "pred_hit_gt_nohit": {
+   "unknown": {
+    "share": 0.005756578947368421
+   },
+   "known": {
+    "share": 0.00027412280701754384
+   },
+   "empty": {
+    "share": 0.0
+   }
+  },
+  "pred_nohit_gt_hit_outside_domain_share_all": 0.0
+ },
+ "id": "outdoor_case_004",
+ "research_case": "outdoor_alhambra_s3_t30",
+ "partial_scene": {
+  "representation": "observed surface points: in-range depth of service records 0..t (the D100 input fused into P_t), inside the model domain",
+  "color": "#3878C5",
+  "records_used": "0..30",
+  "ceiling_cut_m_above_floor": null
+ },
+ "render": {
+  "view": {
+   "type": "oblique",
+   "azimuth_deg": 110.0,
+   "elevation_deg": 35.0,
+   "az_offset_deg": -70.0
+  },
+  "canvas_px": [
+   800,
+   600
+  ],
+  "projection": "orthographic",
+  "frustum_color": "#9472CF",
+  "frustum_note": "true pose, orientation, FoV and aspect; drawn depth is schematic (fraction of the crop)",
+  "splat_radius_px": 1.0,
+  "n_points_drawn": 446892
+ },
+ "checks": {
+  "fig4_guards": {
+   "R_eq_svc_t_legal_R_pick": true,
+   "T_eq_svc_t_legal_T_pick": true,
+   "svc_t1_pose_idx_eq_legal_idx_pick": true,
+   "real_depth_eq_svc_t1_zbuf_2_4": true,
+   "real_valid_eq_svc_t1_mask_lt70": true,
+   "svc_t1_R_eq_candidate_R": true
+  },
+  "dz_recomputed_max_abs_diff": 2.9800663825518825e-08,
+  "candidate_unprojection_vs_recorded_sample_points_max_err": 0.0004903792560071452,
+  "candidate_centre_vs_recorded_cam_center_max_err": 3.5649097753776005e-06,
+  "renderer_vs_pipeline_pixel_convention_max_gap": 0.21060494896223503,
+  "orientation": {
+   "known_rays_median_abs(known_map_depth - gt)_as_stored": 0.07887407579834438,
+   "known_rays_median_abs(known_map_depth - gt)_flipped_vertical": 5.160110302648356,
+   "known_rays_median_abs(known_map_depth - gt)_flipped_horizontal": 3.2705293702327083,
+   "hit_agreement_all_rays_as_stored": 0.9936951754385965,
+   "hit_agreement_all_rays_gt_flipped_vertical": 0.9936951754385965,
+   "hit_agreement_all_rays_gt_flipped_horizontal": 0.9936951754385965,
+   "n_known_rays_with_gt": 4026
+  }
+ }
+}

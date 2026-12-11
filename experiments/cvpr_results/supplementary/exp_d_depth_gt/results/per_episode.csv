@@ -1,0 +1,211 @@
+config,method_id,scene,start,AUC@20,AUC@100,Final
+depth 1 (one-step),V3-T0-K4D1,alhambra,0,0.30645,0.6624,0.86714
+depth 1 (one-step),V3-T0-K4D1,alhambra,1,0.25721,0.65986,0.85789
+depth 1 (one-step),V3-T0-K4D1,alhambra,2,0.1449,0.60901,0.8342
+depth 1 (one-step),V3-T0-K4D1,alhambra,3,0.28643,0.66268,0.86078
+depth 1 (one-step),V3-T0-K4D1,alhambra,4,0.43485,0.71972,0.86168
+depth 1 (one-step),V3-T0-K4D1,neuschwanstein,0,0.364,0.50635,0.56002
+depth 1 (one-step),V3-T0-K4D1,neuschwanstein,1,0.46873,0.59616,0.64755
+depth 1 (one-step),V3-T0-K4D1,neuschwanstein,2,0.20528,0.44623,0.61368
+depth 1 (one-step),V3-T0-K4D1,neuschwanstein,3,0.34868,0.74768,0.92194
+depth 1 (one-step),V3-T0-K4D1,neuschwanstein,4,0.28885,0.55642,0.75188
+depth 1 (one-step),V3-T0-K4D1,eiffel,0,0.40723,0.79388,0.92424
+depth 1 (one-step),V3-T0-K4D1,eiffel,1,0.53136,0.81855,0.93757
+depth 1 (one-step),V3-T0-K4D1,eiffel,2,0.16358,0.72358,0.93188
+depth 1 (one-step),V3-T0-K4D1,eiffel,3,0.44334,0.7554,0.85882
+depth 1 (one-step),V3-T0-K4D1,eiffel,4,0.40774,0.79065,0.94799
+depth 1 (one-step),V3-T0-K4D1,bridge,0,0.41707,0.81754,0.95035
+depth 1 (one-step),V3-T0-K4D1,bridge,1,0.44492,0.80534,0.95248
+depth 1 (one-step),V3-T0-K4D1,bridge,2,0.38988,0.79307,0.92825
+depth 1 (one-step),V3-T0-K4D1,bridge,3,0.34407,0.7724,0.94552
+depth 1 (one-step),V3-T0-K4D1,bridge,4,0.41411,0.82405,0.94695
+depth 1 (one-step),V3-T0-K4D1,barts,0,0.44324,0.85782,0.99643
+depth 1 (one-step),V3-T0-K4D1,barts,1,0.62269,0.91777,0.99935
+depth 1 (one-step),V3-T0-K4D1,barts,2,0.6521,0.91653,0.99896
+depth 1 (one-step),V3-T0-K4D1,barts,3,0.52926,0.88617,0.99894
+depth 1 (one-step),V3-T0-K4D1,barts,4,0.61611,0.88393,0.99973
+depth 1 (one-step),V3-T0-K4D1,sestino_museum,0,0.46173,0.86801,0.99051
+depth 1 (one-step),V3-T0-K4D1,sestino_museum,1,0.60749,0.87852,0.98685
+depth 1 (one-step),V3-T0-K4D1,sestino_museum,2,0.47239,0.87101,0.9852
+depth 1 (one-step),V3-T0-K4D1,sestino_museum,3,0.26722,0.77749,0.99519
+depth 1 (one-step),V3-T0-K4D1,sestino_museum,4,0.29242,0.77269,0.97856
+depth 2 (Seen2Map),V3-T0-D1,alhambra,0,0.31084,0.68083,0.86687
+depth 2 (Seen2Map),V3-T0-D1,alhambra,1,0.32897,0.67781,0.85896
+depth 2 (Seen2Map),V3-T0-D1,alhambra,2,0.23623,0.64586,0.84945
+depth 2 (Seen2Map),V3-T0-D1,alhambra,3,0.1173,0.57782,0.82351
+depth 2 (Seen2Map),V3-T0-D1,alhambra,4,0.4419,0.72545,0.86381
+depth 2 (Seen2Map),V3-T0-D1,neuschwanstein,0,0.36998,0.64051,0.94098
+depth 2 (Seen2Map),V3-T0-D1,neuschwanstein,1,0.4694,0.79596,0.93468
+depth 2 (Seen2Map),V3-T0-D1,neuschwanstein,2,0.20465,0.51374,0.723
+depth 2 (Seen2Map),V3-T0-D1,neuschwanstein,3,0.39727,0.73627,0.96416
+depth 2 (Seen2Map),V3-T0-D1,neuschwanstein,4,0.17218,0.51968,0.73871
+depth 2 (Seen2Map),V3-T0-D1,eiffel,0,0.40204,0.80104,0.92691
+depth 2 (Seen2Map),V3-T0-D1,eiffel,1,0.56812,0.81272,0.91445
+depth 2 (Seen2Map),V3-T0-D1,eiffel,2,0.40088,0.79255,0.91533
+depth 2 (Seen2Map),V3-T0-D1,eiffel,3,0.48843,0.82008,0.94546
+depth 2 (Seen2Map),V3-T0-D1,eiffel,4,0.51021,0.82731,0.94615
+depth 2 (Seen2Map),V3-T0-D1,bridge,0,0.43186,0.81952,0.94448
+depth 2 (Seen2Map),V3-T0-D1,bridge,1,0.48139,0.83434,0.95984
+depth 2 (Seen2Map),V3-T0-D1,bridge,2,0.49329,0.82629,0.93752
+depth 2 (Seen2Map),V3-T0-D1,bridge,3,0.41594,0.79301,0.96084
+depth 2 (Seen2Map),V3-T0-D1,bridge,4,0.46103,0.82279,0.95701
+depth 2 (Seen2Map),V3-T0-D1,barts,0,0.53062,0.90144,0.99893
+depth 2 (Seen2Map),V3-T0-D1,barts,1,0.55555,0.86565,0.9954
+depth 2 (Seen2Map),V3-T0-D1,barts,2,0.66773,0.92936,0.99929
+depth 2 (Seen2Map),V3-T0-D1,barts,3,0.55963,0.90703,0.99629
+depth 2 (Seen2Map),V3-T0-D1,barts,4,0.70414,0.93773,0.99914
+depth 2 (Seen2Map),V3-T0-D1,sestino_museum,0,0.30813,0.82271,0.9886
+depth 2 (Seen2Map),V3-T0-D1,sestino_museum,1,0.62913,0.907,0.99163
+depth 2 (Seen2Map),V3-T0-D1,sestino_museum,2,0.47156,0.86805,0.99503
+depth 2 (Seen2Map),V3-T0-D1,sestino_museum,3,0.4159,0.84631,0.98692
+depth 2 (Seen2Map),V3-T0-D1,sestino_museum,4,0.43019,0.84927,0.98918
+depth 3,V3-T0-DEPTH3-B3,alhambra,0,0.34967,0.68098,0.8682
+depth 3,V3-T0-DEPTH3-B3,alhambra,1,0.3483,0.71033,0.86577
+depth 3,V3-T0-DEPTH3-B3,alhambra,2,0.23057,0.63463,0.83888
+depth 3,V3-T0-DEPTH3-B3,alhambra,3,0.28675,0.65214,0.85337
+depth 3,V3-T0-DEPTH3-B3,alhambra,4,0.44429,0.72726,0.86525
+depth 3,V3-T0-DEPTH3-B3,neuschwanstein,0,0.39586,0.78218,0.94227
+depth 3,V3-T0-DEPTH3-B3,neuschwanstein,1,0.489,0.79319,0.93566
+depth 3,V3-T0-DEPTH3-B3,neuschwanstein,2,0.22358,0.51715,0.70488
+depth 3,V3-T0-DEPTH3-B3,neuschwanstein,3,0.40017,0.69833,0.89222
+depth 3,V3-T0-DEPTH3-B3,neuschwanstein,4,0.29367,0.53395,0.73295
+depth 3,V3-T0-DEPTH3-B3,eiffel,0,0.40466,0.79087,0.93962
+depth 3,V3-T0-DEPTH3-B3,eiffel,1,0.58675,0.81659,0.94042
+depth 3,V3-T0-DEPTH3-B3,eiffel,2,0.40255,0.79129,0.92496
+depth 3,V3-T0-DEPTH3-B3,eiffel,3,0.49736,0.81734,0.9383
+depth 3,V3-T0-DEPTH3-B3,eiffel,4,0.53636,0.83244,0.92841
+depth 3,V3-T0-DEPTH3-B3,bridge,0,0.38821,0.79777,0.92563
+depth 3,V3-T0-DEPTH3-B3,bridge,1,0.4823,0.83696,0.96339
+depth 3,V3-T0-DEPTH3-B3,bridge,2,0.49329,0.83016,0.95178
+depth 3,V3-T0-DEPTH3-B3,bridge,3,0.40867,0.79678,0.96202
+depth 3,V3-T0-DEPTH3-B3,bridge,4,0.32899,0.79525,0.96183
+depth 3,V3-T0-DEPTH3-B3,barts,0,0.43951,0.87482,0.99921
+depth 3,V3-T0-DEPTH3-B3,barts,1,0.52257,0.8722,0.99558
+depth 3,V3-T0-DEPTH3-B3,barts,2,0.67588,0.92894,0.99641
+depth 3,V3-T0-DEPTH3-B3,barts,3,0.44627,0.81812,0.99956
+depth 3,V3-T0-DEPTH3-B3,barts,4,0.70156,0.93435,0.99939
+depth 3,V3-T0-DEPTH3-B3,sestino_museum,0,0.30137,0.79492,0.99308
+depth 3,V3-T0-DEPTH3-B3,sestino_museum,1,0.58017,0.89346,0.98196
+depth 3,V3-T0-DEPTH3-B3,sestino_museum,2,0.16836,0.72085,0.99139
+depth 3,V3-T0-DEPTH3-B3,sestino_museum,3,0.42614,0.86444,0.98937
+depth 3,V3-T0-DEPTH3-B3,sestino_museum,4,0.36547,0.83621,0.98952
+depth 4,V3-T0-DEPTH4-B3,alhambra,0,0.36986,0.71744,0.87232
+depth 4,V3-T0-DEPTH4-B3,alhambra,1,0.34894,0.70731,0.86218
+depth 4,V3-T0-DEPTH4-B3,alhambra,2,0.29466,0.67287,0.86521
+depth 4,V3-T0-DEPTH4-B3,alhambra,3,0.27476,0.67177,0.85983
+depth 4,V3-T0-DEPTH4-B3,alhambra,4,0.45814,0.73378,0.86296
+depth 4,V3-T0-DEPTH4-B3,neuschwanstein,0,0.39586,0.80091,0.95448
+depth 4,V3-T0-DEPTH4-B3,neuschwanstein,1,0.48026,0.80072,0.92997
+depth 4,V3-T0-DEPTH4-B3,neuschwanstein,2,0.21694,0.40472,0.54677
+depth 4,V3-T0-DEPTH4-B3,neuschwanstein,3,0.4,0.80326,0.97377
+depth 4,V3-T0-DEPTH4-B3,neuschwanstein,4,0.13485,0.18832,0.204
+depth 4,V3-T0-DEPTH4-B3,eiffel,0,0.40353,0.80338,0.94749
+depth 4,V3-T0-DEPTH4-B3,eiffel,1,0.57453,0.80289,0.90672
+depth 4,V3-T0-DEPTH4-B3,eiffel,2,0.38277,0.78485,0.92833
+depth 4,V3-T0-DEPTH4-B3,eiffel,3,0.49722,0.82075,0.94209
+depth 4,V3-T0-DEPTH4-B3,eiffel,4,0.53748,0.84389,0.94873
+depth 4,V3-T0-DEPTH4-B3,bridge,0,0.42216,0.82783,0.9575
+depth 4,V3-T0-DEPTH4-B3,bridge,1,0.48173,0.83694,0.96532
+depth 4,V3-T0-DEPTH4-B3,bridge,2,0.50267,0.82885,0.95642
+depth 4,V3-T0-DEPTH4-B3,bridge,3,0.409,0.79719,0.96399
+depth 4,V3-T0-DEPTH4-B3,bridge,4,0.36573,0.79597,0.96544
+depth 4,V3-T0-DEPTH4-B3,barts,0,0.48341,0.88823,0.99962
+depth 4,V3-T0-DEPTH4-B3,barts,1,0.46003,0.84722,0.99967
+depth 4,V3-T0-DEPTH4-B3,barts,2,0.70009,0.93287,0.99434
+depth 4,V3-T0-DEPTH4-B3,barts,3,0.50583,0.88854,0.9852
+depth 4,V3-T0-DEPTH4-B3,barts,4,0.73356,0.94481,0.99929
+depth 4,V3-T0-DEPTH4-B3,sestino_museum,0,0.29481,0.79993,0.98885
+depth 4,V3-T0-DEPTH4-B3,sestino_museum,1,0.54961,0.8465,0.99701
+depth 4,V3-T0-DEPTH4-B3,sestino_museum,2,0.4242,0.86556,0.98878
+depth 4,V3-T0-DEPTH4-B3,sestino_museum,3,0.2839,0.78916,0.97211
+depth 4,V3-T0-DEPTH4-B3,sestino_museum,4,0.35311,0.82827,0.99478
+depth 5,V3-T0-DEPTH5-B3,alhambra,0,0.36963,0.71641,0.8692
+depth 5,V3-T0-DEPTH5-B3,alhambra,1,0.3282,0.67639,0.82439
+depth 5,V3-T0-DEPTH5-B3,alhambra,2,0.2757,0.64846,0.84092
+depth 5,V3-T0-DEPTH5-B3,alhambra,3,0.27476,0.66656,0.86035
+depth 5,V3-T0-DEPTH5-B3,alhambra,4,0.43981,0.7132,0.86859
+depth 5,V3-T0-DEPTH5-B3,neuschwanstein,0,0.44486,0.80433,0.9583
+depth 5,V3-T0-DEPTH5-B3,neuschwanstein,1,0.48026,0.81566,0.95211
+depth 5,V3-T0-DEPTH5-B3,neuschwanstein,2,0.2225,0.51588,0.61815
+depth 5,V3-T0-DEPTH5-B3,neuschwanstein,3,0.39666,0.80235,0.954
+depth 5,V3-T0-DEPTH5-B3,neuschwanstein,4,0.13726,0.19136,0.20741
+depth 5,V3-T0-DEPTH5-B3,eiffel,0,0.36934,0.78745,0.91637
+depth 5,V3-T0-DEPTH5-B3,eiffel,1,0.60983,0.83068,0.9338
+depth 5,V3-T0-DEPTH5-B3,eiffel,2,0.38712,0.79826,0.92215
+depth 5,V3-T0-DEPTH5-B3,eiffel,3,0.49711,0.81841,0.92888
+depth 5,V3-T0-DEPTH5-B3,eiffel,4,0.53748,0.83783,0.94131
+depth 5,V3-T0-DEPTH5-B3,bridge,0,0.4226,0.82312,0.9551
+depth 5,V3-T0-DEPTH5-B3,bridge,1,0.47356,0.82837,0.9672
+depth 5,V3-T0-DEPTH5-B3,bridge,2,0.50173,0.83057,0.95788
+depth 5,V3-T0-DEPTH5-B3,bridge,3,0.42195,0.80051,0.94883
+depth 5,V3-T0-DEPTH5-B3,bridge,4,0.36573,0.79726,0.94753
+depth 5,V3-T0-DEPTH5-B3,barts,0,0.47487,0.88718,0.99973
+depth 5,V3-T0-DEPTH5-B3,barts,1,0.63866,0.92151,0.9985
+depth 5,V3-T0-DEPTH5-B3,barts,2,0.67628,0.92999,0.99658
+depth 5,V3-T0-DEPTH5-B3,barts,3,0.34805,0.83463,0.99929
+depth 5,V3-T0-DEPTH5-B3,barts,4,0.66732,0.92608,0.99647
+depth 5,V3-T0-DEPTH5-B3,sestino_museum,0,0.33018,0.82922,0.9967
+depth 5,V3-T0-DEPTH5-B3,sestino_museum,1,0.54955,0.89299,0.99136
+depth 5,V3-T0-DEPTH5-B3,sestino_museum,2,0.48564,0.87845,0.99258
+depth 5,V3-T0-DEPTH5-B3,sestino_museum,3,0.2512,0.8122,0.99097
+depth 5,V3-T0-DEPTH5-B3,sestino_museum,4,0.43502,0.86075,0.99656
+"GT depth, one-step",V3-T0-DEPTH1-GT,alhambra,0,0.36413,0.69669,0.8723
+"GT depth, one-step",V3-T0-DEPTH1-GT,alhambra,1,0.23662,0.65452,0.83782
+"GT depth, one-step",V3-T0-DEPTH1-GT,alhambra,2,0.21257,0.65084,0.86203
+"GT depth, one-step",V3-T0-DEPTH1-GT,alhambra,3,0.24412,0.64618,0.86871
+"GT depth, one-step",V3-T0-DEPTH1-GT,alhambra,4,0.43398,0.72825,0.86415
+"GT depth, one-step",V3-T0-DEPTH1-GT,neuschwanstein,0,0.46996,0.81219,0.97788
+"GT depth, one-step",V3-T0-DEPTH1-GT,neuschwanstein,1,0.48712,0.80056,0.91681
+"GT depth, one-step",V3-T0-DEPTH1-GT,neuschwanstein,2,0.08931,0.51686,0.69026
+"GT depth, one-step",V3-T0-DEPTH1-GT,neuschwanstein,3,0.3788,0.77857,0.96758
+"GT depth, one-step",V3-T0-DEPTH1-GT,neuschwanstein,4,0.31122,0.58504,0.68694
+"GT depth, one-step",V3-T0-DEPTH1-GT,eiffel,0,0.27176,0.74097,0.93313
+"GT depth, one-step",V3-T0-DEPTH1-GT,eiffel,1,0.55597,0.77794,0.92249
+"GT depth, one-step",V3-T0-DEPTH1-GT,eiffel,2,0.19504,0.72112,0.92547
+"GT depth, one-step",V3-T0-DEPTH1-GT,eiffel,3,0.4778,0.80071,0.92897
+"GT depth, one-step",V3-T0-DEPTH1-GT,eiffel,4,0.54171,0.82923,0.90063
+"GT depth, one-step",V3-T0-DEPTH1-GT,bridge,0,0.37817,0.80632,0.91059
+"GT depth, one-step",V3-T0-DEPTH1-GT,bridge,1,0.49058,0.83363,0.92612
+"GT depth, one-step",V3-T0-DEPTH1-GT,bridge,2,0.51389,0.82242,0.90557
+"GT depth, one-step",V3-T0-DEPTH1-GT,bridge,3,0.42956,0.81502,0.94667
+"GT depth, one-step",V3-T0-DEPTH1-GT,bridge,4,0.51723,0.84074,0.94441
+"GT depth, one-step",V3-T0-DEPTH1-GT,barts,0,0.60476,0.91276,0.99668
+"GT depth, one-step",V3-T0-DEPTH1-GT,barts,1,0.59254,0.90636,0.99498
+"GT depth, one-step",V3-T0-DEPTH1-GT,barts,2,0.69425,0.92291,0.99676
+"GT depth, one-step",V3-T0-DEPTH1-GT,barts,3,0.52231,0.88751,0.99798
+"GT depth, one-step",V3-T0-DEPTH1-GT,barts,4,0.66208,0.92623,0.99499
+"GT depth, one-step",V3-T0-DEPTH1-GT,sestino_museum,0,0.29718,0.78291,0.9891
+"GT depth, one-step",V3-T0-DEPTH1-GT,sestino_museum,1,0.6594,0.86878,0.93032
+"GT depth, one-step",V3-T0-DEPTH1-GT,sestino_museum,2,0.30595,0.78452,0.97067
+"GT depth, one-step",V3-T0-DEPTH1-GT,sestino_museum,3,0.45575,0.8508,0.97953
+"GT depth, one-step",V3-T0-DEPTH1-GT,sestino_museum,4,0.42881,0.74073,0.85023
+"GT depth, two-step",V3-T0-D1-GT,alhambra,0,0.371,0.69952,0.84355
+"GT depth, two-step",V3-T0-D1-GT,alhambra,1,0.33325,0.70381,0.85891
+"GT depth, two-step",V3-T0-D1-GT,alhambra,2,0.25048,0.6837,0.8686
+"GT depth, two-step",V3-T0-D1-GT,alhambra,3,0.30136,0.67228,0.87139
+"GT depth, two-step",V3-T0-D1-GT,alhambra,4,0.43956,0.73962,0.86376
+"GT depth, two-step",V3-T0-D1-GT,neuschwanstein,0,0.42142,0.78415,0.972
+"GT depth, two-step",V3-T0-D1-GT,neuschwanstein,1,0.4788,0.83202,0.97478
+"GT depth, two-step",V3-T0-D1-GT,neuschwanstein,2,0.28396,0.55552,0.72461
+"GT depth, two-step",V3-T0-D1-GT,neuschwanstein,3,0.41198,0.80355,0.97318
+"GT depth, two-step",V3-T0-D1-GT,neuschwanstein,4,0.27866,0.57388,0.67868
+"GT depth, two-step",V3-T0-D1-GT,eiffel,0,0.15761,0.73017,0.92723
+"GT depth, two-step",V3-T0-D1-GT,eiffel,1,0.52275,0.82463,0.91155
+"GT depth, two-step",V3-T0-D1-GT,eiffel,2,0.42471,0.79328,0.94828
+"GT depth, two-step",V3-T0-D1-GT,eiffel,3,0.51065,0.81598,0.94338
+"GT depth, two-step",V3-T0-D1-GT,eiffel,4,0.54362,0.82811,0.90266
+"GT depth, two-step",V3-T0-D1-GT,bridge,0,0.43323,0.81608,0.95048
+"GT depth, two-step",V3-T0-D1-GT,bridge,1,0.49365,0.83794,0.94903
+"GT depth, two-step",V3-T0-D1-GT,bridge,2,0.53152,0.8441,0.95489
+"GT depth, two-step",V3-T0-D1-GT,bridge,3,0.44375,0.82149,0.96392
+"GT depth, two-step",V3-T0-D1-GT,bridge,4,0.49271,0.82273,0.95212
+"GT depth, two-step",V3-T0-D1-GT,barts,0,0.66931,0.92708,0.98081
+"GT depth, two-step",V3-T0-D1-GT,barts,1,0.65986,0.92989,0.99944
+"GT depth, two-step",V3-T0-D1-GT,barts,2,0.70914,0.93694,0.99749
+"GT depth, two-step",V3-T0-D1-GT,barts,3,0.59324,0.91038,0.99683
+"GT depth, two-step",V3-T0-D1-GT,barts,4,0.61666,0.8889,0.99524
+"GT depth, two-step",V3-T0-D1-GT,sestino_museum,0,0.33494,0.83112,0.99162
+"GT depth, two-step",V3-T0-D1-GT,sestino_museum,1,0.55475,0.68406,0.71273
+"GT depth, two-step",V3-T0-D1-GT,sestino_museum,2,0.52962,0.8517,0.99267
+"GT depth, two-step",V3-T0-D1-GT,sestino_museum,3,0.46053,0.87257,0.98125
+"GT depth, two-step",V3-T0-D1-GT,sestino_museum,4,0.4984,0.85174,0.94636

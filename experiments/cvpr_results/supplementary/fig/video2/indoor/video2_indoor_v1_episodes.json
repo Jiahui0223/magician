@@ -1,0 +1,41 @@
+[
+ {
+  "case": "oLBMNvg9in8_L1_S36",
+  "title": "Matterport3D  \u00b7  oLBMN L1",
+  "T": 150,
+  "final": 0.9635,
+  "view": {
+   "az": 90,
+   "el": 60.0,
+   "fill": 0.3852,
+   "path_vis": 0.9908,
+   "score": 0.3816
+  }
+ },
+ {
+  "case": "QUCTc6BB5sX_L0_S31",
+  "title": "Matterport3D  \u00b7  QUCTc L0",
+  "T": 150,
+  "final": 0.8992,
+  "view": {
+   "az": 0,
+   "el": 60.0,
+   "fill": 0.3284,
+   "path_vis": 0.9963,
+   "score": 0.3271
+  }
+ },
+ {
+  "case": "TbHJrupSAjP_L1_S114",
+  "title": "Matterport3D  \u00b7  TbHJr L1",
+  "T": 150,
+  "final": 0.8022,
+  "view": {
+   "az": 270,
+   "el": 60.0,
+   "fill": 0.3325,
+   "path_vis": 0.983,
+   "score": 0.3268
+  }
+ }
+]

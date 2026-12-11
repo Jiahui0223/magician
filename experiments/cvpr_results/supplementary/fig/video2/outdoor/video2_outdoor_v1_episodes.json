@@ -1,0 +1,254 @@
+[
+ {
+  "case": "neuschwanstein:1",
+  "title": "Neuschwanstein Castle",
+  "T": 100,
+  "final": 0.9347,
+  "view": {
+   "rule": "search argmax fill x vis",
+   "grid_az": [
+    30.0,
+    60.0,
+    120.0,
+    150.0,
+    210.0,
+    240.0,
+    300.0,
+    330.0
+   ],
+   "grid_el": [
+    35.0,
+    45.0,
+    55.0
+   ],
+   "note": "3/4 rule (Fig. 3 v5 / video1), video2 panel aspect",
+   "best": {
+    "az": 60.0,
+    "el": 35.0,
+    "fill": 0.3185,
+    "vis_ours": 1.0,
+    "vis_mag": 1.0,
+    "score": 0.3185,
+    "valid": true
+   },
+   "runner_up": [
+    {
+     "az": 60.0,
+     "el": 45.0,
+     "fill": 0.3107,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.3107,
+     "valid": true
+    },
+    {
+     "az": 60.0,
+     "el": 55.0,
+     "fill": 0.2976,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.2976,
+     "valid": true
+    },
+    {
+     "az": 120.0,
+     "el": 55.0,
+     "fill": 0.2864,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.2864,
+     "valid": true
+    }
+   ]
+  }
+ },
+ {
+  "case": "eiffel:4",
+  "title": "Eiffel Tower",
+  "T": 100,
+  "final": 0.9461,
+  "view": {
+   "rule": "search argmax fill x vis",
+   "grid_az": [
+    30.0,
+    60.0,
+    120.0,
+    150.0,
+    210.0,
+    240.0,
+    300.0,
+    330.0
+   ],
+   "grid_el": [
+    35.0,
+    45.0,
+    55.0
+   ],
+   "note": "3/4 rule (Fig. 3 v5 / video1), video2 panel aspect",
+   "best": {
+    "az": 330.0,
+    "el": 55.0,
+    "fill": 0.1642,
+    "vis_ours": 0.935,
+    "vis_mag": 0.935,
+    "score": 0.1534,
+    "valid": true
+   },
+   "runner_up": [
+    {
+     "az": 300.0,
+     "el": 55.0,
+     "fill": 0.1644,
+     "vis_ours": 0.963,
+     "vis_mag": 0.883,
+     "score": 0.1517,
+     "valid": true
+    },
+    {
+     "az": 150.0,
+     "el": 55.0,
+     "fill": 0.1299,
+     "vis_ours": 0.956,
+     "vis_mag": 0.961,
+     "score": 0.1245,
+     "valid": true
+    },
+    {
+     "az": 300.0,
+     "el": 45.0,
+     "fill": 0.1383,
+     "vis_ours": 0.929,
+     "vis_mag": 0.862,
+     "score": 0.1238,
+     "valid": true
+    }
+   ]
+  }
+ },
+ {
+  "case": "alhambra:4",
+  "title": "Alhambra",
+  "T": 100,
+  "final": 0.8638,
+  "view": {
+   "rule": "search argmax fill x vis",
+   "grid_az": [
+    30.0,
+    60.0,
+    120.0,
+    150.0,
+    210.0,
+    240.0,
+    300.0,
+    330.0
+   ],
+   "grid_el": [
+    35.0,
+    45.0,
+    55.0
+   ],
+   "note": "3/4 rule (Fig. 3 v5 / video1), video2 panel aspect",
+   "best": {
+    "az": 240.0,
+    "el": 35.0,
+    "fill": 0.473,
+    "vis_ours": 1.0,
+    "vis_mag": 1.0,
+    "score": 0.473,
+    "valid": true
+   },
+   "runner_up": [
+    {
+     "az": 240.0,
+     "el": 45.0,
+     "fill": 0.4549,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.4549,
+     "valid": true
+    },
+    {
+     "az": 240.0,
+     "el": 55.0,
+     "fill": 0.4413,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.4413,
+     "valid": true
+    },
+    {
+     "az": 300.0,
+     "el": 35.0,
+     "fill": 0.4408,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.4408,
+     "valid": true
+    }
+   ]
+  }
+ },
+ {
+  "case": "bridge:1",
+  "title": "Manhattan Bridge",
+  "T": 100,
+  "final": 0.9598,
+  "view": {
+   "rule": "search argmax fill x vis",
+   "grid_az": [
+    30.0,
+    60.0,
+    120.0,
+    150.0,
+    210.0,
+    240.0,
+    300.0,
+    330.0
+   ],
+   "grid_el": [
+    35.0,
+    45.0,
+    55.0
+   ],
+   "note": "3/4 rule (Fig. 3 v5 / video1), video2 panel aspect",
+   "best": {
+    "az": 60.0,
+    "el": 55.0,
+    "fill": 0.3244,
+    "vis_ours": 0.944,
+    "vis_mag": 1.0,
+    "score": 0.3152,
+    "valid": true
+   },
+   "runner_up": [
+    {
+     "az": 240.0,
+     "el": 55.0,
+     "fill": 0.3199,
+     "vis_ours": 0.881,
+     "vis_mag": 1.0,
+     "score": 0.3008,
+     "valid": true
+    },
+    {
+     "az": 150.0,
+     "el": 35.0,
+     "fill": 0.3001,
+     "vis_ours": 0.99,
+     "vis_mag": 1.0,
+     "score": 0.2985,
+     "valid": true
+    },
+    {
+     "az": 120.0,
+     "el": 55.0,
+     "fill": 0.2997,
+     "vis_ours": 0.966,
+     "vis_mag": 1.0,
+     "score": 0.2946,
+     "valid": true
+    }
+   ]
+  }
+ }
+]

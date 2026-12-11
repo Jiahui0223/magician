@@ -1,0 +1,634 @@
+{
+ "page_in": [
+  6.875,
+  6.4762
+ ],
+ "panel_in": [
+  1.6588,
+  1.6588
+ ],
+ "scenes": {
+  "alhambra_s0": {
+   "az": 240.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "search argmax fill x vis",
+    "grid_az": [
+     30.0,
+     60.0,
+     120.0,
+     150.0,
+     210.0,
+     240.0,
+     300.0,
+     330.0
+    ],
+    "grid_el": [
+     35.0,
+     45.0,
+     55.0
+    ],
+    "note": "3/4 rule (v5)",
+    "best": {
+     "az": 240.0,
+     "el": 35.0,
+     "fill": 0.4864,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.4864,
+     "valid": true
+    },
+    "runner_up": [
+     {
+      "az": 240.0,
+      "el": 45.0,
+      "fill": 0.4568,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.4568,
+      "valid": true
+     },
+     {
+      "az": 240.0,
+      "el": 55.0,
+      "fill": 0.4437,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.4437,
+      "valid": true
+     },
+     {
+      "az": 300.0,
+      "el": 35.0,
+      "fill": 0.4421,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.4421,
+      "valid": true
+     }
+    ]
+   },
+   "eye": [
+    -83.54957600560452,
+    117.64396678310477,
+    -148.73134847901133
+   ],
+   "tgt": [
+    -15.0,
+    21.64610706269741,
+    -30.0
+   ],
+   "fov_render": 42.51829378457178,
+   "crop_box_display_px": [
+    89.9,
+    118.8,
+    1059.1,
+    1087.9
+   ],
+   "roi_mesh_face_share": 0.1545211225748062,
+   "Seen2Map (Ours)": {
+    "cov20": 0.5707,
+    "final": 0.8669,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.214,
+     "p90": 2.322,
+     "max": 4.212
+    },
+    "grid_step": 9.0909,
+    "n_spurs_hidden": 6,
+    "view_seen_share_by": {
+     "5": 0.206,
+     "10": 0.332,
+     "20": 0.429,
+     "50": 0.804,
+     "100": 0.987
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/alhambra_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.5569,
+    "final": 0.8721,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.185,
+     "p90": 0.714,
+     "max": 0.99
+    },
+    "grid_step": 9.0909,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.19,
+     "10": 0.354,
+     "20": 0.497,
+     "50": 0.942,
+     "100": 0.988
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/alhambra_s0.json"
+   }
+  },
+  "neuschwanstein_s0": {
+   "az": 60.0,
+   "el": 45.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "search argmax fill x vis",
+    "grid_az": [
+     30.0,
+     60.0,
+     120.0,
+     150.0,
+     210.0,
+     240.0,
+     300.0,
+     330.0
+    ],
+    "grid_el": [
+     35.0,
+     45.0,
+     55.0
+    ],
+    "note": "3/4 rule (v5)",
+    "best": {
+     "az": 60.0,
+     "el": 45.0,
+     "fill": 0.3006,
+     "vis_ours": 0.998,
+     "vis_mag": 1.0,
+     "score": 0.3002,
+     "valid": true
+    },
+    "runner_up": [
+     {
+      "az": 60.0,
+      "el": 55.0,
+      "fill": 0.2977,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.2977,
+      "valid": true
+     },
+     {
+      "az": 60.0,
+      "el": 35.0,
+      "fill": 0.2998,
+      "vis_ours": 0.985,
+      "vis_mag": 1.0,
+      "score": 0.2975,
+      "valid": true
+     },
+     {
+      "az": 120.0,
+      "el": 55.0,
+      "fill": 0.2907,
+      "vis_ours": 0.996,
+      "vis_mag": 1.0,
+      "score": 0.2902,
+      "valid": true
+     }
+    ]
+   },
+   "eye": [
+    72.53970997519322,
+    195.07941947354922,
+    147.9629713190343
+   ],
+   "tgt": [
+    -10.0,
+    29.999999523162842,
+    5.0
+   ],
+   "fov_render": 37.36666757677259,
+   "crop_box_display_px": [
+    125.0,
+    97.3,
+    1142.0,
+    1114.3
+   ],
+   "roi_mesh_face_share": 0.047780003398656845,
+   "Seen2Map (Ours)": {
+    "cov20": 0.4926,
+    "final": 0.941,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.187,
+     "p90": 1.143,
+     "max": 1.427
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.236,
+     "10": 0.654,
+     "20": 0.693,
+     "50": 0.694,
+     "100": 0.97
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/neuschwanstein_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.3882,
+    "final": 0.9439,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.107,
+     "p90": 0.541,
+     "max": 1.687
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.08,
+     "10": 0.276,
+     "20": 0.637,
+     "50": 0.976,
+     "100": 0.988
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/neuschwanstein_s0.json"
+   }
+  },
+  "eiffel_s1": {
+   "az": 180.0,
+   "el": 45.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "paper Fig. 3 (fig6_v5) eiffel 270/45"
+   },
+   "eye": [
+    -91.40951492962633,
+    128.9095163601378,
+    1.1194436987017907e-14
+   ],
+   "tgt": [
+    0.0,
+    37.500001430511475,
+    0.0
+   ],
+   "fov_render": 46.79585620626473,
+   "crop_box_display_px": [
+    158.9,
+    -9.0,
+    1041.6,
+    873.7
+   ],
+   "roi_mesh_face_share": 0.03525306284427643,
+   "Seen2Map (Ours)": {
+    "cov20": 0.7743,
+    "final": 0.9144,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.248,
+     "p90": 1.0,
+     "max": 2.0
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 5,
+    "view_seen_share_by": {
+     "5": 0.825,
+     "10": 0.898,
+     "20": 0.94,
+     "50": 0.977,
+     "100": 0.981
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/eiffel_s1.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.7085,
+    "final": 0.9312,
+    "path_hidden_share_drawn": 0.048,
+    "curve_dev_grid_steps": {
+     "median": 0.187,
+     "p90": 0.757,
+     "max": 1.944
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.761,
+     "10": 0.807,
+     "20": 0.83,
+     "50": 0.887,
+     "100": 0.963
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/eiffel_s1.json"
+   }
+  },
+  "bridge_s0": {
+   "az": 0.0,
+   "el": 20.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "paper Fig. 3 (fig6_v5) bridge 90/20"
+   },
+   "eye": [
+    245.661198038974,
+    109.41336241192505,
+    0.0
+   ],
+   "tgt": [
+    3.814697265625e-06,
+    20.0,
+    0.0
+   ],
+   "fov_render": 33.587225834272395,
+   "crop_box_display_px": [
+    226.1,
+    276.6,
+    955.9,
+    1006.4
+   ],
+   "roi_mesh_face_share": 0.06036536023020744,
+   "Seen2Map (Ours)": {
+    "cov20": 0.7701,
+    "final": 0.9445,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.121,
+     "p90": 0.23,
+     "max": 0.5
+    },
+    "grid_step": 13.3333,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.077,
+     "10": 0.257,
+     "20": 0.869,
+     "50": 0.964,
+     "100": 0.997
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/bridge_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6704,
+    "final": 0.9632,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.093,
+     "p90": 0.376,
+     "max": 0.795
+    },
+    "grid_step": 13.3333,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.029,
+     "10": 0.104,
+     "20": 0.583,
+     "50": 0.946,
+     "100": 0.995
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/bridge_s0.json"
+   }
+  },
+  "barts_s2": {
+   "az": 315.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": true,
+   "view": {
+    "rule": "frozen",
+    "note": "Fig. 6 v5 barts 135/35, culled"
+   },
+   "eye": [
+    34.03453130283579,
+    44.90569048965622,
+    -31.070475764658312
+   ],
+   "tgt": [
+    3.872964382171631,
+    15.038410067558289,
+    -0.9089088439941406
+   ],
+   "fov_render": 48.19221639887834,
+   "crop_box_display_px": [
+    104.1,
+    53.1,
+    1063.8,
+    1012.9
+   ],
+   "roi_mesh_face_share": 1.0,
+   "Seen2Map (Ours)": {
+    "cov20": 0.8869,
+    "final": 0.9993,
+    "path_hidden_share_drawn": 0.022,
+    "curve_dev_grid_steps": {
+     "median": 0.228,
+     "p90": 0.379,
+     "max": 1.199
+    },
+    "grid_step": 4.0072,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.723,
+     "10": 0.778,
+     "20": 0.909,
+     "50": 0.994,
+     "100": 0.994
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/barts_s2.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6275,
+    "final": 0.9981,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.209,
+     "p90": 0.315,
+     "max": 1.384
+    },
+    "grid_step": 4.0072,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.356,
+     "10": 0.469,
+     "20": 0.748,
+     "50": 0.979,
+     "100": 0.986
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/barts_s2.json"
+   }
+  },
+  "sestino_museum_s1": {
+   "az": 45.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": true,
+   "view": {
+    "rule": "frozen",
+    "note": "Fig. S4 sestino 45/35, culled"
+   },
+   "eye": [
+    55.592584749160594,
+    50.166499373809714,
+    45.72485007852155
+   ],
+   "tgt": [
+    10.015593528747559,
+    5.034202992916107,
+    0.1478588581085205
+   ],
+   "fov_render": 40.56566662952033,
+   "crop_box_display_px": [
+    181.0,
+    83.0,
+    1232.0,
+    1134.0
+   ],
+   "roi_mesh_face_share": 0.9999999403953552,
+   "Seen2Map (Ours)": {
+    "cov20": 0.8304,
+    "final": 0.9916,
+    "path_hidden_share_drawn": 0.156,
+    "curve_dev_grid_steps": {
+     "median": 0.293,
+     "p90": 0.488,
+     "max": 3.119
+    },
+    "grid_step": 2.3552,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.368,
+     "10": 0.648,
+     "20": 0.824,
+     "50": 0.918,
+     "100": 0.934
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/sestino_museum_s1.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.5338,
+    "final": 0.922,
+    "path_hidden_share_drawn": 0.134,
+    "curve_dev_grid_steps": {
+     "median": 0.259,
+     "p90": 1.061,
+     "max": 3.062
+    },
+    "grid_step": 2.3552,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.198,
+     "10": 0.274,
+     "20": 0.594,
+     "50": 0.752,
+     "100": 0.906
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/sestino_museum_s1.json"
+   }
+  }
+ }
+}

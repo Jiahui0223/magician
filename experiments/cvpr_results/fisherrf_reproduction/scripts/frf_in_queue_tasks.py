@@ -1,9 +1,9 @@
 """FisherRF-full (frozen variant f1c4) on MP3D-150 -- enqueue indoor episodes as tasks of the shared exclusive-GPU queue
-(work_dirs/cvpr_results/gpu_queue, experiments/cvpr_results/scripts/gpu_queue_worker.sh: one task per GPU, taken in name order,
+(work_dirs/cvpr_results/gpu_queue, experiments/cvpr_results/fig/scripts/gpu_queue_worker.sh: one task per GPU, taken in name order,
 CUDA_VISIBLE_DEVICES set by the worker). One task = one episode: closed loop (fisherrf_full_sim_in.py, env FRF_FRONTIER_MODE=magician
 FRF_REACH_FILTER=1, D12 docstring init) + validation (frf_in_validate.py: V1-V3 + EXP7 collect_mp3d150.validate, V4 same start as
 EXP7 OURS, variant provenance, guard, RGB/zbuf).
-Episodes: the 44 OURS rows of experiments/cvpr_results/exp7/manifests/mp3d150_manifest.csv (22 val levels x 2 starts), 150 moves.
+Episodes: the 44 OURS rows of experiments/cvpr_results/fig/experiments/mp3d_uav/manifests/mp3d150_manifest.csv (22 val levels x 2 starts), 150 moves.
 Task names frf_in_f1c4_<NN>_<level>_S<start> (NN = rank by grid size, largest first, so the long episodes start first);
 smoke: frf_in_0smoke_f1c4_<level>_S<start>.
 Safety (as frf_queue_tasks.py): no task when validation.json is valid already or a task of the same episode is pending / running /
@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", "..", ".."))
 Q = os.path.join(REPO, "work_dirs", "cvpr_results", "gpu_queue")
 FULL = os.path.join(REPO, "work_dirs", "cvpr_results", "fisherrf_reproduction", "full")
-MANIFEST = os.path.join(REPO, "experiments", "cvpr_results", "exp7", "manifests", "mp3d150_manifest.csv")
+MANIFEST = os.path.join(REPO, "experiments", "cvpr_results", "fig", "experiments", "mp3d_uav", "manifests", "mp3d150_manifest.csv")
 MAG = "/bsuscratch/jiahuizhang/envs/magician/bin/python"
 S2E = "/bsuscratch/jiahuizhang/envs/seen2scene/bin/python"
 

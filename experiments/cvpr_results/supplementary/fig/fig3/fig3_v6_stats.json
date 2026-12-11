@@ -1,0 +1,528 @@
+{
+ "page_in": [
+  6.875,
+  6.4762
+ ],
+ "panel_in": [
+  1.6588,
+  1.6588
+ ],
+ "scenes": {
+  "dunnottar_s2": {
+   "az": 330.0,
+   "el": 45.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (success): {\"az\": 330, \"el\": 45.0, \"fill\": 0.3182, \"seen20_ours\": 0.8138, \"seen20_mag\": 0.1434, \"score\": 0.6704}"
+   },
+   "eye": [
+    168.14622814883995,
+    198.97502232107,
+    -109.19251162068294
+   ],
+   "tgt": [
+    5.000005722045898,
+    10.589991450309753,
+    -14.999996185302734
+   ],
+   "fov_render": 36.51129755466293,
+   "crop_box_display_px": [
+    -4.5,
+    -51.5,
+    1170.5,
+    1123.6
+   ],
+   "roi_mesh_face_share": 0.2854379713535309,
+   "Seen2Map (Ours)": {
+    "cov20": 0.6672,
+    "final": 0.9747,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.125,
+     "p90": 0.813,
+     "max": 1.586
+    },
+    "grid_step": 11.3333,
+    "n_spurs_hidden": 2,
+    "view_seen_share_by": {
+     "5": 0.365,
+     "10": 0.58,
+     "20": 0.815,
+     "50": 0.982,
+     "100": 0.997
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": null,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/dunnottar_s2.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.1477,
+    "final": 0.9643,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.063,
+     "p90": 0.832,
+     "max": 2.309
+    },
+    "grid_step": 10.8333,
+    "n_spurs_hidden": 2,
+    "view_seen_share_by": {
+     "5": 0.0,
+     "10": 0.0,
+     "20": 0.139,
+     "50": 0.841,
+     "100": 0.976
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": null,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/dunnottar_s2.json"
+   }
+  },
+  "sestino_museum_s3": {
+   "az": 120.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": true,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (success): {\"az\": 120, \"el\": 35.0, \"fill\": 0.2735, \"seen20_ours\": 0.6486, \"seen20_mag\": 0.2667, \"score\": 0.382}"
+   },
+   "eye": [
+    -22.157021389514895,
+    49.67464197827245,
+    55.87246250888755
+   ],
+   "tgt": [
+    10.015593528747559,
+    4.619626998901367,
+    0.1478588581085205
+   ],
+   "fov_render": 40.56566662952033,
+   "crop_box_display_px": [
+    -5.2,
+    -9.2,
+    1137.2,
+    1133.2
+   ],
+   "roi_mesh_face_share": 0.9999999403953552,
+   "Seen2Map (Ours)": {
+    "cov20": 0.7806,
+    "final": 0.9869,
+    "path_hidden_share_drawn": 0.135,
+    "curve_dev_grid_steps": {
+     "median": 0.241,
+     "p90": 0.896,
+     "max": 5.458
+    },
+    "grid_step": 2.3552,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.162,
+     "10": 0.335,
+     "20": 0.648,
+     "50": 0.945,
+     "100": 0.957
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/sestino_museum_s3.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.3522,
+    "final": 0.7305,
+    "path_hidden_share_drawn": 0.033,
+    "curve_dev_grid_steps": {
+     "median": 0.274,
+     "p90": 1.195,
+     "max": 3.049
+    },
+    "grid_step": 2.3552,
+    "n_spurs_hidden": 6,
+    "view_seen_share_by": {
+     "5": 0.064,
+     "10": 0.246,
+     "20": 0.268,
+     "50": 0.34,
+     "100": 0.612
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/sestino_museum_s3.json"
+   }
+  },
+  "pantheon_s2": {
+   "az": 30.0,
+   "el": 25.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (success): {\"az\": 30, \"el\": 25.0, \"fill\": 0.4675, \"seen20_ours\": 0.2211, \"seen20_mag\": 0.0494, \"score\": 0.1716}"
+   },
+   "eye": [
+    80.56152968759858,
+    62.51971001572395,
+    34.88958131460546
+   ],
+   "tgt": [
+    0.0,
+    19.141700454056263,
+    -11.622639536857605
+   ],
+   "fov_render": 73.4017048859378,
+   "crop_box_display_px": [
+    188.4,
+    224.4,
+    1054.6,
+    1090.6
+   ],
+   "roi_mesh_face_share": 0.13497276604175568,
+   "Seen2Map (Ours)": {
+    "cov20": 0.5017,
+    "final": 0.5658,
+    "path_hidden_share_drawn": 1.0,
+    "curve_dev_grid_steps": {
+     "median": 0.212,
+     "p90": 1.0,
+     "max": 1.177
+    },
+    "grid_step": 9.6154,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.0,
+     "10": 0.124,
+     "20": 0.221,
+     "50": 0.261,
+     "100": 0.277
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/pantheon_s2.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.1922,
+    "final": 0.3318,
+    "path_hidden_share_drawn": 1.0,
+    "curve_dev_grid_steps": {
+     "median": 0.273,
+     "p90": 1.464,
+     "max": 3.59
+    },
+    "grid_step": 9.6154,
+    "n_spurs_hidden": 16,
+    "view_seen_share_by": {
+     "5": 0.025,
+     "10": 0.044,
+     "20": 0.05,
+     "50": 0.058,
+     "100": 0.14
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/pantheon_s2.json"
+   }
+  },
+  "liberty_s1": {
+   "az": 0.0,
+   "el": 25.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (success): {\"az\": 0, \"el\": 25.0, \"fill\": 0.1288, \"seen20_ours\": 0.7307, \"seen20_mag\": 0.0742, \"score\": 0.6565}"
+   },
+   "eye": [
+    112.42332865222619,
+    97.42385910580936,
+    9.5367431640625e-07
+   ],
+   "tgt": [
+    0.0,
+    45.0,
+    9.5367431640625e-07
+   ],
+   "fov_render": 46.09208395644647,
+   "crop_box_display_px": [
+    123.0,
+    56.6,
+    1076.1,
+    1009.7
+   ],
+   "roi_mesh_face_share": 0.07005991041660309,
+   "Seen2Map (Ours)": {
+    "cov20": 0.7217,
+    "final": 0.9494,
+    "path_hidden_share_drawn": 0.018,
+    "curve_dev_grid_steps": {
+     "median": 0.287,
+     "p90": 1.194,
+     "max": 1.723
+    },
+    "grid_step": 8.0,
+    "n_spurs_hidden": 11,
+    "view_seen_share_by": {
+     "5": 0.086,
+     "10": 0.156,
+     "20": 0.731,
+     "50": 0.952,
+     "100": 0.959
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/liberty_s1.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.4561,
+    "final": 0.948,
+    "path_hidden_share_drawn": 0.115,
+    "curve_dev_grid_steps": {
+     "median": 0.229,
+     "p90": 0.757,
+     "max": 2.374
+    },
+    "grid_step": 8.0,
+    "n_spurs_hidden": 2,
+    "view_seen_share_by": {
+     "5": 0.021,
+     "10": 0.024,
+     "20": 0.072,
+     "50": 0.859,
+     "100": 0.969
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/liberty_s1.json"
+   }
+  },
+  "barts_s3": {
+   "az": 240.0,
+   "el": 25.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": true,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (success): {\"az\": 240, \"el\": 25.0, \"fill\": 0.472, \"seen20_ours\": 0.8404, \"seen20_mag\": 0.4584, \"score\": 0.382}"
+   },
+   "eye": [
+    -18.701395798663935,
+    37.527325134348466,
+    -40.008847625561046
+   ],
+   "tgt": [
+    3.872964382171631,
+    16.47413107380271,
+    -0.9089088439941406
+   ],
+   "fov_render": 58.81080284016339,
+   "crop_box_display_px": [
+    165.2,
+    193.7,
+    975.8,
+    1004.3
+   ],
+   "roi_mesh_face_share": 1.0,
+   "Seen2Map (Ours)": {
+    "cov20": 0.9289,
+    "final": 0.9963,
+    "path_hidden_share_drawn": 0.035,
+    "curve_dev_grid_steps": {
+     "median": 0.209,
+     "p90": 0.559,
+     "max": 1.73
+    },
+    "grid_step": 4.0072,
+    "n_spurs_hidden": 2,
+    "view_seen_share_by": {
+     "5": 0.102,
+     "10": 0.395,
+     "20": 0.841,
+     "50": 0.99,
+     "100": 0.993
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/barts_s3.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6685,
+    "final": 0.995,
+    "path_hidden_share_drawn": 0.2,
+    "curve_dev_grid_steps": {
+     "median": 0.228,
+     "p90": 0.858,
+     "max": 1.52
+    },
+    "grid_step": 4.0072,
+    "n_spurs_hidden": 6,
+    "view_seen_share_by": {
+     "5": 0.074,
+     "10": 0.173,
+     "20": 0.46,
+     "50": 0.908,
+     "100": 0.958
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/barts_s3.json"
+   }
+  },
+  "pisa_s2": {
+   "az": 270.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (success): {\"az\": 270, \"el\": 35.0, \"fill\": 0.1954, \"seen20_ours\": 0.888, \"seen20_mag\": 0.5489, \"score\": 0.3391}"
+   },
+   "eye": [
+    -10.000000000000034,
+    145.19404081209865,
+    -184.74320544487503
+   ],
+   "tgt": [
+    -10.0,
+    19.33649341762066,
+    -5.0
+   ],
+   "fov_render": 37.67053645954842,
+   "crop_box_display_px": [
+    -5.0,
+    -81.6,
+    1190.3,
+    1113.7
+   ],
+   "roi_mesh_face_share": 0.13121213018894196,
+   "Seen2Map (Ours)": {
+    "cov20": 0.5678,
+    "final": 0.9489,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.186,
+     "p90": 1.274,
+     "max": 4.106
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.402,
+     "10": 0.704,
+     "20": 0.894,
+     "50": 0.958,
+     "100": 0.997
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/pisa_s2.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.3687,
+    "final": 0.9376,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.107,
+     "p90": 0.437,
+     "max": 0.832
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.098,
+     "10": 0.21,
+     "20": 0.549,
+     "50": 0.7,
+     "100": 0.995
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/pisa_s2.json"
+   }
+  }
+ }
+}

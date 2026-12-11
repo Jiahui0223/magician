@@ -1,0 +1,151 @@
+kind,scene_group,contrast,metric,mean_diff,ci95_lo,ci95_hi,ci_excludes_0,n,wins_losses
+fixed,Unseen-Dev-3,aligned: Latent only - Both,f1,-0.2631007589903507,-0.3021638019442127,-0.2227843146824981,yes,192,0/16 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Both,rel_tp,0.09546115479359685,0.050947214666500325,0.156147826319379,yes,192,16/0 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Both,brier,0.1350244715011779,0.09346774481793549,0.17829071638441343,yes,210,16/0 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Both,es,4.359458219613114,2.3449364757369926,6.3823277516470975,yes,210,16/0 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Both,regret,0.15776186323763683,0.07195882707273149,0.284507754430352,yes,211,12/2 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Both,top1,-0.037914691943127965,-0.08465608465608465,0.014150943396226415,no,211,3/9 of 16 trajectories
+fixed,Dev-5,aligned: Latent only - Both,f1,-0.20013816403179097,-0.22756743026602272,-0.17527550406930892,yes,459,0/41 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Both,rel_tp,0.08107537631186836,0.058260408205728816,0.10864359005935763,yes,459,41/0 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Both,brier,0.07571216122798194,0.05227537538043965,0.1024385832010152,yes,493,41/0 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Both,es,5.840221955561892,4.6793465664744796,6.922831337194051,yes,493,41/0 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Both,regret,0.07779138354969242,0.02358620677478979,0.14107079588414945,yes,495,25/13 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Both,top1,-0.03434343434343434,-0.0744920993227991,0.0075046904315197,no,495,11/22 of 41 trajectories
+closed_loop,Unseen-6,aligned: Latent only - Both,AUC@20,-0.031820614612202064,-0.08125739702682358,0.0022463860743431687,no,6,2/4 scenes
+closed_loop,Unseen-6,aligned: Latent only - Both,AUC@50,-0.024666676824461182,-0.05282886326052452,-0.005962477561216188,yes,6,0/6 scenes
+closed_loop,Unseen-6,aligned: Latent only - Both,AUC@100,-0.023482472120279912,-0.0384774605968781,-0.011159642097919531,yes,6,0/6 scenes
+closed_loop,Unseen-6,aligned: Latent only - Both,Cov@20,-0.03721409325203159,-0.10039475818990555,0.020220878868185483,no,6,2/4 scenes
+closed_loop,Unseen-6,aligned: Latent only - Both,Cov@50,-0.02358498282883555,-0.0341879997505297,-0.01248378780071783,yes,6,0/6 scenes
+closed_loop,Unseen-6,aligned: Latent only - Both,Final,-0.020128094198148372,-0.04233480278072558,-0.003848850480852576,yes,6,0/6 scenes
+closed_loop,All-14,aligned: Latent only - Both,AUC@20,-0.015737409516754224,-0.0418313555408849,0.004755739804336193,no,14,7/7 scenes
+closed_loop,All-14,aligned: Latent only - Both,AUC@50,-0.010736805013567394,-0.025591159472751437,0.0009105364103006085,no,14,3/11 scenes
+closed_loop,All-14,aligned: Latent only - Both,AUC@100,-0.008072241412729149,-0.01975329481858408,0.005363965231942924,no,14,3/11 scenes
+closed_loop,All-14,aligned: Latent only - Both,Cov@20,-0.01412496510390171,-0.04620290258553307,0.012762137356514214,no,14,6/8 scenes
+closed_loop,All-14,aligned: Latent only - Both,Cov@50,-0.0027580300414120867,-0.017146074169405588,0.01595600716358066,no,14,5/9 scenes
+closed_loop,All-14,aligned: Latent only - Both,Final,-0.0037730786108441544,-0.022565001266653086,0.021595104036819832,no,14,2/12 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Both,AUC@20,-0.03259565730324276,-0.07263592657359666,-0.00016864612440058158,yes,8,3/5 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Both,AUC@50,-0.01639837440597429,-0.04091164610649603,0.0010024540744002757,no,8,1/7 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Both,AUC@100,-0.01032538515162608,-0.03006090211778366,0.012675632398026807,no,8,2/6 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Both,Cov@20,-0.027008806162923504,-0.07821351054489616,0.01490743421249736,no,8,3/5 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Both,Cov@50,-0.005789373633753814,-0.027983043005923344,0.02584715978843929,no,8,2/6 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Both,Final,0.0002644730300267184,-0.03153236497547024,0.04258025620018221,no,8,1/7 scenes
+fixed,Unseen-Dev-3,aligned: Geometry only - Both,f1,-0.021468488486812196,-0.04125977188128603,-0.006099174509967138,yes,196,4/12 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Geometry only - Both,rel_tp,0.005059416701880043,-0.002789689030034957,0.013765348096120211,no,196,9/7 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Geometry only - Both,brier,0.011705051900722935,0.002197621960598282,0.024169692222996253,yes,210,11/5 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Geometry only - Both,es,0.14243232951038567,-0.0018195295691762964,0.29329634342428934,no,210,11/5 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Geometry only - Both,regret,0.008634074556413018,-0.0392529986795132,0.05373727653373998,no,211,6/8 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Geometry only - Both,top1,0.014218009478672985,-0.030456852791878174,0.056338028169014086,no,211,5/4 of 16 trajectories
+fixed,Dev-5,aligned: Geometry only - Both,f1,-0.021876909145026303,-0.030838296741617272,-0.014064826385110982,yes,461,5/36 of 41 trajectories
+fixed,Dev-5,aligned: Geometry only - Both,rel_tp,0.010564327535591616,0.004022950486173817,0.018746818281619247,yes,461,28/13 of 41 trajectories
+fixed,Dev-5,aligned: Geometry only - Both,brier,0.005366681655888591,0.0008613499517559425,0.011241927168680027,yes,493,27/14 of 41 trajectories
+fixed,Dev-5,aligned: Geometry only - Both,es,0.535501716652092,0.37771590724477294,0.6960139210482953,yes,493,33/8 of 41 trajectories
+fixed,Dev-5,aligned: Geometry only - Both,regret,0.027246323124686517,-0.001959926898429764,0.05829587950672813,no,495,20/15 of 41 trajectories
+fixed,Dev-5,aligned: Geometry only - Both,top1,0.0,-0.031056202134716274,0.029645277083165267,no,495,10/12 of 41 trajectories
+closed_loop,Unseen-6,aligned: Geometry only - Both,AUC@20,-0.009766804169621604,-0.027533281162393997,0.007187500565020488,no,6,3/3 scenes
+closed_loop,Unseen-6,aligned: Geometry only - Both,AUC@50,-0.001148573940933817,-0.008837783249868558,0.006082438350567265,no,6,3/3 scenes
+closed_loop,Unseen-6,aligned: Geometry only - Both,AUC@100,-0.0059666159292529235,-0.01782464711090866,0.0021490833683491437,no,6,2/4 scenes
+closed_loop,Unseen-6,aligned: Geometry only - Both,Cov@20,-0.008820740547464586,-0.03214706808590956,0.01032295568765812,no,6,3/3 scenes
+closed_loop,Unseen-6,aligned: Geometry only - Both,Cov@50,0.003933357093105864,-0.00043690150888360996,0.008513352076403266,no,6,4/2 scenes
+closed_loop,Unseen-6,aligned: Geometry only - Both,Final,-0.013471659446201656,-0.030578567738407208,-0.0020451458874349293,yes,6,1/5 scenes
+closed_loop,All-14,aligned: Geometry only - Both,AUC@20,-0.0062261012629142255,-0.01743745961422983,0.004147494704240459,no,14,7/7 scenes
+closed_loop,All-14,aligned: Geometry only - Both,AUC@50,-0.005563369823222693,-0.012420915387281446,0.0005875392720983647,no,14,5/9 scenes
+closed_loop,All-14,aligned: Geometry only - Both,AUC@100,-0.00754117297749212,-0.013742460619762868,-0.00205784256115849,yes,14,4/10 scenes
+closed_loop,All-14,aligned: Geometry only - Both,Cov@20,-0.008166182530088353,-0.025150706613192946,0.008749465017825924,no,14,7/7 scenes
+closed_loop,All-14,aligned: Geometry only - Both,Cov@50,-0.0023046424792295523,-0.009865167315802706,0.004326272248727945,no,14,7/7 scenes
+closed_loop,All-14,aligned: Geometry only - Both,Final,-0.005707639913138028,-0.014961211427384115,0.0019511627146287808,no,14,6/8 scenes
+closed_loop,Dev+Test-8,aligned: Geometry only - Both,AUC@20,-0.012157066922164748,-0.027707360238189496,0.0027856723327749147,no,8,4/4 scenes
+closed_loop,Dev+Test-8,aligned: Geometry only - Both,AUC@50,-0.006109771268879301,-0.0168859235632976,0.0029079063579026216,no,8,3/5 scenes
+closed_loop,Dev+Test-8,aligned: Geometry only - Both,AUC@100,-0.008148286971475752,-0.017101856363492776,-0.0004296959293145636,yes,8,2/6 scenes
+closed_loop,Dev+Test-8,aligned: Geometry only - Both,Cov@20,-0.014756890857874641,-0.03815481636063198,0.005714830302186391,no,8,4/4 scenes
+closed_loop,Dev+Test-8,aligned: Geometry only - Both,Cov@50,0.00040573479595854,-0.008473971768568372,0.006884042575229143,no,8,5/3 scenes
+closed_loop,Dev+Test-8,aligned: Geometry only - Both,Final,-0.01158867820345505,-0.02530627848916151,-0.0017288085100670043,yes,8,2/6 scenes
+fixed,Unseen-Dev-3,aligned: Latent only - Geometry only,f1,-0.2418110449201558,-0.27953598527969004,-0.20169746166996727,yes,192,0/16 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Geometry only,rel_tp,0.09026641791393271,0.050632620527605685,0.14422307483038393,yes,192,16/0 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Geometry only,brier,0.123319419600455,0.08281999500437594,0.16586053813573304,yes,210,16/0 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Geometry only,es,4.217025890102728,2.20474864717927,6.238860531834808,yes,210,15/1 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Geometry only,regret,0.14912778868122384,0.0627740538870177,0.279937714342127,yes,211,13/1 of 16 trajectories
+fixed,Unseen-Dev-3,aligned: Latent only - Geometry only,top1,-0.052132701421800945,-0.09433962264150944,-0.005714285714285714,yes,211,2/9 of 16 trajectories
+fixed,Dev-5,aligned: Latent only - Geometry only,f1,-0.17807838692271774,-0.20606257593670507,-0.15226015256980704,yes,458,0/41 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Geometry only,rel_tp,0.07061574261243056,0.05067200274968156,0.09506926902856151,yes,458,41/0 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Geometry only,brier,0.07034547957209335,0.04794669850005504,0.09604880446609368,yes,493,40/1 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Geometry only,es,5.304720238909801,4.200144329794462,6.347405820319018,yes,493,40/1 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Geometry only,regret,0.050545060425005894,-0.0021495466938116405,0.11353129697027238,no,495,24/14 of 41 trajectories
+fixed,Dev-5,aligned: Latent only - Geometry only,top1,-0.03434343434343434,-0.06939051296194153,0.002049497211424704,no,495,10/20 of 41 trajectories
+closed_loop,Unseen-6,aligned: Latent only - Geometry only,AUC@20,-0.022053810442580462,-0.06097159565475884,0.012133424066186338,no,6,2/4 scenes
+closed_loop,Unseen-6,aligned: Latent only - Geometry only,AUC@50,-0.023518102883527365,-0.050317305016832826,-0.001442895104603566,yes,6,1/5 scenes
+closed_loop,Unseen-6,aligned: Latent only - Geometry only,AUC@100,-0.017515856191026986,-0.03285250779512846,-0.005294777980342298,yes,6,0/6 scenes
+closed_loop,Unseen-6,aligned: Latent only - Geometry only,Cov@20,-0.028393352704567,-0.09656265430361483,0.030357535442409708,no,6,2/4 scenes
+closed_loop,Unseen-6,aligned: Latent only - Geometry only,Cov@50,-0.027518339921941415,-0.035905069132192914,-0.01861906636645431,yes,6,0/6 scenes
+closed_loop,Unseen-6,aligned: Latent only - Geometry only,Final,-0.006656434751946716,-0.01778121973200732,0.004331476867655652,no,6,2/4 scenes
+closed_loop,All-14,aligned: Latent only - Geometry only,AUC@20,-0.009511308253839997,-0.03298903524218838,0.011591620790916692,no,14,7/7 scenes
+closed_loop,All-14,aligned: Latent only - Geometry only,AUC@50,-0.005173435190344701,-0.021174534919140335,0.00961518098961404,no,14,6/8 scenes
+closed_loop,All-14,aligned: Latent only - Geometry only,AUC@100,-0.0005310684352370286,-0.012927142450435134,0.013517241256619576,no,14,6/8 scenes
+closed_loop,All-14,aligned: Latent only - Geometry only,Cov@20,-0.005958782573813358,-0.041552057093163,0.02477893261473597,no,14,6/8 scenes
+closed_loop,All-14,aligned: Latent only - Geometry only,Cov@50,-0.00045338756218253417,-0.01890843436044003,0.02387897539940137,no,14,6/8 scenes
+closed_loop,All-14,aligned: Latent only - Geometry only,Final,0.0019345613022938737,-0.01620265840890293,0.028371256298021726,no,14,4/10 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Geometry only,AUC@20,-0.02043859038107801,-0.05739967042970126,0.015808428177641422,no,8,3/5 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Geometry only,AUC@50,-0.010288603137094988,-0.0375934492419102,0.015140239389149003,no,8,3/5 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Geometry only,AUC@100,-0.0021770981801503275,-0.02357281753306857,0.02293829380171379,no,8,2/6 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Geometry only,Cov@20,-0.012251915305048863,-0.07233584513570845,0.03862874866578217,no,8,3/5 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Geometry only,Cov@50,-0.006195108429712354,-0.03099141416587055,0.03247266686740676,no,8,1/7 scenes
+closed_loop,Dev+Test-8,aligned: Latent only - Geometry only,Final,0.011853151233481768,-0.014137286198815243,0.05278219339830491,no,8,3/5 scenes
+fixed,Unseen-Dev-3,deployed: Latent only - Both,f1,-0.3225902921505766,-0.3761673869465245,-0.2721843782387573,yes,192,0/16 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Latent only - Both,rel_tp,0.08869079268488668,0.03694924979157347,0.1551353672906009,yes,192,14/2 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Latent only - Both,brier,0.1607412928900208,0.1126263351059862,0.21180699606611236,yes,210,16/0 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Latent only - Both,es,4.975583737395891,2.8616940672723237,7.053081691603821,yes,210,16/0 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Latent only - Both,regret,0.17959730535261745,0.005201661853629303,0.38571007020385656,yes,211,11/4 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Latent only - Both,top1,-0.02843601895734597,-0.07253990473006852,0.022222222222222223,no,211,5/8 of 16 trajectories
+fixed,Dev-5,deployed: Latent only - Both,f1,-0.25267822540532514,-0.2847875800141208,-0.22340871627518025,yes,459,0/41 of 41 trajectories
+fixed,Dev-5,deployed: Latent only - Both,rel_tp,0.09226249165044526,0.06275279628333455,0.12812340903179706,yes,459,39/2 of 41 trajectories
+fixed,Dev-5,deployed: Latent only - Both,brier,0.09755009254670653,0.07118213003676808,0.127091543217343,yes,493,41/0 of 41 trajectories
+fixed,Dev-5,deployed: Latent only - Both,es,6.66642164979077,5.350357722981206,7.9387850651241125,yes,493,41/0 of 41 trajectories
+fixed,Dev-5,deployed: Latent only - Both,regret,0.10183629617951892,0.015526385614372118,0.19732658217986065,yes,495,27/12 of 41 trajectories
+fixed,Dev-5,deployed: Latent only - Both,top1,-0.03838383838383838,-0.08297894411582943,0.008659423365305698,no,495,13/22 of 41 trajectories
+closed_loop,Unseen-6,deployed: Latent only - Both,AUC@20,-0.04469959847498837,-0.08082363879510761,-0.007643910616849205,yes,6,2/4 scenes
+closed_loop,Unseen-6,deployed: Latent only - Both,AUC@50,-0.030398219352702854,-0.0565977395751713,-0.0044311505051761,yes,6,2/4 scenes
+closed_loop,Unseen-6,deployed: Latent only - Both,AUC@100,-0.025953991174534674,-0.03872968367611925,-0.013087154864120024,yes,6,0/6 scenes
+closed_loop,Unseen-6,deployed: Latent only - Both,Cov@20,-0.04203583707033735,-0.08463867695722709,-0.0009820668209891508,yes,6,1/5 scenes
+closed_loop,Unseen-6,deployed: Latent only - Both,Cov@50,-0.010957448256433707,-0.023510096527239826,0.0006741295763941965,no,6,2/4 scenes
+closed_loop,Unseen-6,deployed: Latent only - Both,Final,-0.018848443908463724,-0.05394879314716481,0.00285575582533328,no,6,1/5 scenes
+closed_loop,All-14,deployed: Latent only - Both,AUC@20,-0.03627960725333555,-0.05835461226170068,-0.014766267455421903,yes,14,3/11 scenes
+closed_loop,All-14,deployed: Latent only - Both,AUC@50,-0.03263495148691762,-0.050736929701235556,-0.012711273885947606,yes,14,3/11 scenes
+closed_loop,All-14,deployed: Latent only - Both,AUC@100,-0.026834501218747198,-0.03815800415605856,-0.013496805934915411,yes,14,1/13 scenes
+closed_loop,All-14,deployed: Latent only - Both,Cov@20,-0.03919075608129364,-0.06465752562777805,-0.012808156859093235,yes,14,3/11 scenes
+closed_loop,All-14,deployed: Latent only - Both,Cov@50,-0.022799562595430527,-0.04456390407549823,-0.0007680383387971363,yes,14,3/11 scenes
+closed_loop,All-14,deployed: Latent only - Both,Final,-0.01611810819463225,-0.03219805212657596,-0.0038451981648213755,yes,14,3/11 scenes
+closed_loop,Dev+Test-8,deployed: Latent only - Both,AUC@20,-0.04089230602313575,-0.07663059466483543,-0.004408752941415652,yes,8,3/5 scenes
+closed_loop,Dev+Test-8,deployed: Latent only - Both,AUC@50,-0.022793093903522438,-0.04988709491575606,0.006383558674066231,no,8,3/5 scenes
+closed_loop,Dev+Test-8,deployed: Latent only - Both,AUC@100,-0.018958805413243907,-0.03476819291807058,0.0002672735853616326,no,8,1/7 scenes
+closed_loop,Dev+Test-8,deployed: Latent only - Both,Cov@20,-0.030789652855127553,-0.07168075945774949,0.009397411246687318,no,8,2/6 scenes
+closed_loop,Dev+Test-8,deployed: Latent only - Both,Cov@50,-0.0009879196995193629,-0.019142882880549595,0.0230334815769094,no,8,3/5 scenes
+closed_loop,Dev+Test-8,deployed: Latent only - Both,Final,-0.017809345816266267,-0.044134607745292084,-0.000703920339063865,yes,8,1/7 scenes
+fixed,Unseen-Dev-3,deployed: Geometry only - Both,f1,-0.012336435133933382,-0.029868448898042167,0.0016024399339023736,no,196,4/12 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Geometry only - Both,rel_tp,-0.012509678245191787,-0.03144636986049661,0.0016246982416039362,no,196,7/9 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Geometry only - Both,brier,0.007357958866632345,-0.0006404318352893879,0.01741659715999703,no,210,11/5 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Geometry only - Both,es,-0.016153899071960257,-0.1480502702451515,0.11201121233710107,no,210,7/9 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Geometry only - Both,regret,-0.02874285928512251,-0.11131330963653581,0.03271483558461338,no,211,6/9 of 16 trajectories
+fixed,Unseen-Dev-3,deployed: Geometry only - Both,top1,0.014218009478672985,-0.023697150778337672,0.047619047619047616,no,211,8/4 of 16 trajectories
+fixed,Dev-5,deployed: Geometry only - Both,f1,-0.010573813213995954,-0.018539320819543598,-0.0035420417669673686,yes,461,13/28 of 41 trajectories
+fixed,Dev-5,deployed: Geometry only - Both,rel_tp,0.0007408801858085766,-0.00878813717845949,0.009827952748671528,no,461,22/19 of 41 trajectories
+fixed,Dev-5,deployed: Geometry only - Both,brier,0.0017009272971530627,-0.0022329699754338067,0.006656789764607228,no,493,23/18 of 41 trajectories
+fixed,Dev-5,deployed: Geometry only - Both,es,0.19602749398450728,0.07647282303737803,0.3143267874429693,yes,493,27/14 of 41 trajectories
+fixed,Dev-5,deployed: Geometry only - Both,regret,0.0032175288896069665,-0.03662564327723956,0.03749103355825908,no,495,19/18 of 41 trajectories
+fixed,Dev-5,deployed: Geometry only - Both,top1,0.010101010101010102,-0.018907563025210083,0.03780718336483932,no,495,15/11 of 41 trajectories
+closed_loop,Unseen-6,deployed: Geometry only - Both,AUC@20,-0.0023778774565447656,-0.01716639561260468,0.01582977233189674,no,6,2/4 scenes
+closed_loop,Unseen-6,deployed: Geometry only - Both,AUC@50,0.0076450156948317805,-0.005791866236360188,0.021199785238876057,no,6,4/2 scenes
+closed_loop,Unseen-6,deployed: Geometry only - Both,AUC@100,-0.0028096686031852114,-0.013954183798778627,0.008568219793725166,no,6,2/4 scenes
+closed_loop,Unseen-6,deployed: Geometry only - Both,Cov@20,0.0057249217575806215,-0.03041572058623228,0.04795103123032848,no,6,3/3 scenes
+closed_loop,Unseen-6,deployed: Geometry only - Both,Cov@50,0.007934503244910315,-0.006319858539807118,0.023103324072279812,no,6,3/3 scenes
+closed_loop,Unseen-6,deployed: Geometry only - Both,Final,-0.01700902945145884,-0.04669977847993954,0.001530756365773489,no,6,2/4 scenes
+closed_loop,All-14,deployed: Geometry only - Both,AUC@20,-0.000315193843024013,-0.008189376431066217,0.008506520478513826,no,14,7/7 scenes
+closed_loop,All-14,deployed: Geometry only - Both,AUC@50,5.8547203412830295e-05,-0.008363895420801612,0.009133257243453239,no,14,7/7 scenes
+closed_loop,All-14,deployed: Geometry only - Both,AUC@100,-0.006280651418810211,-0.01549907860960816,0.002432542356821953,no,14,5/9 scenes
+closed_loop,All-14,deployed: Geometry only - Both,Cov@20,0.0006476638080200603,-0.0164192532953669,0.02032728822909812,no,14,6/8 scenes
+closed_loop,All-14,deployed: Geometry only - Both,Cov@50,-0.0021430814970725487,-0.019484048678335263,0.015159349181652931,no,14,6/8 scenes
+closed_loop,All-14,deployed: Geometry only - Both,Final,-0.014078474646249959,-0.03045615838360939,-0.0013222215362522424,yes,14,5/9 scenes
+closed_loop,Dev+Test-8,deployed: Geometry only - Both,AUC@20,-0.0008882094103206291,-0.012523637541453015,0.012625167412860374,no,8,4/4 scenes
+closed_loop,Dev+Test-8,deployed: Geometry only - Both,AUC@50,0.005166955326061817,-0.007396573383887072,0.01778716497488192,no,8,5/3 scenes
+closed_loop,Dev+Test-8,deployed: Geometry only - Both,AUC@100,-0.005302715484525905,-0.020505960740456852,0.008232885486529484,no,8,3/5 scenes
+closed_loop,Dev+Test-8,deployed: Geometry only - Both,Cov@20,0.002928768183529551,-0.02410551175840155,0.036037459041123494,no,8,4/4 scenes
+closed_loop,Dev+Test-8,deployed: Geometry only - Both,Cov@50,0.006140580415494881,-0.021325592188963224,0.03151240280862412,no,8,4/4 scenes
+closed_loop,Dev+Test-8,deployed: Geometry only - Both,Final,-0.023309651740645587,-0.048769043768923964,-0.0024747431437343453,yes,8,2/6 scenes

@@ -1,0 +1,117 @@
+{
+ "variant": "v49",
+ "inputs": {
+  "pick": false,
+  "min_d": 0.22,
+  "margin_seam": 0.1,
+  "min_depth": 0.45,
+  "max_dev": 0.3,
+  "max_face": 0.3,
+  "min_d_tile": [
+   "E=0.20"
+  ],
+  "cam_ref": 0.17641447676049754,
+  "band_lw": 1.25,
+  "bg": "transparent",
+  "occ_alpha": 0.32,
+  "occ_min_px": 10.0,
+  "sky_top": "#E3EAF3",
+  "sky_bottom": "#F3F5F8",
+  "legend_x": 0.1,
+  "legend_y": 0.03,
+  "legend_w": 1.04,
+  "labels": 1,
+  "tile": null,
+  "label_dx": 0.07,
+  "label_dy": 0.17,
+  "label_xy": [],
+  "tag": "v49"
+ },
+ "tiles": {
+  "A": {
+   "left": "alhambra_s1_v48a_az060",
+   "skin": "alhambra_s1_V3-T0-D1_v48a",
+   "gamma": 1.0,
+   "path_hidden_share": 0.0,
+   "bin_area_share": [
+    0.586,
+    0.133,
+    0.244,
+    0.003
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.21,
+    "p90": 0.832,
+    "max": 1.116
+   }
+  },
+  "B": {
+   "left": "dunnottar_s2_v48d_az180",
+   "skin": "dunnottar_s2_V3-T0-D1_v48d",
+   "gamma": 0.6,
+   "path_hidden_share": 0.414,
+   "bin_area_share": [
+    0.588,
+    0.284,
+    0.088,
+    0.022
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.125,
+    "p90": 0.813,
+    "max": 1.586
+   }
+  },
+  "C": {
+   "left": "pantheon_s1_v44_az315",
+   "skin": "pantheon_s1_V3-T0-D1_v42",
+   "gamma": 1.0,
+   "path_hidden_share": 0.0,
+   "bin_area_share": [
+    0.584,
+    0.105,
+    0.302,
+    0.001
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.135,
+    "p90": 0.354,
+    "max": 0.832
+   }
+  },
+  "D": {
+   "left": "eiffel_s2_v44_az045",
+   "skin": "eiffel_s2_V3-T0-D1_v42",
+   "gamma": 1.0,
+   "path_hidden_share": 0.092,
+   "bin_area_share": [
+    0.697,
+    0.254,
+    0.034,
+    0.0
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.189,
+    "p90": 0.463,
+    "max": 0.998
+   }
+  },
+  "E": {
+   "left": "redeemer_s0_v44_az075",
+   "skin": "redeemer_s0_V3-T0-D1_v43c",
+   "gamma": 1.0,
+   "path_hidden_share": 0.06,
+   "bin_area_share": [
+    0.796,
+    0.042,
+    0.111,
+    0.049
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.191,
+    "p90": 1.057,
+    "max": 2.28
+   }
+  }
+ }
+}

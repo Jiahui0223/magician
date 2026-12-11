@@ -12,7 +12,7 @@ R = "/bsuscratch/jiahuizhang/projects/occupancy/seen2scene"
 ROOT = os.path.join(R, "work_dirs", "cvpr_results", "fisherrf_reproduction", "full", "outdoor", "closed_loop_f1c4")
 D3A = os.path.join(R, "work_dirs", "cvpr_results", "fisherrf_reproduction", "outdoor", "closed_loop")
 OUT = os.path.join(R, "experiments", "cvpr_results", "fisherrf_reproduction", "results")
-sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "scripts"))
+sys.path.insert(0, os.path.join(R, "experiments", "cvpr_results", "fig", "scripts"))
 import cvpr_lib as L  # noqa: E402
 
 K = ["AUC@20", "AUC@50", "AUC@100", "Cov@20", "Cov@50", "Final"]

@@ -1,0 +1,4 @@
+outdoor alhambra 0 10
+outdoor bridge 0 10
+indoor TbHJrupSAjP_L1 112 10
+indoor QUCTc6BB5sX_L1 34 40

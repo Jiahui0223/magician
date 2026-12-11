@@ -1,5 +1,5 @@
 """FisherRF-full -- enqueue Macarons++ episodes as tasks of the shared exclusive-GPU queue
-(work_dirs/cvpr_results/gpu_queue, experiments/cvpr_results/scripts/gpu_queue_worker.sh: one task per GPU, taken in name order,
+(work_dirs/cvpr_results/gpu_queue, experiments/cvpr_results/fig/scripts/gpu_queue_worker.sh: one task per GPU, taken in name order,
 CUDA_VISIBLE_DEVICES set by the worker). One task = one episode: closed loop (fisherrf_sim_out.py --planner fisherrf_full_planner.py,
 D12 docstring init) + the official coverage replay (fisherrf_out_cov.py = Table 1 t25 procedure, must equal the stored curve).
 

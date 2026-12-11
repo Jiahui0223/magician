@@ -1,0 +1,4 @@
+out OURS-K4D2 V3-T0-D1 barts 0 10 WARMUP
+out MAG-B MAG-B barts 0 10 WARMUP
+micro r2_pool.sh /bsuscratch/jiahuizhang/projects/occupancy/seen2scene/experiments/cvpr_results/fig/experiments/efficiency/exp8_r2/configs/r2_pool_C.txt
+micro r2_pool.sh /bsuscratch/jiahuizhang/projects/occupancy/seen2scene/experiments/cvpr_results/fig/experiments/efficiency/exp8_r2/configs/r2_steal_AB.txt

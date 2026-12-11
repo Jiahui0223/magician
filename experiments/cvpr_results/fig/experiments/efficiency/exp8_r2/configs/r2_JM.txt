@@ -1,0 +1,18 @@
+out OURS-K4D2 V3-T0-D1 barts 0 10 WARMUP
+micro r2_micro.sh out OURS-K4D2 V3-T0-D1 dunnottar 0 86 15,45,85
+micro r2_micro.sh out MAG-B V3-T0-D1 dunnottar 0 86 15,45,85
+micro r2_micro.sh out OURS-K4D2 V3-T0-D1 redeemer 0 86 15,45,85
+micro r2_micro.sh out MAG-B V3-T0-D1 redeemer 0 86 15,45,85
+micro r2_micro.sh out OURS-K4D2 V3-T0-D1 alhambra 0 86 15,45,85
+micro r2_micro.sh out MAG-B V3-T0-D1 alhambra 0 86 15,45,85
+micro r2_micro.sh out OURS-K4D2 V3-T0-D1 barts 0 86 15,45,85
+micro r2_micro.sh out MAG-B V3-T0-D1 barts 0 86 15,45,85
+micro r2_micro.sh in OURS EU6Fwq7SyZv 0 34 141 20,75,140
+micro r2_micro.sh in MAG-B EU6Fwq7SyZv 0 34 141 20,75,140
+micro r2_micro.sh in OURS oLBMNvg9in8 1 36 141 20,75,140
+micro r2_micro.sh in MAG-B oLBMNvg9in8 1 36 141 20,75,140
+micro r2_micro.sh in OURS QUCTc6BB5sX 0 31 141 20,75,140
+micro r2_micro.sh in MAG-B QUCTc6BB5sX 0 31 141 20,75,140
+micro r2_micro.sh in OURS Z6MFQCViBuw 0 6 141 20,75,140
+micro r2_micro.sh in MAG-B Z6MFQCViBuw 0 6 141 20,75,140
+micro r2_pool.sh /bsuscratch/jiahuizhang/projects/occupancy/seen2scene/experiments/cvpr_results/fig/experiments/efficiency/exp8_r2/configs/r2_pool_C.txt

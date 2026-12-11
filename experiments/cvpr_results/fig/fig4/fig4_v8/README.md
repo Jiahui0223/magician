@@ -19,4 +19,4 @@
 
 放大窗口的描述"…cover at least 30 % of the window"对这两行同样成立：它们的窗口在 v6 规则下不变。
 
-脚本：`experiments/cvpr_results/exp9_ablation_qualitative/scripts/fig4/fig4_v8.py`（CPU，seen2scene env）。
+脚本：`experiments/cvpr_results/fig/experiments/ablation_qualitative/scripts/fig4/fig4_v8.py`（CPU，seen2scene env）。

@@ -1,0 +1,8 @@
+check,item,description,result,detail
+grid,3 arms,70 COMPLETE (replay-verified) episodes per arm on the identical 14 scenes x 5 official starts,PASS,V3-T0-EXPLICIT-ONLY-D1=70;V3-T0-LATENT-ONLY-D1=70;V3-T0-D1=70
+handshake,V3-T0-EXPLICIT-ONLY-D1,"70 episodes: ckpt sha 24f4b38d, K 4, depth 2, lambda 0, eps 1.0, R10; T4_MODEL latent=False explicit=True unet_in_ch=14",PASS,70/70 ok []
+handshake,V3-T0-LATENT-ONLY-D1,"70 episodes: ckpt sha 9d4cb70c, K 4, depth 2, lambda 0, eps 1.0, R10; T4_MODEL latent=True explicit=False unet_in_ch=67",PASS,70/70 ok []
+handshake,V3-T0-D1,"70 episodes: ckpt sha 7ed0ddd7, K 4, depth 2, lambda 0, eps 1.0, R10",PASS,70/70 ok []
+table1,V3-T0-D1,"Full RayForge row == Table 1 main row {'AUC@20': 0.42, 'AUC@50': 0.633, 'AUC@100': 0.763, 'Cov@20': 0.646, 'Final': 0.911} (3 decimals)",PASS,"{'AUC@20': 0.42, 'AUC@50': 0.633, 'AUC@100': 0.763, 'Cov@20': 0.646, 'Final': 0.911}"
+table1,V3-T0-D1,Full RayForge row == fig/table1/table1_all14_full.csv (full precision),PASS,max abs diff 0.0e+00
+planner,3 arms,"identical planner handshake across arms (K, depth, lambda, R10, frozen D-v1 config / policy hashes)",PASS,"{'V3-T0-EXPLICIT-ONLY-D1': ['4', '2', '0.0', 'R10', 'e53c230db866e821b55fc40c0030c5eff448d12cbddcb2fbee00b4044b43c0b3', 'c8418279771e787eaaa0404f421602c9b95851e67d14aed1f717690230e48ecb'], 'V3-T0-LATENT-ONLY-D1': ['4', '2', '0.0', 'R10', 'e53c230db866e821b55fc40c0030c5eff448d12cbddcb2fbee00b4044b43c"

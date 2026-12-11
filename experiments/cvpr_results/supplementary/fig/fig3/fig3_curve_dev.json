@@ -1,0 +1,342 @@
+{
+ "bridge_s3": {
+  "Seen2Map": {
+   "grid_step": 13.333,
+   "all_101": {
+    "median": 0.121,
+    "p90": 0.376,
+    "max": 0.881
+   },
+   "without_spur_tips": {
+    "median": 0.112,
+    "p90": 0.301,
+    "max": 0.602
+   },
+   "n_spurs_hidden": 1,
+   "n_spur_tip_steps": 2,
+   "share_on_curve_le_0.02": 0.317
+  },
+  "MAGICIAN": {
+   "grid_step": 8.0,
+   "all_101": {
+    "median": 0.201,
+    "p90": 0.832,
+    "max": 1.995
+   },
+   "without_spur_tips": {
+    "median": 0.09,
+    "p90": 0.56,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 4,
+   "n_spur_tip_steps": 8,
+   "share_on_curve_le_0.02": 0.307
+  }
+ },
+ "barts_s2": {
+  "Seen2Map": {
+   "grid_step": 4.007,
+   "all_101": {
+    "median": 0.228,
+    "p90": 0.379,
+    "max": 1.199
+   },
+   "without_spur_tips": {
+    "median": 0.228,
+    "p90": 0.344,
+    "max": 0.733
+   },
+   "n_spurs_hidden": 3,
+   "n_spur_tip_steps": 9,
+   "share_on_curve_le_0.02": 0.178
+  },
+  "MAGICIAN": {
+   "grid_step": 4.007,
+   "all_101": {
+    "median": 0.209,
+    "p90": 0.315,
+    "max": 1.384
+   },
+   "without_spur_tips": {
+    "median": 0.209,
+    "p90": 0.315,
+    "max": 0.397
+   },
+   "n_spurs_hidden": 3,
+   "n_spur_tip_steps": 11,
+   "share_on_curve_le_0.02": 0.119
+  }
+ },
+ "sestino_museum_s1": {
+  "Seen2Map": {
+   "grid_step": 2.355,
+   "all_101": {
+    "median": 0.293,
+    "p90": 0.488,
+    "max": 3.119
+   },
+   "without_spur_tips": {
+    "median": 0.274,
+    "p90": 0.442,
+    "max": 0.562
+   },
+   "n_spurs_hidden": 4,
+   "n_spur_tip_steps": 9,
+   "share_on_curve_le_0.02": 0.188
+  },
+  "MAGICIAN": {
+   "grid_step": 2.355,
+   "all_101": {
+    "median": 0.259,
+    "p90": 1.061,
+    "max": 3.062
+   },
+   "without_spur_tips": {
+    "median": 0.187,
+    "p90": 0.344,
+    "max": 0.562
+   },
+   "n_spurs_hidden": 3,
+   "n_spur_tip_steps": 15,
+   "share_on_curve_le_0.02": 0.139
+  }
+ },
+ "sofia_church_s1": {
+  "Seen2Map": {
+   "grid_step": 3.724,
+   "all_101": {
+    "median": 0.266,
+    "p90": 0.583,
+    "max": 1.71
+   },
+   "without_spur_tips": {
+    "median": 0.266,
+    "p90": 0.452,
+    "max": 0.583
+   },
+   "n_spurs_hidden": 3,
+   "n_spur_tip_steps": 10,
+   "share_on_curve_le_0.02": 0.228
+  },
+  "MAGICIAN": {
+   "grid_step": 3.724,
+   "all_101": {
+    "median": 0.226,
+    "p90": 1.316,
+    "max": 1.316
+   },
+   "without_spur_tips": {
+    "median": 0.226,
+    "p90": 0.323,
+    "max": 0.529
+   },
+   "n_spurs_hidden": 4,
+   "n_spur_tip_steps": 14,
+   "share_on_curve_le_0.02": 0.188
+  }
+ },
+ "dunnottar_s4": {
+  "Seen2Map": {
+   "grid_step": 11.333,
+   "all_101": {
+    "median": 0.142,
+    "p90": 0.491,
+    "max": 0.832
+   },
+   "without_spur_tips": {
+    "median": 0.142,
+    "p90": 0.491,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 0,
+   "n_spur_tip_steps": 0,
+   "share_on_curve_le_0.02": 0.396
+  },
+  "MAGICIAN": {
+   "grid_step": 11.333,
+   "all_101": {
+    "median": 0.066,
+    "p90": 0.332,
+    "max": 0.832
+   },
+   "without_spur_tips": {
+    "median": 0.066,
+    "p90": 0.332,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 0,
+   "n_spur_tip_steps": 0,
+   "share_on_curve_le_0.02": 0.436
+  }
+ },
+ "bannerman_s0": {
+  "Seen2Map": {
+   "grid_step": 9.167,
+   "all_101": {
+    "median": 0.122,
+    "p90": 0.434,
+    "max": 0.536
+   },
+   "without_spur_tips": {
+    "median": 0.122,
+    "p90": 0.434,
+    "max": 0.536
+   },
+   "n_spurs_hidden": 0,
+   "n_spur_tip_steps": 0,
+   "share_on_curve_le_0.02": 0.238
+  },
+  "MAGICIAN": {
+   "grid_step": 9.167,
+   "all_101": {
+    "median": 0.201,
+    "p90": 0.368,
+    "max": 0.832
+   },
+   "without_spur_tips": {
+    "median": 0.201,
+    "p90": 0.368,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 0,
+   "n_spur_tip_steps": 0,
+   "share_on_curve_le_0.02": 0.228
+  }
+ },
+ "redeemer_s0": {
+  "Seen2Map": {
+   "grid_step": 8.0,
+   "all_101": {
+    "median": 0.191,
+    "p90": 1.057,
+    "max": 2.28
+   },
+   "without_spur_tips": {
+    "median": 0.191,
+    "p90": 0.29,
+    "max": 0.714
+   },
+   "n_spurs_hidden": 6,
+   "n_spur_tip_steps": 14,
+   "share_on_curve_le_0.02": 0.119
+  },
+  "MAGICIAN": {
+   "grid_step": 8.0,
+   "all_101": {
+    "median": 0.219,
+    "p90": 0.348,
+    "max": 0.895
+   },
+   "without_spur_tips": {
+    "median": 0.219,
+    "p90": 0.348,
+    "max": 0.573
+   },
+   "n_spurs_hidden": 1,
+   "n_spur_tip_steps": 3,
+   "share_on_curve_le_0.02": 0.178
+  }
+ },
+ "liberty_s0": {
+  "Seen2Map": {
+   "grid_step": 8.0,
+   "all_101": {
+    "median": 0.199,
+    "p90": 1.056,
+    "max": 2.551
+   },
+   "without_spur_tips": {
+    "median": 0.199,
+    "p90": 0.469,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 4,
+   "n_spur_tip_steps": 14,
+   "share_on_curve_le_0.02": 0.099
+  },
+  "MAGICIAN": {
+   "grid_step": 8.0,
+   "all_101": {
+    "median": 0.199,
+    "p90": 0.602,
+    "max": 0.862
+   },
+   "without_spur_tips": {
+    "median": 0.199,
+    "p90": 0.602,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 1,
+   "n_spur_tip_steps": 2,
+   "share_on_curve_le_0.02": 0.238
+  }
+ },
+ "pisa_s0": {
+  "Seen2Map": {
+   "grid_step": 10.0,
+   "all_101": {
+    "median": 0.186,
+    "p90": 1.059,
+    "max": 1.529
+   },
+   "without_spur_tips": {
+    "median": 0.146,
+    "p90": 0.29,
+    "max": 0.501
+   },
+   "n_spurs_hidden": 4,
+   "n_spur_tip_steps": 13,
+   "share_on_curve_le_0.02": 0.158
+  },
+  "MAGICIAN": {
+   "grid_step": 10.0,
+   "all_101": {
+    "median": 0.106,
+    "p90": 0.416,
+    "max": 0.832
+   },
+   "without_spur_tips": {
+    "median": 0.106,
+    "p90": 0.416,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 0,
+   "n_spur_tip_steps": 0,
+   "share_on_curve_le_0.02": 0.396
+  }
+ },
+ "fushimi_s0": {
+  "Seen2Map": {
+   "grid_step": 10.0,
+   "all_101": {
+    "median": 0.189,
+    "p90": 0.448,
+    "max": 0.832
+   },
+   "without_spur_tips": {
+    "median": 0.189,
+    "p90": 0.463,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 1,
+   "n_spur_tip_steps": 3,
+   "share_on_curve_le_0.02": 0.267
+  },
+  "MAGICIAN": {
+   "grid_step": 10.0,
+   "all_101": {
+    "median": 0.189,
+    "p90": 0.281,
+    "max": 0.832
+   },
+   "without_spur_tips": {
+    "median": 0.189,
+    "p90": 0.281,
+    "max": 0.832
+   },
+   "n_spurs_hidden": 0,
+   "n_spur_tip_steps": 0,
+   "share_on_curve_le_0.02": 0.228
+  }
+ }
+}

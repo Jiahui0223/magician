@@ -1,0 +1,264 @@
+{
+ "dataset": "macarons_pp",
+ "source": "Supplementary Figure S3",
+ "scope": "six unseen Macarons++ scenes (the setting of the main-paper planning ablation); accuracy over 30 closed-loop episodes (6 scenes x 5 starts; K = 1 and 2 averaged over their noise-map replicates); latency over 540 decisions per configuration (start 0 of each scene, steps 10-99, exclusive replays of the same six trajectories)",
+ "latency_definition": "median planning-decision latency per step (s): from the end of the map update to the selected action (Seen2Map: decision_s - p1_s; MAGICIAN: occupancy + novelty + beam search); plotted on a log axis",
+ "latency_timing_runs": "Seen2Map K = 4 joint_coverage and MAGICIAN use the timing of main-paper Table 2 (EXP8-R2); the other seven configurations come from the EXP9 replay timing",
+ "hardware": "one NVIDIA L40S GPU, exclusive (one planner process at a time)",
+ "x_error": "interquartile range (25th-75th percentile) of the per-step decision latency over the 540 pooled decisions",
+ "y_error": "95% percentile bootstrap CI over the 6 scenes (10,000 resamples, seed 0) of the scene-equal mean",
+ "points": [
+  {
+   "method": "seen2map",
+   "variant": "joint_coverage",
+   "K": 1,
+   "config_id": "OURS-K1D2",
+   "latency_s": 1.3098,
+   "latency_err": [
+    1.1022,
+    1.5921
+   ],
+   "auc20": 0.4233,
+   "auc20_err": [
+    0.3579,
+    0.4928
+   ],
+   "auc100": 0.7784,
+   "auc100_err": [
+    0.7034,
+    0.851
+   ],
+   "final": 0.9186,
+   "final_err": [
+    0.8599,
+    0.9738
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  },
+  {
+   "method": "seen2map",
+   "variant": "joint_coverage",
+   "K": 2,
+   "config_id": "OURS-K2D2",
+   "latency_s": 1.8622,
+   "latency_err": [
+    1.6095,
+    2.2171
+   ],
+   "auc20": 0.4315,
+   "auc20_err": [
+    0.3617,
+    0.5035
+   ],
+   "auc100": 0.7821,
+   "auc100_err": [
+    0.7096,
+    0.852
+   ],
+   "final": 0.9257,
+   "final_err": [
+    0.8767,
+    0.9709
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  },
+  {
+   "method": "seen2map",
+   "variant": "joint_coverage",
+   "K": 4,
+   "config_id": "OURS-K4D2",
+   "latency_s": 3.371,
+   "latency_err": [
+    2.8726,
+    3.9588
+   ],
+   "auc20": 0.4325,
+   "auc20_err": [
+    0.3515,
+    0.5114
+   ],
+   "auc100": 0.7833,
+   "auc100_err": [
+    0.7045,
+    0.8592
+   ],
+   "final": 0.9304,
+   "final_err": [
+    0.8832,
+    0.9738
+   ],
+   "n_decisions": 540,
+   "is_default": true
+  },
+  {
+   "method": "seen2map",
+   "variant": "joint_coverage",
+   "K": 8,
+   "config_id": "OURS-K8D2",
+   "latency_s": 6.1439,
+   "latency_err": [
+    5.2308,
+    7.1209
+   ],
+   "auc20": 0.4254,
+   "auc20_err": [
+    0.354,
+    0.5028
+   ],
+   "auc100": 0.7807,
+   "auc100_err": [
+    0.7046,
+    0.8556
+   ],
+   "final": 0.9162,
+   "final_err": [
+    0.8509,
+    0.9732
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  },
+  {
+   "method": "seen2map",
+   "variant": "one_step",
+   "K": 1,
+   "config_id": "OURS-K1D1",
+   "latency_s": 0.5055,
+   "latency_err": [
+    0.3856,
+    0.7251
+   ],
+   "auc20": 0.3882,
+   "auc20_err": [
+    0.3259,
+    0.4603
+   ],
+   "auc100": 0.7481,
+   "auc100_err": [
+    0.6672,
+    0.822
+   ],
+   "final": 0.9004,
+   "final_err": [
+    0.8232,
+    0.9638
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  },
+  {
+   "method": "seen2map",
+   "variant": "one_step",
+   "K": 2,
+   "config_id": "OURS-K2D1",
+   "latency_s": 0.5606,
+   "latency_err": [
+    0.4464,
+    0.7797
+   ],
+   "auc20": 0.3952,
+   "auc20_err": [
+    0.3272,
+    0.4753
+   ],
+   "auc100": 0.7571,
+   "auc100_err": [
+    0.6766,
+    0.8337
+   ],
+   "final": 0.9086,
+   "final_err": [
+    0.8453,
+    0.9638
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  },
+  {
+   "method": "seen2map",
+   "variant": "one_step",
+   "K": 4,
+   "config_id": "OURS-K4D1",
+   "latency_s": 0.8074,
+   "latency_err": [
+    0.6824,
+    1.0007
+   ],
+   "auc20": 0.4011,
+   "auc20_err": [
+    0.3372,
+    0.4792
+   ],
+   "auc100": 0.7564,
+   "auc100_err": [
+    0.6641,
+    0.8385
+   ],
+   "final": 0.901,
+   "final_err": [
+    0.812,
+    0.9709
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  },
+  {
+   "method": "seen2map",
+   "variant": "one_step",
+   "K": 8,
+   "config_id": "OURS-K8D1",
+   "latency_s": 1.3922,
+   "latency_err": [
+    1.2252,
+    1.597
+   ],
+   "auc20": 0.4043,
+   "auc20_err": [
+    0.3471,
+    0.473
+   ],
+   "auc100": 0.7592,
+   "auc100_err": [
+    0.6776,
+    0.8344
+   ],
+   "final": 0.9108,
+   "final_err": [
+    0.847,
+    0.9666
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  },
+  {
+   "method": "magician",
+   "variant": null,
+   "K": null,
+   "config_id": "MAG-B",
+   "latency_s": 5.6419,
+   "latency_err": [
+    4.995,
+    6.5603
+   ],
+   "auc20": 0.3,
+   "auc20_err": [
+    0.2511,
+    0.3539
+   ],
+   "auc100": 0.6862,
+   "auc100_err": [
+    0.6138,
+    0.7647
+   ],
+   "final": 0.901,
+   "final_err": [
+    0.846,
+    0.9538
+   ],
+   "n_decisions": 540,
+   "is_default": false
+  }
+ ]
+}

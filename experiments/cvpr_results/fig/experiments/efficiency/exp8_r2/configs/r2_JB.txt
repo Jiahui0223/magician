@@ -1,0 +1,37 @@
+out MAG-B V3-T0-D1 barts 0 10 WARMUP
+out MAG-B V3-T0-D1 dunnottar 0 100 runs
+out MAG-B V3-T0-D1 colosseum 0 100 runs
+out MAG-B V3-T0-D1 bannerman 0 100 runs
+out MAG-B V3-T0-D1 pantheon 0 100 runs
+out MAG-B V3-T0-D1 redeemer 0 100 runs
+out MAG-B V3-T0-D1 liberty 0 100 runs
+out MAG-B V3-T0-D1 pisa 0 100 runs
+out MAG-B V3-T0-D1 fushimi 0 100 runs
+out MAG-B V3-T0-D1 alhambra 0 100 runs
+out MAG-B V3-T0-D1 neuschwanstein 0 100 runs
+out MAG-B V3-T0-D1 eiffel 0 100 runs
+out MAG-B V3-T0-D1 bridge 0 100 runs
+out MAG-B V3-T0-D1 barts 0 100 runs
+out MAG-B V3-T0-D1 sestino_museum 0 100 runs
+in MAG-B OURS 2azQ1b91cZZ 0 60 150 runs_in
+in MAG-B OURS 2azQ1b91cZZ 1 53 150 runs_in
+in MAG-B OURS 8194nk5LbLH 0 0 150 runs_in
+in MAG-B OURS 8194nk5LbLH 1 2 150 runs_in
+in MAG-B OURS EU6Fwq7SyZv 0 34 150 runs_in
+in MAG-B OURS EU6Fwq7SyZv 1 1 150 runs_in
+in MAG-B OURS EU6Fwq7SyZv 2 5 150 runs_in
+in MAG-B OURS QUCTc6BB5sX 0 31 150 runs_in
+in MAG-B OURS QUCTc6BB5sX 1 34 150 runs_in
+in MAG-B OURS TbHJrupSAjP 0 21 150 runs_in
+in MAG-B OURS TbHJrupSAjP 1 112 150 runs_in
+in MAG-B OURS TbHJrupSAjP 2 2 150 runs_in
+in MAG-B OURS X7HyMhZNoso 0 65 150 runs_in
+in MAG-B OURS X7HyMhZNoso 1 79 150 runs_in
+in MAG-B OURS Z6MFQCViBuw 0 6 150 runs_in
+in MAG-B OURS oLBMNvg9in8 0 12 150 runs_in
+in MAG-B OURS oLBMNvg9in8 1 36 150 runs_in
+in MAG-B OURS oLBMNvg9in8 2 50 150 runs_in
+in MAG-B OURS oLBMNvg9in8 3 8 150 runs_in
+in MAG-B OURS pLe4wQe7qrG 0 19 150 runs_in
+in MAG-B OURS x8F5xyUWy9e 0 3 150 runs_in
+in MAG-B OURS zsNo4HB9uLZ 0 38 150 runs_in

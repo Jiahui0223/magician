@@ -1,0 +1,1137 @@
+{
+ "page_in": [
+  6.875,
+  8.9504
+ ],
+ "panel_in": [
+  1.6538,
+  1.3561
+ ],
+ "scenes": {
+  "bridge_s3": {
+   "az": 0.0,
+   "el": 20.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "Fig. 6 v5 bridge 90/20"
+   },
+   "eye": [
+    245.661198038974,
+    109.41336241192505,
+    0.0
+   ],
+   "tgt": [
+    3.814697265625e-06,
+    20.0,
+    0.0
+   ],
+   "fov_render": 33.587225834272395,
+   "crop_box_display_px": [
+    142.1,
+    270.3,
+    1039.9,
+    1006.5
+   ],
+   "roi_mesh_face_share": 0.06036536023020744,
+   "Seen2Map (Ours)": {
+    "cov20": 0.6392,
+    "final": 0.9608,
+    "path_hidden_share_drawn": 0.044,
+    "curve_dev_grid_steps": {
+     "median": 0.121,
+     "p90": 0.376,
+     "max": 0.881
+    },
+    "grid_step": 13.3333,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.129,
+     "10": 0.438,
+     "20": 0.782,
+     "50": 0.943,
+     "100": 0.994
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/bridge_s3.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.4612,
+    "final": 0.9388,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.201,
+     "p90": 0.832,
+     "max": 1.995
+    },
+    "grid_step": 8.0,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.011,
+     "10": 0.112,
+     "20": 0.216,
+     "50": 0.885,
+     "100": 0.977
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/bridge_s3.json"
+   }
+  },
+  "barts_s2": {
+   "az": 315.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": true,
+   "view": {
+    "rule": "frozen",
+    "note": "Fig. 6 v5 barts 135/35, culled"
+   },
+   "eye": [
+    34.03453130283579,
+    44.90569048965622,
+    -31.070475764658312
+   ],
+   "tgt": [
+    3.872964382171631,
+    15.038410067558289,
+    -0.9089088439941406
+   ],
+   "fov_render": 48.19221639887834,
+   "crop_box_display_px": [
+    -1.2,
+    53.1,
+    1169.2,
+    1012.9
+   ],
+   "roi_mesh_face_share": 1.0,
+   "Seen2Map (Ours)": {
+    "cov20": 0.8869,
+    "final": 0.9993,
+    "path_hidden_share_drawn": 0.022,
+    "curve_dev_grid_steps": {
+     "median": 0.228,
+     "p90": 0.379,
+     "max": 1.199
+    },
+    "grid_step": 4.0072,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.723,
+     "10": 0.778,
+     "20": 0.909,
+     "50": 0.994,
+     "100": 0.994
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/barts_s2.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6275,
+    "final": 0.9981,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.209,
+     "p90": 0.315,
+     "max": 1.384
+    },
+    "grid_step": 4.0072,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.356,
+     "10": 0.469,
+     "20": 0.748,
+     "50": 0.979,
+     "100": 0.986
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/barts_s2.json"
+   }
+  },
+  "sestino_museum_s1": {
+   "az": 45.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": true,
+   "view": {
+    "rule": "frozen",
+    "note": "Fig. S4 sestino 45/35, culled"
+   },
+   "eye": [
+    55.592584749160594,
+    50.166499373809714,
+    45.72485007852155
+   ],
+   "tgt": [
+    10.015593528747559,
+    5.034202992916107,
+    0.1478588581085205
+   ],
+   "fov_render": 40.56566662952033,
+   "crop_box_display_px": [
+    181.0,
+    177.6,
+    1232.0,
+    1039.4
+   ],
+   "roi_mesh_face_share": 0.9999999403953552,
+   "Seen2Map (Ours)": {
+    "cov20": 0.8304,
+    "final": 0.9916,
+    "path_hidden_share_drawn": 0.156,
+    "curve_dev_grid_steps": {
+     "median": 0.293,
+     "p90": 0.488,
+     "max": 3.119
+    },
+    "grid_step": 2.3552,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.368,
+     "10": 0.648,
+     "20": 0.824,
+     "50": 0.918,
+     "100": 0.934
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/sestino_museum_s1.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.5338,
+    "final": 0.922,
+    "path_hidden_share_drawn": 0.134,
+    "curve_dev_grid_steps": {
+     "median": 0.259,
+     "p90": 1.061,
+     "max": 3.062
+    },
+    "grid_step": 2.3552,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.198,
+     "10": 0.274,
+     "20": 0.594,
+     "50": 0.752,
+     "100": 0.906
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/sestino_museum_s1.json"
+   }
+  },
+  "sofia_church_s1": {
+   "az": 120.0,
+   "el": 55.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": true,
+   "view": {
+    "rule": "search argmax fill x vis",
+    "grid_az": [
+     30.0,
+     60.0,
+     120.0,
+     150.0,
+     210.0,
+     240.0,
+     300.0,
+     330.0
+    ],
+    "grid_el": [
+     35.0,
+     45.0,
+     55.0
+    ],
+    "note": "3/4 rule, culled (interior)",
+    "best": {
+     "az": 120.0,
+     "el": 55.0,
+     "fill": 0.5355,
+     "vis_ours": 0.747,
+     "vis_mag": 0.942,
+     "score": 0.4522,
+     "valid": true
+    },
+    "runner_up": [
+     {
+      "az": 60.0,
+      "el": 55.0,
+      "fill": 0.5281,
+      "vis_ours": 0.741,
+      "vis_mag": 0.931,
+      "score": 0.4412,
+      "valid": true
+     },
+     {
+      "az": 120.0,
+      "el": 45.0,
+      "fill": 0.527,
+      "vis_ours": 0.642,
+      "vis_mag": 0.924,
+      "score": 0.4125,
+      "valid": true
+     },
+     {
+      "az": 240.0,
+      "el": 55.0,
+      "fill": 0.5411,
+      "vis_ours": 0.776,
+      "vis_mag": 0.729,
+      "score": 0.4072,
+      "valid": true
+     }
+    ]
+   },
+   "eye": [
+    -13.205247677217614,
+    59.5945564281987,
+    32.30913768913264
+   ],
+   "tgt": [
+    4.79421329498291,
+    8.182767808437347,
+    1.1331567764282227
+   ],
+   "fov_render": 42.51829378457178,
+   "crop_box_display_px": [
+    3.9,
+    165.3,
+    1058.1,
+    1029.7
+   ],
+   "roi_mesh_face_share": 0.9999999403953552,
+   "Seen2Map (Ours)": {
+    "cov20": 0.8186,
+    "final": 0.9933,
+    "path_hidden_share_drawn": 0.209,
+    "curve_dev_grid_steps": {
+     "median": 0.266,
+     "p90": 0.583,
+     "max": 1.71
+    },
+    "grid_step": 3.7244,
+    "n_spurs_hidden": 3,
+    "view_seen_share_by": {
+     "5": 0.217,
+     "10": 0.586,
+     "20": 0.725,
+     "50": 0.924,
+     "100": 0.964
+    },
+    "guard": {
+     "max_cam_center_dev": 1.9073486328125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/supplementary/episodes/V3-T0-D1/sofia_church_s1.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.5424,
+    "final": 0.8708,
+    "path_hidden_share_drawn": 0.017,
+    "curve_dev_grid_steps": {
+     "median": 0.226,
+     "p90": 1.316,
+     "max": 1.316
+    },
+    "grid_step": 3.7244,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.217,
+     "10": 0.391,
+     "20": 0.57,
+     "50": 0.796,
+     "100": 0.879
+    },
+    "guard": {
+     "max_cam_center_dev": 3.814697265625e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/supplementary/episodes/MAG-B/sofia_church_s1.json"
+   }
+  },
+  "dunnottar_s4": {
+   "az": 240.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "search argmax fill x vis",
+    "grid_az": [
+     30.0,
+     60.0,
+     120.0,
+     150.0,
+     210.0,
+     240.0,
+     300.0,
+     330.0
+    ],
+    "grid_el": [
+     35.0,
+     45.0,
+     55.0
+    ],
+    "note": "3/4 rule",
+    "best": {
+     "az": 240.0,
+     "el": 35.0,
+     "fill": 0.3933,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.3933,
+     "valid": true
+    },
+    "runner_up": [
+     {
+      "az": 120.0,
+      "el": 45.0,
+      "fill": 0.3864,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.3864,
+      "valid": true
+     },
+     {
+      "az": 300.0,
+      "el": 55.0,
+      "fill": 0.3836,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.3836,
+      "valid": true
+     },
+     {
+      "az": 300.0,
+      "el": 45.0,
+      "fill": 0.3664,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.3664,
+      "valid": true
+     }
+    ]
+   },
+   "eye": [
+    -104.11787240965658,
+    163.40031309284262,
+    -203.99770512352015
+   ],
+   "tgt": [
+    5.000005722045898,
+    10.589991450309753,
+    -14.999996185302734
+   ],
+   "fov_render": 33.587225834272395,
+   "crop_box_display_px": [
+    46.8,
+    140.4,
+    1126.0,
+    1025.4
+   ],
+   "roi_mesh_face_share": 0.2854379713535309,
+   "Seen2Map (Ours)": {
+    "cov20": 0.6739,
+    "final": 0.9844,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.142,
+     "p90": 0.491,
+     "max": 0.832
+    },
+    "grid_step": 11.3333,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.377,
+     "10": 0.589,
+     "20": 0.663,
+     "50": 0.717,
+     "100": 0.992
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/dunnottar_s4.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.4973,
+    "final": 0.9728,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.066,
+     "p90": 0.332,
+     "max": 0.832
+    },
+    "grid_step": 11.3333,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.176,
+     "10": 0.397,
+     "20": 0.471,
+     "50": 0.811,
+     "100": 0.995
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/dunnottar_s4.json"
+   }
+  },
+  "bannerman_s0": {
+   "az": 150.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "search argmax fill x vis",
+    "grid_az": [
+     30.0,
+     60.0,
+     120.0,
+     150.0,
+     210.0,
+     240.0,
+     300.0,
+     330.0
+    ],
+    "grid_el": [
+     35.0,
+     45.0,
+     55.0
+    ],
+    "note": "3/4 rule",
+    "best": {
+     "az": 150.0,
+     "el": 35.0,
+     "fill": 0.3788,
+     "vis_ours": 1.0,
+     "vis_mag": 1.0,
+     "score": 0.3788,
+     "valid": true
+    },
+    "runner_up": [
+     {
+      "az": 210.0,
+      "el": 35.0,
+      "fill": 0.3645,
+      "vis_ours": 0.999,
+      "vis_mag": 0.999,
+      "score": 0.3643,
+      "valid": true
+     },
+     {
+      "az": 150.0,
+      "el": 45.0,
+      "fill": 0.3529,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.3529,
+      "valid": true
+     },
+     {
+      "az": 300.0,
+      "el": 35.0,
+      "fill": 0.373,
+      "vis_ours": 0.956,
+      "vis_mag": 0.935,
+      "score": 0.3528,
+      "valid": true
+     }
+    ]
+   },
+   "eye": [
+    -135.04919845735063,
+    131.3794162717307,
+    72.9706929905432
+   ],
+   "tgt": [
+    0.0,
+    22.188084959983826,
+    -4.999998092651367
+   ],
+   "fov_render": 46.79585620626473,
+   "crop_box_display_px": [
+    111.0,
+    210.0,
+    1084.9,
+    1008.5
+   ],
+   "roi_mesh_face_share": 0.46340227127075195,
+   "Seen2Map (Ours)": {
+    "cov20": 0.5345,
+    "final": 0.8891,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.122,
+     "p90": 0.434,
+     "max": 0.536
+    },
+    "grid_step": 9.1667,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.01,
+     "10": 0.188,
+     "20": 0.573,
+     "50": 0.936,
+     "100": 0.974
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/bannerman_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6212,
+    "final": 0.8958,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.201,
+     "p90": 0.368,
+     "max": 0.832
+    },
+    "grid_step": 9.1667,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.084,
+     "10": 0.345,
+     "20": 0.67,
+     "50": 0.931,
+     "100": 0.974
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/bannerman_s0.json"
+   }
+  },
+  "redeemer_s0": {
+   "az": 270.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "Fig. 6 v3/v5 redeemer 180/35"
+   },
+   "eye": [
+    -1.789740452596079e-14,
+    113.22047288623143,
+    -77.4289314178016
+   ],
+   "tgt": [
+    0.0,
+    45.0,
+    20.000000953674316
+   ],
+   "fov_render": 47.49590782399598,
+   "crop_box_display_px": [
+    105.7,
+    188.4,
+    1102.0,
+    1005.5
+   ],
+   "roi_mesh_face_share": 0.006118568126112223,
+   "Seen2Map (Ours)": {
+    "cov20": 0.7485,
+    "final": 0.9803,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.191,
+     "p90": 1.057,
+     "max": 2.28
+    },
+    "grid_step": 8.0,
+    "n_spurs_hidden": 6,
+    "view_seen_share_by": {
+     "5": 0.375,
+     "10": 0.475,
+     "20": 0.61,
+     "50": 0.969,
+     "100": 0.999
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/redeemer_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.5593,
+    "final": 0.9722,
+    "path_hidden_share_drawn": 0.028,
+    "curve_dev_grid_steps": {
+     "median": 0.219,
+     "p90": 0.348,
+     "max": 0.895
+    },
+    "grid_step": 8.0,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.267,
+     "10": 0.455,
+     "20": 0.529,
+     "50": 0.998,
+     "100": 0.998
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/redeemer_s0.json"
+   }
+  },
+  "liberty_s0": {
+   "az": 150.0,
+   "el": 55.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "search argmax fill x vis",
+    "grid_az": [
+     30.0,
+     60.0,
+     120.0,
+     150.0,
+     210.0,
+     240.0,
+     300.0,
+     330.0
+    ],
+    "grid_el": [
+     35.0,
+     45.0,
+     55.0
+    ],
+    "note": "3/4 rule",
+    "best": {
+     "az": 150.0,
+     "el": 55.0,
+     "fill": 0.1594,
+     "vis_ours": 0.982,
+     "vis_mag": 0.954,
+     "score": 0.1543,
+     "valid": true
+    },
+    "runner_up": [
+     {
+      "az": 150.0,
+      "el": 45.0,
+      "fill": 0.1502,
+      "vis_ours": 0.978,
+      "vis_mag": 0.95,
+      "score": 0.1447,
+      "valid": true
+     },
+     {
+      "az": 120.0,
+      "el": 55.0,
+      "fill": 0.1511,
+      "vis_ours": 0.953,
+      "vis_mag": 0.86,
+      "score": 0.137,
+      "valid": true
+     },
+     {
+      "az": 210.0,
+      "el": 55.0,
+      "fill": 0.1407,
+      "vis_ours": 0.994,
+      "vis_mag": 0.902,
+      "score": 0.1334,
+      "valid": true
+     }
+    ]
+   },
+   "eye": [
+    -61.617299614146106,
+    146.61205807616017,
+    35.57476547263939
+   ],
+   "tgt": [
+    0.0,
+    45.0,
+    9.5367431640625e-07
+   ],
+   "fov_render": 38.112829444981195,
+   "crop_box_display_px": [
+    33.9,
+    86.7,
+    1154.8,
+    1005.9
+   ],
+   "roi_mesh_face_share": 0.07005991041660309,
+   "Seen2Map (Ours)": {
+    "cov20": 0.6686,
+    "final": 0.9547,
+    "path_hidden_share_drawn": 0.023,
+    "curve_dev_grid_steps": {
+     "median": 0.199,
+     "p90": 1.056,
+     "max": 2.551
+    },
+    "grid_step": 8.0,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.296,
+     "10": 0.324,
+     "20": 0.477,
+     "50": 0.981,
+     "100": 0.988
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/liberty_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6734,
+    "final": 0.951,
+    "path_hidden_share_drawn": 0.051,
+    "curve_dev_grid_steps": {
+     "median": 0.199,
+     "p90": 0.602,
+     "max": 0.862
+    },
+    "grid_step": 8.0,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.365,
+     "10": 0.484,
+     "20": 0.694,
+     "50": 0.988,
+     "100": 0.989
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/liberty_s0.json"
+   }
+  },
+  "pisa_s0": {
+   "az": 0.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "Fig. 6 v3/v5 pisa 90/35"
+   },
+   "eye": [
+    169.74320544487503,
+    145.19404081209865,
+    -5.0
+   ],
+   "tgt": [
+    -10.0,
+    19.33649341762066,
+    -5.0
+   ],
+   "fov_render": 41.79274569146378,
+   "crop_box_display_px": [
+    130.5,
+    207.5,
+    1103.1,
+    1005.0
+   ],
+   "roi_mesh_face_share": 0.13121213018894196,
+   "Seen2Map (Ours)": {
+    "cov20": 0.6772,
+    "final": 0.9034,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.186,
+     "p90": 1.059,
+     "max": 1.529
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.227,
+     "10": 0.289,
+     "20": 0.712,
+     "50": 0.926,
+     "100": 0.934
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/pisa_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6139,
+    "final": 0.9348,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.106,
+     "p90": 0.416,
+     "max": 0.832
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.127,
+     "10": 0.398,
+     "20": 0.753,
+     "50": 0.851,
+     "100": 0.973
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/pisa_s0.json"
+   }
+  },
+  "fushimi_s0": {
+   "az": 120.0,
+   "el": 35.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "search argmax fill x vis",
+    "grid_az": [
+     30.0,
+     60.0,
+     120.0,
+     150.0,
+     210.0,
+     240.0,
+     300.0,
+     330.0
+    ],
+    "grid_el": [
+     35.0,
+     45.0,
+     55.0
+    ],
+    "note": "3/4 rule",
+    "best": {
+     "az": 120.0,
+     "el": 35.0,
+     "fill": 0.273,
+     "vis_ours": 0.942,
+     "vis_mag": 0.993,
+     "score": 0.2641,
+     "valid": true
+    },
+    "runner_up": [
+     {
+      "az": 30.0,
+      "el": 55.0,
+      "fill": 0.2489,
+      "vis_ours": 1.0,
+      "vis_mag": 1.0,
+      "score": 0.2489,
+      "valid": true
+     },
+     {
+      "az": 150.0,
+      "el": 35.0,
+      "fill": 0.251,
+      "vis_ours": 1.0,
+      "vis_mag": 0.981,
+      "score": 0.2487,
+      "valid": true
+     },
+     {
+      "az": 60.0,
+      "el": 55.0,
+      "fill": 0.2522,
+      "vis_ours": 0.952,
+      "vis_mag": 1.0,
+      "score": 0.2462,
+      "valid": true
+     }
+    ]
+   },
+   "eye": [
+    -72.96538124991137,
+    127.18182138957822,
+    126.3797475184801
+   ],
+   "tgt": [
+    0.0,
+    25.000001430511475,
+    0.0
+   ],
+   "fov_render": 37.15360817094248,
+   "crop_box_display_px": [
+    120.9,
+    199.5,
+    1104.4,
+    1006.0
+   ],
+   "roi_mesh_face_share": 0.23229776322841644,
+   "Seen2Map (Ours)": {
+    "cov20": 0.6533,
+    "final": 0.9362,
+    "path_hidden_share_drawn": 0.052,
+    "curve_dev_grid_steps": {
+     "median": 0.189,
+     "p90": 0.448,
+     "max": 0.832
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.809,
+     "10": 0.83,
+     "20": 0.837,
+     "50": 0.949,
+     "100": 0.974
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/fushimi_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.6335,
+    "final": 0.9403,
+    "path_hidden_share_drawn": 0.007,
+    "curve_dev_grid_steps": {
+     "median": 0.189,
+     "p90": 0.281,
+     "max": 0.832
+    },
+    "grid_step": 10.0,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.31,
+     "10": 0.686,
+     "20": 0.762,
+     "50": 0.929,
+     "100": 0.997
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/fushimi_s0.json"
+   }
+  }
+ }
+}

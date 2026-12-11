@@ -1,0 +1,70 @@
+{
+ "research_case": "indoor_2azQ1b91cZZ_L0_S60_t10",
+ "limitation": "on 25 % of the rays a nearby surface (median 2.0 m) is predicted as free space (no hit)",
+ "scene_id": "2azQ1b91cZZ_L0",
+ "start": 60,
+ "exploration_step": 10,
+ "candidate_id": "c4",
+ "metrics_shown_sample": {
+  "unknown_rays": {
+   "n": 7296,
+   "hit_agreement": 0.7468475877192983,
+   "hit_f1": 0.8550804236955669,
+   "pred_hit_share": 0.7468475877192983,
+   "gt_hit_share": 1.0,
+   "median_abs_depth_err_both_hit": 0.004545147564023466,
+   "n_both_hit": 5449
+  },
+  "all_rays": {
+   "n": 7296,
+   "hit_agreement": 0.7468475877192983,
+   "hit_f1": 0.8550804236955669,
+   "pred_hit_share": 0.7468475877192983,
+   "gt_hit_share": 1.0,
+   "median_abs_depth_err_both_hit": 0.004545147564023466,
+   "n_both_hit": 5449
+  },
+  "ray_outcome_shares": {
+   "generated_hit_in_unobserved_space": 0.24821820175438597,
+   "unknown_segment_empty_known_surface_shown": 0.4986293859649123,
+   "unknown_ray_no_hit": 0.25315241228070173,
+   "not_predicted_known_or_empty_ray": 0.0
+  },
+  "generated_hits": {
+   "n": 1811,
+   "gt_has_surface_share": 1.0,
+   "median_abs_depth_err": 1.1172576942059598,
+   "median_gt_depth": 1.9427452087402344
+  },
+  "k4_hit_flip_share_on_unknown": 0.17763157894736842
+ },
+ "disagreement_breakdown": {
+  "pred_nohit_gt_hit": {
+   "unknown": {
+    "share": 0.25315241228070173,
+    "gt_surface_outside_model_domain_share": 0.4840281537628587
+   },
+   "known": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   },
+   "empty": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   }
+  },
+  "pred_hit_gt_nohit": {
+   "unknown": {
+    "share": 0.0
+   },
+   "known": {
+    "share": 0.0
+   },
+   "empty": {
+    "share": 0.0
+   }
+  },
+  "pred_nohit_gt_hit_outside_domain_share_all": 0.1225328947368421
+ },
+ "selection": "rule-based typical candidate (same rule as the 8 cases), not chosen for the website"
+}

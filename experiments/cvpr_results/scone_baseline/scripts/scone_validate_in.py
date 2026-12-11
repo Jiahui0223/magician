@@ -14,7 +14,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(HERE))))
-sys.path.insert(0, os.path.join(REPO, "experiments", "cvpr_results", "exp7", "scripts"))
+sys.path.insert(0, os.path.join(REPO, "experiments", "cvpr_results", "fig", "experiments", "mp3d_uav", "scripts"))
 sys.path.insert(0, HERE)
 import collect_mp3d150 as CM  # noqa: E402
 

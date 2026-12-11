@@ -1,0 +1,138 @@
+% Supplementary section: evaluation metrics of Seen2Map. Hand-written 2026-11-20 from the code; every definition is traced to
+% file:line in METRICS.md (same folder). Needs amsmath. "Sec.~X" / "Table~X" placeholders are filled in at assembly time.
+\section{Evaluation metrics}
+\label{sec:supp_metrics}
+
+All closed-loop and prediction metrics are computed by the same scripts for every method. This section states them exactly as implemented.
+Distances are in \emph{runtime units} of the simulator unless stated otherwise. On Macarons++ these are MAGICIAN scene units, i.e.\ the mesh coordinates scaled by 10, which are not metres. On MP3D one runtime unit is $1/7$\,m.
+\emph{Model units} are runtime units divided by a per-scene scale $k_M$; the fine voxel of the partial map has size $\mathrm{VS}=0.011$ model units.
+
+\subsection{Coverage curves}
+\paragraph{Outdoor (Macarons++).}
+We use the official MAGICIAN coverage, recomputed by the frozen simulator at every step $t=0,\dots,100$. Here $C_0$ is the coverage after the observation at the start pose.
+At step $t$ the simulator renders perfect depth. A seeded random 10\% of the valid pixels (depth $<70$) is back-projected to a point set $\mathcal{S}_t$, which is inserted into a per-cell store $\mathcal{R}_t$ on the scene grid.
+Within a cell, a new point is kept only if it is farther than $0.5$ from the stored points, and the cell then retains a random subset of at most $1{,}000$ points. Stored points can therefore be replaced, and $C_t$ is not guaranteed to be monotone.
+Let $\mathcal{G}=\bigcup_c \mathcal{G}_c$ be the $10^5$ ground-truth surface samples stored in the same cells, and $\rho_s$ the visibility ratio of scene $s$ provided with the dataset. Then
+\begin{equation}
+C_t \;=\; \frac{1}{\rho_s\,|\mathcal{G}|}\sum_{c}\;\sum_{g\in\mathcal{G}_c}\mathbf{1}\Big[\min_{p\in\mathcal{R}_{t,c}}\lVert g-p\rVert_2<\epsilon\Big],
+\qquad \epsilon = 2\times0.05\times10 = 1.0 .
+\label{eq:cov_out}
+\end{equation}
+A ground-truth point is compared only with stored points of its own cell. Every recorded curve is replayed with the same seeds and must match bitwise.
+
+\paragraph{Indoor (MP3D-150).}
+We sample $|\mathcal{G}|=300{,}000$ points on the mesh faces of the floor, area-weighted and seeded.
+$\mathcal{V}\subseteq\mathcal{G}$ is the set of points that lie within $\epsilon$ of a depth point seen from at least one reference station pose of the floor (every panorama site, 3 elevations, 8 azimuths). $\mathcal{V}$ is fixed per floor and does not depend on the method.
+With $\mathcal{S}_s$ the simulator's 10\% sample at step $s$ and $\epsilon = 0.08$ model units ($\approx$6--13\,cm), the level-scale observed coverage is
+\begin{equation}
+C_t \;=\; \frac{1}{|\mathcal{V}|}\,\Big|\Big\{g\in\mathcal{V} \;:\; \min_{p\in\mathcal{S}_0\cup\dots\cup\mathcal{S}_t}\lVert g-p\rVert_2<\epsilon\Big\}\Big|,\qquad t=0,\dots,150,
+\label{eq:cov_in}
+\end{equation}
+which is monotone in $t$.
+
+\subsection{Curve metrics}
+For a budget of $T_{\max}$ moves ($T_{\max}=100$ outdoor, $150$ indoor) and $T\le T_{\max}$,
+\begin{equation}
+\mathrm{AUC@}T=\frac{1}{T}\sum_{t=0}^{T-1}\frac{C_t+C_{t+1}}{2},\qquad
+\mathrm{Cov@}T=C_T,\qquad
+\mathrm{Final}=C_{T_{\max}} .
+\label{eq:auc}
+\end{equation}
+$\mathrm{AUC@}T$ is the trapezoidal area under $C_0,\dots,C_T$ with unit spacing, normalised by $T$. It therefore includes $C_0$ and $C_T$. MAGICIAN's own unnormalised variant, which omits $C_{100}$, is not used.
+Metrics are computed per episode before any averaging.
+
+\subsection{Aggregation and confidence intervals}
+Each outdoor scene $s$ is evaluated from its $N=5$ official start poses, and each MP3D floor from $N=2$ seeded starts. A metric $m$ is aggregated with equal weight per scene (or floor):
+\begin{equation}
+m_s=\frac{1}{N}\sum_{k=1}^{N} m\big(C^{(s,k)}\big),\qquad
+M_{\mathcal{S}}=\frac{1}{|\mathcal{S}|}\sum_{s\in\mathcal{S}} m_s ,
+\label{eq:agg}
+\end{equation}
+where $\mathcal{S}$ is a scene group (e.g.\ Unseen-6, All-14, HO-12). A scene enters $\mathcal{S}$ only if all its starts are complete; missing episodes are never imputed.
+Differences between methods $A$ and $B$ are \emph{scene-paired}: $d_s=m^A_s-m^B_s$ on identical start poses, and $\hat\Delta=\frac{1}{|\mathcal{S}|}\sum_s d_s$.
+The 95\% interval is a percentile bootstrap over scenes (floors indoors). For $b=1,\dots,10{,}000$ (generator seed 0), we draw $s^{(b)}_1,\dots,s^{(b)}_{|\mathcal{S}|}$ uniformly with replacement from $\mathcal{S}$ and compute
+\begin{equation}
+\Delta^{(b)}=\frac{1}{|\mathcal{S}|}\sum_{j=1}^{|\mathcal{S}|} d_{s^{(b)}_j},\qquad
+\mathrm{CI}_{95}=\big[\,q_{0.025}\{\Delta^{(b)}\},\;q_{0.975}\{\Delta^{(b)}\}\,\big].
+\label{eq:boot}
+\end{equation}
+Only scenes are resampled; start poses are never resampled on their own. Single-method intervals use the same procedure on $\{m_s\}$. A difference is called significant only if its interval excludes 0.
+For the prediction metrics of Table~X (hypotheses), the resampling unit is the trajectory. A draw with multiplicities $W_c$ gives the ratio $\sum_c W_c\,\mathrm{num}_c/\sum_c W_c\,\mathrm{den}_c$, where num and den are the per-trajectory sums of the metric and of its normaliser; both rows use the same draws.
+For the conditioning ablation (Table~X) the unit is the scene, applied to per-state differences.
+
+\subsection{Prediction quality of the generated hypotheses}
+\paragraph{Rays, labels and arclength.}
+Each candidate view is scored on $64\times114=7{,}296$ rays. A ray is marched from its entry into the scene grid to $t_{\max}=\min(t_{\mathrm{exit}},t_{\mathrm{cap}})$, where $t_{\mathrm{cap}}$ is the sensor range of 70 runtime units in z-depth. Samples are spaced $\mathrm{VS}/2$ apart.
+A sample is \emph{unknown} if its voxel lies in the map domain, is unobserved in the partial map, and comes before the first observed surface. Let $n_u$ be the number of unknown samples on the ray and $\ell_u=n_u/2$ the unknown arclength in voxels.
+The ground-truth first hit $t^{*}$ is the first mesh intersection; it is set to $\infty$ beyond $t_{\mathrm{cap}}$. It is labelled with the training rule:
+$b=+1$ if an unknown sample lies within one voxel of $t^{*}$, and $b=-1$ if there is no intersection within range or the surface lies at or behind the observed surface.
+Rays whose ground-truth hit lies before the grid, closer than the near plane, or away from any unknown sample get $b=0$ and are excluded.
+The evaluated set of view $v$ is $\mathcal{L}_v=\{r: n_u(r)>0,\ b(r)\neq0\}$.
+Hypothesis $k$ predicts a hit $h_k=\mathbf{1}[\hat b_k>0\wedge\hat y_k<1]$ at decoded distance $\hat t_k$. With the counted arclength
+\begin{equation}
+\ell(t)=\tfrac12\,\big|\{\,j:\ \text{sample } j \text{ is unknown},\ t_j\le t\,\}\big| ,
+\label{eq:arclength}
+\end{equation}
+we compare
+\begin{equation}
+x_k=\begin{cases}\ell(\hat t_k) & h_k=1\\ \ell_u & h_k=0\end{cases}\qquad
+y=\begin{cases}\ell(t^{*}) & b=+1\\ \ell_u & b=-1 .\end{cases}
+\label{eq:xy}
+\end{equation}
+\emph{No hit} is encoded as the full unknown arclength, for both prediction and ground truth. All values lie in $[0,\ell_u]$ and are measured in voxels of 0.011 model units.
+(The validation sets used for checkpoint selection use the equivalent continuous form $x_k=s_k\ell_u$, with $s_k=\mathrm{clip}((\hat y_k+1)/2,0,1)$ on hits and $s_k=1$ otherwise.)
+
+\paragraph{Energy score.}
+For view $v$ with $n_v=|\mathcal{L}_v|\ge1$ rays and $K$ hypotheses, let $\lVert a\rVert_v=\big(\frac{1}{n_v}\sum_{r\in\mathcal{L}_v}a(r)^2\big)^{1/2}$ be the root-mean-square norm over the evaluated rays. We use the fair (unbiased) estimator
+\begin{equation}
+\mathrm{ES}_v=\frac{1}{K}\sum_{k=1}^{K}\lVert x_k-y\rVert_v\;-\;\frac{1}{2K(K-1)}\sum_{k\neq k'}\lVert x_k-x_{k'}\rVert_v ,
+\label{eq:es}
+\end{equation}
+which reduces to $\lVert x_1-y\rVert_v$ for $K=1$. The reported energy score is the mean of $\mathrm{ES}_v$ over all legal candidate views of all evaluation states. Seen2Map uses $K=4$; single-map rows use $K=1$.
+
+\paragraph{CRPS.}
+Per evaluated ray, again with the fair estimator,
+\begin{equation}
+\mathrm{CRPS}(r)=\frac{1}{K}\sum_{k}\lvert x_k(r)-y(r)\rvert-\frac{1}{2K(K-1)}\sum_{k\neq k'}\lvert x_k(r)-x_{k'}(r)\rvert ,
+\label{eq:crps}
+\end{equation}
+averaged over all evaluated rays. For $K=1$ it is the absolute error.
+
+\paragraph{Brier score and hit ratio.}
+Let $p(r)=\frac1K\sum_k h_k(r)$. Pooled over all evaluated rays $\mathcal{L}$,
+\begin{equation}
+\mathrm{Brier}=\frac{1}{|\mathcal{L}|}\sum_{r\in\mathcal{L}}\big(p(r)-\mathbf{1}[b(r)=+1]\big)^2 ,\qquad
+\text{hit ratio}=\frac{\sum_{r\in\mathcal{L}}p(r)}{\sum_{r\in\mathcal{L}}\mathbf{1}[b(r)=+1]} .
+\label{eq:brier}
+\end{equation}
+
+\paragraph{Hit F1.}
+For a planning state $\sigma$ we pool its candidate views and the $K$ hypotheses:
+$\mathrm{TP}_\sigma=\sum h_k\mathbf{1}[b=+1]$, $\mathrm{FP}_\sigma=\sum h_k\mathbf{1}[b=-1]$, $\mathrm{FN}_\sigma=\sum(1-h_k)\mathbf{1}[b=+1]$, with sums over $k$ and $r\in\mathcal{L}$. Then
+\begin{equation}
+P_\sigma=\frac{\mathrm{TP}_\sigma}{\mathrm{TP}_\sigma+\mathrm{FP}_\sigma},\qquad
+R_\sigma=\frac{\mathrm{TP}_\sigma}{\mathrm{TP}_\sigma+\mathrm{FN}_\sigma},\qquad
+\mathrm{F1}_\sigma=\frac{2P_\sigma R_\sigma}{P_\sigma+R_\sigma},
+\label{eq:f1}
+\end{equation}
+and the reported value is the mean over the states on which $\mathrm{F1}_\sigma$ is defined for every compared variant.
+
+\paragraph{Depth error.}
+On the true-positive pairs $(k,r)$ of state $\sigma$, with z-depths $z=t\,k_M\,d_z$ in runtime units,
+\begin{equation}
+\mathrm{DepthErr}_\sigma=\frac{1}{\mathrm{TP}_\sigma}\sum_{(k,r)\in\mathrm{TP}_\sigma}\frac{\lvert\hat z_k(r)-z^{*}(r)\rvert}{z^{*}(r)} ,
+\label{eq:deptherr}
+\end{equation}
+averaged over the same states as F1.
+
+\subsection{Time to target}
+Each method replays its own recorded outdoor trajectory on one dedicated GPU. The replay is valid only if every decision reproduces the recorded one.
+Let $c_t$ be the measured cycle time of step $t$ (online map update and decision). With the step at which coverage first reaches 80\%,
+\begin{equation}
+s^{*}=\min\{\,s : C_s\ge0.8\,\},\qquad
+T_{80}=\sum_{t=0}^{s^{*}-1}c_t .
+\label{eq:t80}
+\end{equation}
+Episodes that never reach 80\% are censored at the budget: $s^{*}=100$ and $T_{80}=\sum_{t=0}^{99}c_t$, and they count as not reached.
+We report the success rate, the median $s^{*}$, the median censored $T_{80}$, and the speed-up $\operatorname{median}T_{80}^{\mathrm{MAGICIAN}}/\operatorname{median}T_{80}^{\mathrm{Ours}}$.
+For episodes reached by both methods we also report the paired difference with an episode-level bootstrap interval (10{,}000 resamples, seed 0).

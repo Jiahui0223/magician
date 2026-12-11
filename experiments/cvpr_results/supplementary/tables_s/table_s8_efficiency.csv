@@ -1,0 +1,10 @@
+quantity,MAGICIAN,Seen2Map
+"planning time per step (s, median, identical states)",5.977558493614197,3.259364604949951
+"total step time (s, median, identical states)",6.21287739276886,3.6420968770980835
+views evaluated per step (mean),698.0666666666667,37.58412698412698
+"time to 80% coverage (s, median over 70 episodes)",240.760,128.955
+episodes reaching 80% (of 70),66,64
+steps to 80% (median),40.000,32.500
+single view: gain only (ms; MAGICIAN render + gain / Seen2Map K=4 coverage scoring),3.3221831545233727,15.767800621688366
+single view: full candidate (ms; MAGICIAN beam expansion / Seen2Map predict K=4 + score),4.9552100244909525,134.60832508280873
+"peak GPU memory of the planner (GB, median over scenes)",1.3486504554748535,3.962472677230835

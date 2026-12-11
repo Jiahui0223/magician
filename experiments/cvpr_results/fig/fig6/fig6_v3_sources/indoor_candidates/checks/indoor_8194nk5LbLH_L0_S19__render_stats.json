@@ -1,0 +1,170 @@
+{
+ "camera": {
+  "azimuth_deg": 0.0,
+  "elevation_deg": 60.0,
+  "eye_distance": 293.3785400390625,
+  "look_at": [
+   3.7064361572265625,
+   7.420979976654053,
+   11.716593742370605
+  ],
+  "world_units_per_output_px": 0.04317475816042401,
+  "ortho_min_x": -39.051568756103514,
+  "ortho_max_x": 39.051568756103514,
+  "ortho_min_y": -39.092334518432615,
+  "ortho_max_y": 39.01080299377441,
+  "znear": 266.9280090332031,
+  "zfar": 320.473876953125,
+  "R": [
+   [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.5,
+    -0.866025447845459
+   ],
+   [
+    -0.0,
+    -0.866025447845459,
+    -0.5
+   ]
+  ],
+  "T": [
+   3.7064361572265625,
+   6.4363861083984375,
+   305.66363525390625
+  ],
+  "tiling_check": {
+   "tile_px": 128,
+   "max_tile_projection_offset_px": 0.001220703125,
+   "share_px_other_face_tile_vs_half_tile": 3.3809883461799473e-06
+  },
+  "layer0_vs_plain_render": {
+   "rule": "layer 0 of the K-layer tiles vs the 1-layer tiled render (same tiles)",
+   "share_px_other_face": 0.0
+  },
+  "overlay_check": {
+   "n_points_tested": 973,
+   "n_projected_inside": 973,
+   "n_depth_match_eps": 584,
+   "depth_match_share_of_inside": 0.6002056002616882
+  },
+  "azimuth_scores": {
+   "0": {
+    "union_observed_px": 4760,
+    "gt_fill_px": 7805,
+    "probe_px": [
+     183,
+     113
+    ]
+   },
+   "45": {
+    "union_observed_px": 2849,
+    "gt_fill_px": 4723,
+    "probe_px": [
+     145,
+     141
+    ]
+   },
+   "90": {
+    "union_observed_px": 4473,
+    "gt_fill_px": 7539,
+    "probe_px": [
+     122,
+     168
+    ]
+   },
+   "135": {
+    "union_observed_px": 2641,
+    "gt_fill_px": 4315,
+    "probe_px": [
+     157,
+     131
+    ]
+   },
+   "180": {
+    "union_observed_px": 4228,
+    "gt_fill_px": 6850,
+    "probe_px": [
+     183,
+     112
+    ]
+   },
+   "225": {
+    "union_observed_px": 2605,
+    "gt_fill_px": 4224,
+    "probe_px": [
+     143,
+     143
+    ]
+   },
+   "270": {
+    "union_observed_px": 4223,
+    "gt_fill_px": 7028,
+    "probe_px": [
+     121,
+     169
+    ]
+   },
+   "315": {
+    "union_observed_px": 2828,
+    "gt_fill_px": 4665,
+    "probe_px": [
+     158,
+     129
+    ]
+   }
+  },
+  "azimuth_rule_score": "union_observed_px",
+  "natural_aspect": 0.614780261323822,
+  "panel_aspect": 0.614780261323822,
+  "panel_px": [
+   981,
+   603
+  ],
+  "render_px": [
+   2943,
+   1809
+  ],
+  "supersampling": 3,
+  "k_layers": 48,
+  "bbox_screen_px": [
+   56.8294677734375,
+   2886.17041015625,
+   34.78839111328125,
+   1774.21142578125
+  ],
+  "cull_backfaces": true,
+  "projection": "orthographic (FoVOrthographicCameras)",
+  "layer_points": {
+   "n_layer_points": 2389925,
+   "share_beyond_tau": 5.355816605123592e-05
+  },
+  "share_gt_pixels_all_k_layers_filled": 0.0,
+  "gpu_peak_gb": 0.350984704,
+  "wall_s": 13.2816162109375
+ },
+ "rows": {
+  "gt": {
+   "pixel_share_of_gt_pixels": 1.0,
+   "pixel_share_of_panel": 0.3810402061501305,
+   "share_hit_pixels_behind_removed_surface": 0.0,
+   "share_gt_pixels_saturated_without_kept_layer": 0.0
+  },
+  "mag": {
+   "pixel_share_of_gt_pixels": 0.18431442141559637,
+   "pixel_share_of_panel": 0.07023120513264088,
+   "share_hit_pixels_behind_removed_surface": 0.022455021756979752,
+   "share_gt_pixels_saturated_without_kept_layer": 0.0
+  },
+  "ours": {
+   "pixel_share_of_gt_pixels": 0.5614776584024076,
+   "pixel_share_of_panel": 0.21394556270634596,
+   "share_hit_pixels_behind_removed_surface": 0.01004984978341068,
+   "share_gt_pixels_saturated_without_kept_layer": 0.0
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "variant": "fig1_teaser_v6-1",
+ "inputs": {
+  "scale": 0.89,
+  "castle": "neuschwanstein_s3_v6_a75e45",
+  "c_max": 1.4,
+  "margin": 0.03,
+  "bottom": 0.05,
+  "band_lw": 1.1125,
+  "tag": "fig1_teaser_v6-1",
+  "castle_mode": "tex",
+  "seam_search": true,
+  "tile": [
+   "B=colosseum_s0_v53b_az000:colosseum_s0_V3-T0-D1_v53b:1.0"
+  ],
+  "tile_name": [
+   "B=Colosseum"
+  ],
+  "cam_tag": [
+   "B=v53b"
+  ],
+  "out_dir": null,
+  "occ_alpha": 0.32,
+  "occ_min_px": 10.0,
+  "bg": "transparent",
+  "legend_x": 0.08900000000000001,
+  "legend_y": 0.026699999999999998,
+  "legend_w": 0.9256000000000001
+ },
+ "tiles": {
+  "A": {
+   "left": "alhambra_s1_v48a_az060",
+   "skin": "alhambra_s1_V3-T0-D1_v48a",
+   "gamma": 1.0,
+   "path_hidden_share": 0.0,
+   "bin_area_share": [
+    0.586,
+    0.133,
+    0.244,
+    0.003
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.21,
+    "p90": 0.832,
+    "max": 1.116
+   }
+  },
+  "B": {
+   "left": "colosseum_s0_v53b_az000",
+   "skin": "colosseum_s0_V3-T0-D1_v53b",
+   "gamma": 1.0,
+   "path_hidden_share": 0.0,
+   "bin_area_share": [
+    0.647,
+    0.229,
+    0.11,
+    0.001
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.055,
+    "p90": 0.37,
+    "max": 1.067
+   }
+  },
+  "C": {
+   "left": "pantheon_s1_v44_az315",
+   "skin": "pantheon_s1_V3-T0-D1_v42",
+   "gamma": 1.0,
+   "path_hidden_share": 0.0,
+   "bin_area_share": [
+    0.584,
+    0.105,
+    0.302,
+    0.001
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.135,
+    "p90": 0.354,
+    "max": 0.832
+   }
+  },
+  "D": {
+   "left": "eiffel_s2_v44_az045",
+   "skin": "eiffel_s2_V3-T0-D1_v42",
+   "gamma": 1.0,
+   "path_hidden_share": 0.092,
+   "bin_area_share": [
+    0.697,
+    0.254,
+    0.034,
+    0.0
+   ],
+   "curve_dev_grid_steps": {
+    "median": 0.189,
+    "p90": 0.463,
+    "max": 0.998
+   }
+  }
+ },
+ "right": {
+  "castle": "neuschwanstein_s3_v6_a75e45",
+  "camera": {
+   "az": [
+    75.0
+   ],
+   "el": [
+    45.0
+   ],
+   "margin": 0.72,
+   "shift": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "ss": 2
+  },
+  "page_in": [
+   6.875,
+   2.3318
+  ],
+  "placement": {
+   "c": 0.62,
+   "px": [
+    800,
+    505
+   ],
+   "x0": 5.3581,
+   "y_top": 0.345,
+   "y_bot": 1.4401,
+   "w_in": 1.3333,
+   "h_in": 0.8417,
+   "sc": 0.001,
+   "seam_a": 1.5054,
+   "seam_yL": 1.3045,
+   "seam_yR": 1.2369
+  },
+  "ellipse_display_px_c1": [
+   958.0,
+   383.0,
+   676.5,
+   721.86
+  ],
+  "ellipse_region_share_of_frame": 0.0614,
+  "visible_roi_seen_by_20": {
+   "mag": 0.497,
+   "ours": 0.788
+  },
+  "cov20_official_record_only": {
+   "mag": 0.44762675230947596,
+   "ours": 0.6285922301436727
+  }
+ }
+}

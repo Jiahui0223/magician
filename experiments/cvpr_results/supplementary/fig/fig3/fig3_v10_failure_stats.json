@@ -1,0 +1,39 @@
+{
+ "outdoor": {
+  "scene": "colosseum",
+  "start": 4,
+  "cov50": [
+   0.6127,
+   0.8271
+  ],
+  "final": [
+   0.623,
+   0.8758
+  ]
+ },
+ "indoor": {
+  "level": "QUCTc6BB5sX_L0",
+  "start": 31,
+  "cov50": [
+   0.352,
+   0.6526
+  ],
+  "final": [
+   0.8992,
+   0.6755
+  ],
+  "view": {
+   "az": 270,
+   "el": 75.0,
+   "fill": 0.3779,
+   "seen50_ours": 0.1567,
+   "seen50_mag": 0.8055,
+   "score": 0.6488
+  }
+ },
+ "page_in": [
+  6.875,
+  1.916
+ ],
+ "panel_h_in": 1.266
+}

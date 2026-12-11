@@ -1,0 +1,12 @@
+check,item,description,result,detail
+grid,all 8 cells,70 COMPLETE (replay-verified) episodes per cell on the identical 14 scenes x 5 official starts,PASS,V3-T0-K1D1=70;V3-T0-K2D1=70;V3-T0-K4D1=70;V3-T0-K8D1=70;V3-T0-K1D2=70;V3-T0-K2D2=70;V3-T0-D1=70;V3-T0-K8D2=70
+handshake,V3-T0-K1D1,"K=1 depth=1: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = table3/kd_policy.py",PASS,70/70 ok []
+handshake,V3-T0-K2D1,"K=2 depth=1: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = exp9 kd9_policy.py",PASS,70/70 ok []
+handshake,V3-T0-K4D1,"K=4 depth=1: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = table3/kd_policy.py",PASS,70/70 ok []
+handshake,V3-T0-K8D1,"K=8 depth=1: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = exp9 kd9_policy.py",PASS,70/70 ok []
+handshake,V3-T0-K1D2,"K=1 depth=2: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = table3/kd_policy.py",PASS,70/70 ok []
+handshake,V3-T0-K2D2,"K=2 depth=2: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = exp9 kd9_policy.py",PASS,70/70 ok []
+handshake,V3-T0-D1,"K=4 depth=2: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = none",PASS,70/70 ok []
+handshake,V3-T0-K8D2,"K=8 depth=2: 70 episodes, T0 sha, K, depth, lambda 0, eps 1.0, cell 1.0, R10, noise offset 0, frozen policy/config hashes, kd file = exp9 kd9_policy.py",PASS,70/70 ok []
+table1,V3-T0-D1,"K=4 CDGR cell == Table 1 main row {'AUC@20': 0.42, 'AUC@50': 0.633, 'AUC@100': 0.763, 'Cov@20': 0.646, 'Final': 0.911} (3 decimals)",PASS,"{'AUC@20': 0.42, 'AUC@50': 0.633, 'AUC@100': 0.763, 'Cov@20': 0.646, 'Final': 0.911}"
+table1,V3-T0-D1,K=4 CDGR cell == fig/table1/table1_all14_full.csv (full precision),PASS,max abs diff 0.0e+00

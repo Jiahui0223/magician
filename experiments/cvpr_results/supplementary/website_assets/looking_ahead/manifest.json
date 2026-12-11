@@ -1,0 +1,60 @@
+{
+ "schema_version": "1.0",
+ "section": "looking_ahead",
+ "project": "Seen2Map",
+ "description": "One planning step: Seen2Map predicts what each candidate view would see, the D1 planner scores the new coverage of each candidate (with its best next view) and executes the best one.",
+ "groups": {
+  "indoor": {
+   "label": "Indoor",
+   "dataset": "Matterport3D",
+   "states": [
+    {
+     "id": "indoor_state_001",
+     "label": "MP3D QUCTc6BB5sX L1 \u00b7 step 40",
+     "scene_id": "QUCTc6BB5sX_L1",
+     "step": 40,
+     "n_candidates": 8,
+     "selected_candidate": "c4",
+     "fop_case": "indoor_case_004",
+     "state_json": "indoor/state_001/state.json"
+    },
+    {
+     "id": "indoor_state_002",
+     "label": "MP3D TbHJrupSAjP L1 \u00b7 step 10",
+     "scene_id": "TbHJrupSAjP_L1",
+     "step": 10,
+     "n_candidates": 8,
+     "selected_candidate": "c6",
+     "fop_case": "indoor_case_002",
+     "state_json": "indoor/state_002/state.json"
+    }
+   ]
+  },
+  "outdoor": {
+   "label": "Outdoor",
+   "dataset": "MACARONS++",
+   "states": [
+    {
+     "id": "outdoor_state_001",
+     "label": "Alhambra \u00b7 step 10",
+     "scene_id": "alhambra",
+     "step": 10,
+     "n_candidates": 9,
+     "selected_candidate": "c4",
+     "fop_case": "outdoor_case_002",
+     "state_json": "outdoor/state_001/state.json"
+    },
+    {
+     "id": "outdoor_state_002",
+     "label": "Manhattan Bridge \u00b7 step 10",
+     "scene_id": "bridge",
+     "step": 10,
+     "n_candidates": 9,
+     "selected_candidate": "c8",
+     "fop_case": "outdoor_case_003",
+     "state_json": "outdoor/state_002/state.json"
+    }
+   ]
+  }
+ }
+}

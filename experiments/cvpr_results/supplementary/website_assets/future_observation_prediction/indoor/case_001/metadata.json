@@ -1,0 +1,203 @@
+{
+ "domain": "indoor",
+ "dataset": "Matterport3D (MP3D)",
+ "scene_id": "oLBMNvg9in8_L1",
+ "scene_name": "oLBMNvg9in8_L1",
+ "start": 36,
+ "split": "HO-12 (held-out house, never used for training or selection)",
+ "exploration_step": 10,
+ "views_observed": 11,
+ "stage": "early",
+ "candidate_id": "c1",
+ "candidate_index": 1,
+ "n_candidates": 6,
+ "candidate_pose_idx": [
+  2,
+  0,
+  3,
+  2,
+  2
+ ],
+ "camera": {
+  "R_world_to_view": [
+   [
+    0.0,
+    -0.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "T_world_to_view": [
+   -15.480423927307129,
+   -6.356513023376465,
+   20.685388565063477
+  ],
+  "convention": "PyTorch3D row vectors: X_view = X_world @ R + T; centre = -T @ R^T; forward = R[:, 2]; runtime frame y-up",
+  "centre": [
+   -20.685388565063477,
+   6.356513023376465,
+   -15.480423927307129
+  ],
+  "forward": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "intrinsics": {
+   "sensor_hw": [
+    256,
+    456
+   ],
+   "fov_deg_short_side": 60.0,
+   "model": "PyTorch3D FoVPerspectiveCameras"
+  }
+ },
+ "model": {
+  "name": "Seen2Map (V3-T0 + D1 planner)",
+  "checkpoint_sha256": "7ed0ddd72bb91d1e8c6563f3192201c24a49fe862b49d2387ea8770915145ab6",
+  "sampling": "flow matching, 10 Euler steps, K = 4 noise maps",
+  "shown_sample": "k = 0 (first of the planner's K = 4 seeded noise maps; not chosen by quality)",
+  "latent": "encoded from P_t (refresh step: the latent is exactly that of the shown map)"
+ },
+ "depth": {
+  "definition": "camera z-depth of the first surface along each scoring ray",
+  "grid": "64 x 114 scoring rays (one per 4 x 4 sensor block)",
+  "gt_source": "depth recorded by the simulator after the agent executed this view (service record t + 1), pixels (4r + 2, 4c + 2)",
+  "pred_source": "decoded sample: generative first hit on UNKNOWN rays; on the other rays the decoder keeps the partial map's known surface or no hit",
+  "unit": "metres",
+  "min_depth": 0.0,
+  "max_depth": 10.0,
+  "colormap": "viridis_r",
+  "normalization": "linear, identical for prediction and GT",
+  "nohit_color": "#BFBFBF",
+  "nohit_meaning": "no surface within the 70-unit sensor range (10 m indoors): background, or surface beyond range",
+  "image_placement_px": {
+   "x0": 1,
+   "y0": 76,
+   "w": 798,
+   "h": 448,
+   "upscale": "7x nearest, no interpolation",
+   "padding": "transparent"
+  },
+  "unknown_ray_share": 1.0,
+  "pred_nohit_share": 0.17913925438596492,
+  "gt_nohit_share": 0.00013706140350877192,
+  "gt_beyond_range_share": 0.0,
+  "gt_background_share": 0.00013706140350877192
+ },
+ "metrics_shown_sample": {
+  "unknown_rays": {
+   "n": 7296,
+   "hit_agreement": 0.8209978070175439,
+   "hit_f1": 0.9016862390846131,
+   "pred_hit_share": 0.8208607456140351,
+   "gt_hit_share": 0.9998629385964912,
+   "median_abs_depth_err_both_hit": 0.01668288739829027,
+   "n_both_hit": 5989
+  },
+  "all_rays": {
+   "n": 7296,
+   "hit_agreement": 0.8209978070175439,
+   "hit_f1": 0.9016862390846131,
+   "pred_hit_share": 0.8208607456140351,
+   "gt_hit_share": 0.9998629385964912,
+   "median_abs_depth_err_both_hit": 0.01668288739829027,
+   "n_both_hit": 5989
+  },
+  "ray_outcome_shares": {
+   "generated_hit_in_unobserved_space": 0.2924890350877193,
+   "unknown_segment_empty_known_surface_shown": 0.5283717105263158,
+   "unknown_ray_no_hit": 0.17913925438596492,
+   "not_predicted_known_or_empty_ray": 0.0
+  },
+  "generated_hits": {
+   "n": 2134,
+   "gt_has_surface_share": 1.0,
+   "median_abs_depth_err": 0.9562842263053501,
+   "median_gt_depth": 0.5380547387259347
+  },
+  "k4_hit_flip_share_on_unknown": 0.07990679824561403
+ },
+ "disagreement_breakdown": {
+  "pred_nohit_gt_hit": {
+   "unknown": {
+    "share": 0.17900219298245615,
+    "gt_surface_outside_model_domain_share": 0.7641653905053599
+   },
+   "known": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   },
+   "empty": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   }
+  },
+  "pred_hit_gt_nohit": {
+   "unknown": {
+    "share": 0.0
+   },
+   "known": {
+    "share": 0.0
+   },
+   "empty": {
+    "share": 0.0
+   }
+  },
+  "pred_nohit_gt_hit_outside_domain_share_all": 0.1367872807017544
+ },
+ "id": "indoor_case_001",
+ "research_case": "indoor_oLBMNvg9in8_L1_S36_t10",
+ "partial_scene": {
+  "representation": "observed surface points: in-range depth of service records 0..t (the D100 input fused into P_t), inside the model domain",
+  "color": "#3878C5",
+  "records_used": "0..10",
+  "ceiling_cut_m_above_floor": 2.0
+ },
+ "render": {
+  "view": {
+   "type": "oblique",
+   "azimuth_deg": 340.0,
+   "elevation_deg": 60.0,
+   "az_offset_deg": 70.0
+  },
+  "canvas_px": [
+   800,
+   600
+  ],
+  "projection": "orthographic",
+  "frustum_color": "#9472CF",
+  "frustum_note": "true pose, orientation, FoV and aspect; drawn depth is schematic (fraction of the crop)",
+  "splat_radius_px": 1.095044037894266,
+  "n_points_drawn": 222523
+ },
+ "checks": {
+  "fig4_guards": {
+   "R_eq_svc_t_legal_R_pick": true,
+   "T_eq_svc_t_legal_T_pick": true,
+   "svc_t1_pose_idx_eq_legal_idx_pick": true,
+   "real_depth_eq_svc_t1_zbuf_2_4": true,
+   "real_valid_eq_svc_t1_mask_lt70": true,
+   "svc_t1_R_eq_candidate_R": true
+  },
+  "dz_recomputed_max_abs_diff": 2.97902706947184e-08,
+  "candidate_unprojection_vs_recorded_sample_points_max_err": 0.0003833770751953125,
+  "candidate_centre_vs_recorded_cam_center_max_err": 0.0,
+  "renderer_vs_pipeline_pixel_convention_max_gap": 0.16146280390418255,
+  "orientation": {
+   "hit_agreement_all_rays_as_stored": 0.8209978070175439,
+   "hit_agreement_all_rays_gt_flipped_vertical": 0.8209978070175439,
+   "hit_agreement_all_rays_gt_flipped_horizontal": 0.8207236842105263,
+   "n_known_rays_with_gt": 0
+  }
+ }
+}

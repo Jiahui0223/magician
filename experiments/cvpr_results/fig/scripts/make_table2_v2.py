@@ -1,0 +1,137 @@
+"""CVPR Table 2, compact paper layout v2 (user request 2026-11-11): three rows (header / MAGICIAN / Ours), few columns, wins AND losses.
+The detailed transposed table (make_table2.py -> fig/table2/table2.*) is kept; this is the compact paper version.
+
+    Method | Per exploration step: Plan (s) | Online cycle (s) | Views scored | Per candidate view: Gain only (ms) | Prediction + gain (ms)
+
+Every value comes from make_table2.values() (EXP8-R2 analysis tables, Macarons++ All-14, one dedicated L40S per method); the CSV is
+cross-checked against fig/table2/table2.csv. Bold = better (lower) value per column; the views column is descriptive (no bold).
+SHOW_VIEWS = False drops the "Views scored" column. Outputs: fig/table2/table2_v2.{pdf,png,tex,csv}."""
+import csv
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cvpr_lib as L  # noqa: E402
+import make_table2 as M2  # noqa: E402
+import render as RD  # noqa: E402
+
+plt = RD.plt
+OUT = os.path.join(L.FIG, "table2")
+SHOW_VIEWS = True
+
+
+def columns(v):
+    """(group, header, key, MAGICIAN value, Ours value, fmt, lower_is_better or None)"""
+    c = [("step", "Plan (s)", "plan_med", v["plan_med"][0], v["plan_med"][1], "{:.2f}", True),
+         ("step", "Cycle (s)", "cycle_med", v["cycle_med"][0], v["cycle_med"][1], "{:.2f}", True)]
+    if SHOW_VIEWS:
+        c.append(("step", "Views", "views", v["views"][0], v["views"][1], "{:.0f}", None))
+    c += [("view", "Gain only (ms)", "gain_only", v["gain_only"][0], v["gain_only"][1], "{:.1f}", True),
+          ("view", "Pred. + gain (ms)", "full_view", v["full_view"][0], v["full_view"][1], "{:.1f}", True)]
+    return c
+
+
+def cell(x, f, key):
+    return f.format(x)
+
+
+def draw(cols, side, width=5.6, fs=8.2):
+    rh = 0.2
+    nn = len(cols)
+    wm = 1.0
+    cw = (width - 0.08 - wm - 0.12) / nn
+    xs, x = [], 0.04 + wm
+    for i, c in enumerate(cols):
+        if i and c[0] != cols[i - 1][0]:
+            x += 0.12
+        xs.append(x)
+        x += cw
+    xr = x
+    notes = ["Macarons++ (14 scenes), one dedicated NVIDIA L40S per method. Per step: identical real planning states (median over 1,260",
+             "decisions); Plan = map available -> next action; Cycle = Plan + map / representation update; Views = candidate views scored per step",
+             "(MAGICIAN: renders in its 10 x 10 beam; Ours: two-step search, K = 4 samples per view). Per view: batch 1, 12 real states, median.",
+             "Gain only = coverage gain of one view given the model's prediction (MAGICIAN: rendering of the imagined Gaussians + gain reduction,",
+             "as timed in its paper; Ours: gain from the predicted depth). Pred. + gain = complete evaluation of one view (MAGICIAN: one beam",
+             f"expansion, its occupancy prediction is shared by all views of a step, {side['occ']:.1f} s, not included; Ours: K = 4 flow prediction + gain;",
+             f"K = 1: {side['k1_gain']:.1f} / {side['k1_full']:.0f} ms). Bold: lower is better."]
+    H = rh * 4.6 + 0.13 * len(notes) + 0.15
+    fig = plt.figure(figsize=(width, H))
+    ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, width); ax.set_ylim(0, H); ax.axis("off")
+    y = H - 0.05
+    ax.plot([0.04, xr], [y, y], color="k", lw=0.9)
+    yg = y - rh * 0.6
+    yh = yg - rh * 0.95
+    ax.text(0.08, yh, "Method", fontsize=fs, ha="left", va="center")
+    for grp, lab in (("step", "Per exploration step"), ("view", "Per candidate view")):
+        idx = [i for i, c in enumerate(cols) if c[0] == grp]
+        ax.text((xs[idx[0]] + xs[idx[-1]] + cw) / 2, yg, lab, fontsize=fs, ha="center", va="center", fontweight="bold")
+        ax.plot([xs[idx[0]] + 0.03, xs[idx[-1]] + cw - 0.03], [yg - rh * 0.42] * 2, color="k", lw=0.45)
+    for i, c in enumerate(cols):
+        arrow = " ↓" if c[6] else ""
+        ax.text(xs[i] + cw / 2, yh, c[1] + arrow, fontsize=fs - 0.6, ha="center", va="center")
+    y = yh - rh * 0.55
+    ax.plot([0.04, xr], [y, y], color="k", lw=0.5)
+    for name, j in (("MAGICIAN", 3), ("Ours", 4)):
+        y -= rh * 0.55
+        ax.text(0.08, y, name, fontsize=fs, ha="left", va="center", fontweight="bold" if name == "Ours" else "normal")
+        for i, c in enumerate(cols):
+            val = c[j - 0]
+            other = c[4] if j == 3 else c[3]
+            best = c[6] is not None and ((val < other) if c[6] else (val > other))
+            ax.text(xs[i] + cw / 2, y, cell(val, c[5], c[2]), fontsize=fs, ha="center", va="center", fontweight="bold" if best else "normal")
+        y -= rh * 0.45
+    y -= rh * 0.05
+    ax.plot([0.04, xr], [y, y], color="k", lw=0.9)
+    y -= 0.03
+    for n in notes:
+        y -= 0.13
+        ax.text(0.04, y, n, fontsize=fs - 2.3, ha="left", va="center", color="#333333")
+    return fig
+
+
+def tex(cols, side):
+    ns = sum(1 for c in cols if c[0] == "step")
+    nv = len(cols) - ns
+    hdr = " & ".join(c[1].replace("%", r"\%") + (r" $\downarrow$" if c[6] else "") for c in cols)
+    L_ = [r"% Table 2 compact (v2), generated by experiments/cvpr_results/fig/scripts/make_table2_v2.py -- do not edit by hand (needs booktabs)",
+          r"\begin{table}[t]", r"\centering", r"\footnotesize", r"\setlength{\tabcolsep}{4pt}",
+          r"\begin{tabular}{@{}l" + "c" * ns + "@{\\hspace{8pt}}" + "c" * nv + "@{}}", r"\toprule",
+          rf" & \multicolumn{{{ns}}}{{c}}{{Per exploration step}} & \multicolumn{{{nv}}}{{c}}{{Per candidate view}} \\",
+          rf"\cmidrule(lr){{2-{1 + ns}}} \cmidrule(lr){{{2 + ns}-{1 + ns + nv}}}", "Method & " + hdr + r" \\", r"\midrule"]
+    for name, j in (("MAGICIAN", 3), (r"\textbf{Ours}", 4)):
+        cc = []
+        for c in cols:
+            val, other = c[j], c[4] if j == 3 else c[3]
+            s = cell(val, c[5], c[2])
+            cc.append(r"\textbf{" + s + "}" if c[6] is not None and ((val < other) if c[6] else (val > other)) else s)
+        L_.append(name + " & " + " & ".join(cc) + r" \\")
+    L_ += [r"\bottomrule", r"\end{tabular}",
+           r"\caption{Computational efficiency on Macarons++ (14 scenes), one dedicated NVIDIA L40S per method. \emph{Per step} (identical real "
+           r"planning states, median): Plan = map available $\rightarrow$ next action; Cycle adds the map / representation update; Views = candidate "
+           r"views scored per step (MAGICIAN: renders in its $10\times10$ beam; ours: two-step search, $K=4$ samples per view). \emph{Per view} "
+           r"(batch size 1, 12 real states, median): Gain only = coverage gain of one view given the model's prediction (MAGICIAN: rendering "
+           r"the imagined Gaussians plus gain reduction, as timed in its paper; ours: gain from the predicted depth); Pred.\,+\,gain = complete "
+           r"evaluation of one view (MAGICIAN: one beam expansion, its occupancy prediction is shared by all views of a step, " + f"{side['occ']:.1f}" + r"\,s, "
+           r"not included; ours: $K=4$ flow prediction plus gain; $K=1$: " + f"{side['k1_gain']:.1f} / {side['k1_full']:.0f}" + r" ms). A single view is "
+           r"cheaper for MAGICIAN, but it scores about " + f"{side['views_ratio']:.0f}" + r"$\times$ more views per step and rebuilds its occupancy field "
+           r"every step, so our per-step planning is faster.}", r"\label{tab:efficiency}", r"\end{table}"]
+    return "\n".join(L_) + "\n"
+
+
+if __name__ == "__main__":
+    v, s = M2.values()
+    side = {"k1_gain": v["gain_only"][2], "k1_full": v["full_view"][2], "views_ratio": v["views"][0] / v["views"][1], "occ": s["mag_occ_s"]}
+    cols = columns(v)
+    full = {r["metric"].split(" ↓")[0].split(" ↑")[0]: r for r in csv.DictReader(open(os.path.join(OUT, "table2.csv")))}
+    chk = {"plan_med": "Plan latency, median (s)", "cycle_med": "Online cycle, median (s)", "gain_only": "Gain only, one view (ms)",
+           "full_view": "Prediction + gain, one view (ms)"}
+    for c in cols:                                                     # same numbers as the detailed table
+        if c[2] in chk:
+            r = full[chk[c[2]]]
+            assert r["MAGICIAN"] == ("{:.2f}" if c[2] in ("plan_med", "cycle_med") else "{:.1f}").format(c[3]), (c, r)
+            assert r["Ours"].split(" ")[0] == ("{:.2f}" if c[2] in ("plan_med", "cycle_med") else "{:.1f}").format(c[4]), (c, r)
+    RD.save(draw(cols, side), os.path.join(OUT, "table2_v2"))
+    open(os.path.join(OUT, "table2_v2.tex"), "w").write(tex(cols, side))
+    L.write_csv(os.path.join(OUT, "table2_v2.csv"), ["Method"] + [f"{'Per step' if c[0] == 'step' else 'Per view'}: {c[1]}" for c in cols],
+                [["MAGICIAN"] + [cell(c[3], c[5], c[2]) for c in cols], ["Ours"] + [cell(c[4], c[5], c[2]) for c in cols]])
+    print(open(os.path.join(OUT, "table2_v2.csv")).read())

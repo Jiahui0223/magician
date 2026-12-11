@@ -1,0 +1,329 @@
+{
+ "schema_version": "1.0",
+ "section": "future_observation_prediction",
+ "project": "Seen2Map",
+ "description": "Given the partially observed scene and a candidate camera, Seen2Map predicts the depth that the camera would observe.",
+ "groups": {
+  "indoor": {
+   "label": "Indoor",
+   "dataset": "Matterport3D",
+   "cases": [
+    {
+     "id": "indoor_case_001",
+     "scene_id": "oLBMNvg9in8_L1",
+     "scene_name": "oLBMNvg9in8_L1",
+     "start": 36,
+     "exploration_step": 10,
+     "stage": "early",
+     "candidate_id": "c1",
+     "caption": "MP3D house oLBMNvg9in8, level 1 (held-out), step 10 (11 views observed). 100% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded. 14% of the rays see surfaces outside the region the model represents (the local map region); they are not predicted by design.",
+     "images": {
+      "partial_scene": "indoor/case_001/partial_scene.png",
+      "candidate_view": "indoor/case_001/candidate_view.png",
+      "predicted_depth": "indoor/case_001/predicted_depth.png",
+      "ground_truth": "indoor/case_001/ground_truth.png",
+      "depth_colorbar": "indoor/case_001/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "indoor/case_001/predicted_region_overlay.png",
+      "metadata": "indoor/case_001/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "m",
+      "unit_long": "metres",
+      "min_depth": 0.0,
+      "max_depth": 10.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 7296,
+      "hit_agreement": 0.8209978070175439,
+      "hit_f1": 0.9016862390846131,
+      "pred_hit_share": 0.8208607456140351,
+      "gt_hit_share": 0.9998629385964912,
+      "median_abs_depth_err_both_hit": 0.01668288739829027,
+      "n_both_hit": 5989
+     }
+    },
+    {
+     "id": "indoor_case_002",
+     "scene_id": "TbHJrupSAjP_L1",
+     "scene_name": "TbHJrupSAjP_L1",
+     "start": 112,
+     "exploration_step": 10,
+     "stage": "early",
+     "candidate_id": "c6",
+     "caption": "MP3D house TbHJrupSAjP, level 1 (held-out), step 10 (11 views observed). 80% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded.",
+     "images": {
+      "partial_scene": "indoor/case_002/partial_scene.png",
+      "candidate_view": "indoor/case_002/candidate_view.png",
+      "predicted_depth": "indoor/case_002/predicted_depth.png",
+      "ground_truth": "indoor/case_002/ground_truth.png",
+      "depth_colorbar": "indoor/case_002/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "indoor/case_002/predicted_region_overlay.png",
+      "metadata": "indoor/case_002/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "m",
+      "unit_long": "metres",
+      "min_depth": 0.0,
+      "max_depth": 10.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 5826,
+      "hit_agreement": 0.7859594919327154,
+      "hit_f1": 0.8798072289156627,
+      "pred_hit_share": 0.7859594919327154,
+      "gt_hit_share": 0.9948506694129763,
+      "median_abs_depth_err_both_hit": 0.7650418393215617,
+      "n_both_hit": 4564
+     }
+    },
+    {
+     "id": "indoor_case_003",
+     "scene_id": "Z6MFQCViBuw_L0",
+     "scene_name": "Z6MFQCViBuw_L0",
+     "start": 6,
+     "exploration_step": 20,
+     "stage": "intermediate",
+     "candidate_id": "c3",
+     "caption": "MP3D house Z6MFQCViBuw, level 0 (held-out), step 20 (21 views observed). 58% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded.",
+     "images": {
+      "partial_scene": "indoor/case_003/partial_scene.png",
+      "candidate_view": "indoor/case_003/candidate_view.png",
+      "predicted_depth": "indoor/case_003/predicted_depth.png",
+      "ground_truth": "indoor/case_003/ground_truth.png",
+      "depth_colorbar": "indoor/case_003/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "indoor/case_003/predicted_region_overlay.png",
+      "metadata": "indoor/case_003/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "m",
+      "unit_long": "metres",
+      "min_depth": 0.0,
+      "max_depth": 10.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 4232,
+      "hit_agreement": 0.7906427221172023,
+      "hit_f1": 0.8224448897795591,
+      "pred_hit_share": 0.4912570888468809,
+      "gt_hit_share": 0.6878544423440454,
+      "median_abs_depth_err_both_hit": 0.009253419363323023,
+      "n_both_hit": 2052
+     }
+    },
+    {
+     "id": "indoor_case_004",
+     "scene_id": "QUCTc6BB5sX_L1",
+     "scene_name": "QUCTc6BB5sX_L1",
+     "start": 34,
+     "exploration_step": 40,
+     "stage": "intermediate",
+     "candidate_id": "c4",
+     "caption": "MP3D house QUCTc6BB5sX, level 1 (held-out), step 40 (41 views observed). 38% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded.",
+     "images": {
+      "partial_scene": "indoor/case_004/partial_scene.png",
+      "candidate_view": "indoor/case_004/candidate_view.png",
+      "predicted_depth": "indoor/case_004/predicted_depth.png",
+      "ground_truth": "indoor/case_004/ground_truth.png",
+      "depth_colorbar": "indoor/case_004/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "indoor/case_004/predicted_region_overlay.png",
+      "metadata": "indoor/case_004/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "m",
+      "unit_long": "metres",
+      "min_depth": 0.0,
+      "max_depth": 10.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 2766,
+      "hit_agreement": 0.8029645697758496,
+      "hit_f1": 0.890715861239222,
+      "pred_hit_share": 0.8033261026753434,
+      "gt_hit_share": 0.9996384671005062,
+      "median_abs_depth_err_both_hit": 0.5368915419958533,
+      "n_both_hit": 2221
+     }
+    }
+   ]
+  },
+  "outdoor": {
+   "label": "Outdoor",
+   "dataset": "MACARONS++",
+   "cases": [
+    {
+     "id": "outdoor_case_001",
+     "scene_id": "neuschwanstein",
+     "scene_name": "Neuschwanstein Castle",
+     "start": 1,
+     "exploration_step": 0,
+     "stage": "early",
+     "candidate_id": "c3",
+     "caption": "Neuschwanstein Castle (unseen scene, never used for training), step 0 (1 view observed). 100% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded.",
+     "images": {
+      "partial_scene": "outdoor/case_001/partial_scene.png",
+      "candidate_view": "outdoor/case_001/candidate_view.png",
+      "predicted_depth": "outdoor/case_001/predicted_depth.png",
+      "ground_truth": "outdoor/case_001/ground_truth.png",
+      "depth_colorbar": "outdoor/case_001/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "outdoor/case_001/predicted_region_overlay.png",
+      "metadata": "outdoor/case_001/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "scene units",
+      "unit_long": "Macarons++ scene units (non-metric; runtime frame = mesh OBJ x 10)",
+      "min_depth": 0.0,
+      "max_depth": 70.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 7296,
+      "hit_agreement": 0.9111842105263158,
+      "hit_f1": 0.8529278256922379,
+      "pred_hit_share": 0.27042214912280704,
+      "gt_hit_share": 0.3334703947368421,
+      "median_abs_depth_err_both_hit": 2.1583675351699654,
+      "n_both_hit": 1879
+     }
+    },
+    {
+     "id": "outdoor_case_002",
+     "scene_id": "alhambra",
+     "scene_name": "Alhambra",
+     "start": 0,
+     "exploration_step": 10,
+     "stage": "early",
+     "candidate_id": "c4",
+     "caption": "Alhambra (unseen scene, never used for training), step 10 (11 views observed). 100% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded.",
+     "images": {
+      "partial_scene": "outdoor/case_002/partial_scene.png",
+      "candidate_view": "outdoor/case_002/candidate_view.png",
+      "predicted_depth": "outdoor/case_002/predicted_depth.png",
+      "ground_truth": "outdoor/case_002/ground_truth.png",
+      "depth_colorbar": "outdoor/case_002/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "outdoor/case_002/predicted_region_overlay.png",
+      "metadata": "outdoor/case_002/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "scene units",
+      "unit_long": "Macarons++ scene units (non-metric; runtime frame = mesh OBJ x 10)",
+      "min_depth": 0.0,
+      "max_depth": 70.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 7296,
+      "hit_agreement": 0.9233826754385965,
+      "hit_f1": 0.9518725785622041,
+      "pred_hit_share": 0.8325109649122807,
+      "gt_hit_share": 0.7594572368421053,
+      "median_abs_depth_err_both_hit": 0.15950993115398227,
+      "n_both_hit": 5528
+     }
+    },
+    {
+     "id": "outdoor_case_003",
+     "scene_id": "bridge",
+     "scene_name": "Manhattan Bridge",
+     "start": 0,
+     "exploration_step": 10,
+     "stage": "early",
+     "candidate_id": "c8",
+     "caption": "Manhattan Bridge (unseen scene, never used for training), step 10 (11 views observed). 100% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded. 6% of the rays see surfaces outside the region the model represents (the scene box); they are not predicted by design.",
+     "images": {
+      "partial_scene": "outdoor/case_003/partial_scene.png",
+      "candidate_view": "outdoor/case_003/candidate_view.png",
+      "predicted_depth": "outdoor/case_003/predicted_depth.png",
+      "ground_truth": "outdoor/case_003/ground_truth.png",
+      "depth_colorbar": "outdoor/case_003/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "outdoor/case_003/predicted_region_overlay.png",
+      "metadata": "outdoor/case_003/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "scene units",
+      "unit_long": "Macarons++ scene units (non-metric; runtime frame = mesh OBJ x 10)",
+      "min_depth": 0.0,
+      "max_depth": 70.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 7296,
+      "hit_agreement": 0.8866502192982456,
+      "hit_f1": 0.9047564205919613,
+      "pred_hit_share": 0.5683936403508771,
+      "gt_hit_share": 0.6217105263157895,
+      "median_abs_depth_err_both_hit": 5.038205970076781,
+      "n_both_hit": 3928
+     }
+    },
+    {
+     "id": "outdoor_case_004",
+     "scene_id": "alhambra",
+     "scene_name": "Alhambra",
+     "start": 3,
+     "exploration_step": 30,
+     "stage": "intermediate",
+     "candidate_id": "c2",
+     "caption": "Alhambra (unseen scene, never used for training), step 30 (31 views observed). 45% of the candidate's rays pass through unobserved space; Seen2Map predicts the depth the camera would record (one sample), compared with the depth actually recorded.",
+     "images": {
+      "partial_scene": "outdoor/case_004/partial_scene.png",
+      "candidate_view": "outdoor/case_004/candidate_view.png",
+      "predicted_depth": "outdoor/case_004/predicted_depth.png",
+      "ground_truth": "outdoor/case_004/ground_truth.png",
+      "depth_colorbar": "outdoor/case_004/depth_colorbar.png"
+     },
+     "extras": {
+      "predicted_region_overlay": "outdoor/case_004/predicted_region_overlay.png",
+      "metadata": "outdoor/case_004/metadata.json"
+     },
+     "depth_visualization": {
+      "unit": "scene units",
+      "unit_long": "Macarons++ scene units (non-metric; runtime frame = mesh OBJ x 10)",
+      "min_depth": 0.0,
+      "max_depth": 70.0,
+      "colormap": "viridis_r",
+      "nohit_color": "#BFBFBF"
+     },
+     "metrics_shown_sample_unknown_rays": {
+      "n": 3268,
+      "hit_agreement": 0.9865361077111383,
+      "hit_f1": 0.9932224276032039,
+      "pred_hit_share": 0.9993880048959608,
+      "gt_hit_share": 0.9871481028151775,
+      "median_abs_depth_err_both_hit": 1.5636176238332276,
+      "n_both_hit": 3224
+     }
+    }
+   ]
+  }
+ },
+ "notes": {
+  "predicted_depth": "single sample k = 0 of the planner's K = 4 samples; predicted_region_overlay.png (same canvas) veils the rays whose depth comes from the already observed map; the generative model fills the unveiled rays",
+  "nohit": "grey #BFBFBF = no surface within the sensor range",
+  "depth_images": "798 x 448 px at (1, 76) on a transparent 800 x 600 canvas"
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "page_in": [
+  6.875,
+  2.4387
+ ],
+ "panel_in": [
+  1.6588,
+  1.6588
+ ],
+ "scenes": {
+  "pantheon_s0": {
+   "az": 300.0,
+   "el": 25.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (failure): {\"az\": 300, \"el\": 25.0, \"fill\": 0.337, \"seen20_ours\": 0.1058, \"seen20_mag\": 0.6876, \"score\": 0.5818}"
+   },
+   "eye": [
+    90.16575980661409,
+    114.08996860237664,
+    -168.67167327341008
+   ],
+   "tgt": [
+    0.0,
+    30.0,
+    -12.499996185302734
+   ],
+   "fov_render": 40.33110883095914,
+   "crop_box_display_px": [
+    208.8,
+    147.0,
+    1123.6,
+    1061.8
+   ],
+   "roi_mesh_face_share": 0.13497276604175568,
+   "Seen2Map (Ours)": {
+    "cov20": 0.2769,
+    "final": 0.8718,
+    "path_hidden_share_drawn": 0.036,
+    "curve_dev_grid_steps": {
+     "median": 0.201,
+     "p90": 0.486,
+     "max": 1.04
+    },
+    "grid_step": 9.6154,
+    "n_spurs_hidden": 1,
+    "view_seen_share_by": {
+     "5": 0.015,
+     "10": 0.04,
+     "20": 0.104,
+     "50": 0.888,
+     "100": 0.99
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/pantheon_s0.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.526,
+    "final": 0.8475,
+    "path_hidden_share_drawn": 0.008,
+    "curve_dev_grid_steps": {
+     "median": 0.201,
+     "p90": 0.424,
+     "max": 0.687
+    },
+    "grid_step": 9.6154,
+    "n_spurs_hidden": 0,
+    "view_seen_share_by": {
+     "5": 0.021,
+     "10": 0.146,
+     "20": 0.692,
+     "50": 0.971,
+     "100": 0.98
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/pantheon_s0.json"
+   }
+  },
+  "alhambra_s3": {
+   "az": 300.0,
+   "el": 25.0,
+   "margin": 0.8,
+   "focus": "union",
+   "shift": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cull": false,
+   "view": {
+    "rule": "frozen",
+    "note": "v6 contrast search (failure): {\"az\": 300, \"el\": 25.0, \"fill\": 0.4679, \"seen20_ours\": 0.2522, \"seen20_mag\": 0.7755, \"score\": 0.5233}"
+   },
+   "eye": [
+    60.843080616206066,
+    92.37852568150507,
+    -161.36406902981116
+   ],
+   "tgt": [
+    -15.0,
+    21.64610706269741,
+    -30.0
+   ],
+   "fov_render": 45.384614846762844,
+   "crop_box_display_px": [
+    161.7,
+    190.1,
+    1056.9,
+    1085.3
+   ],
+   "roi_mesh_face_share": 0.1545211225748062,
+   "Seen2Map (Ours)": {
+    "cov20": 0.3249,
+    "final": 0.8235,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.217,
+     "p90": 0.711,
+     "max": 1.178
+    },
+    "grid_step": 9.0909,
+    "n_spurs_hidden": 2,
+    "view_seen_share_by": {
+     "5": 0.042,
+     "10": 0.047,
+     "20": 0.251,
+     "50": 0.889,
+     "100": 0.977
+    },
+    "guard": {
+     "max_cam_center_dev": 1.52587890625e-05,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/V3-T0-D1/alhambra_s3.json"
+   },
+   "MAGICIAN": {
+    "cov20": 0.5715,
+    "final": 0.855,
+    "path_hidden_share_drawn": 0.0,
+    "curve_dev_grid_steps": {
+     "median": 0.149,
+     "p90": 0.832,
+     "max": 3.012
+    },
+    "grid_step": 9.0,
+    "n_spurs_hidden": 4,
+    "view_seen_share_by": {
+     "5": 0.042,
+     "10": 0.173,
+     "20": 0.776,
+     "50": 0.931,
+     "100": 0.978
+    },
+    "guard": {
+     "max_cam_center_dev": 7.62939453125e-06,
+     "t0_mask_agree": 1.0,
+     "t0_max_abs_dz": 0.0,
+     "t100_rendered": true
+    },
+    "record": "work_dirs/cvpr_results/table1/episodes/MAG-B/alhambra_s3.json"
+   }
+  }
+ }
+}

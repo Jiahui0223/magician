@@ -1,0 +1,6 @@
+column,domain,scene,start,split,magb_cov20,rayscout_cov20,delta,rank_by_delta,pool,reason
+1,outdoor,pisa,0,train,0.614,0.677,+0.063,8/14,14 outdoor start-0 episodes (median delta +0.045),replaces pantheon: delta nearest the median among the not-yet-kept scenes (|d-med| 0.018; tie with colosseum which is kept)
+2,outdoor,colosseum,0,dev,0.601,0.628,+0.027,7/14,same,kept (user 2026-11-11 21:10)
+3,outdoor,redeemer,0,train,0.559,0.748,+0.189,11/14,same,kept (user 2026-11-11 21:10)
+4,indoor,oLBMNvg9in8_L2,50,HO,0.256,0.292,+0.036,7/12,12 HO-12 levels first start (median delta +0.032),replaces QUCTc6BB5sX_L0: delta nearest the median (|d-med| 0.004)
+5,indoor,TbHJrupSAjP_L2,2,HO,0.163,0.190,+0.028,6/12,same,kept (user 2026-11-11 21:10)

@@ -1,0 +1,42 @@
+{
+ "outdoor_Unseen-6": [
+  "alhambra",
+  "neuschwanstein",
+  "eiffel",
+  "bridge",
+  "barts",
+  "sestino_museum"
+ ],
+ "outdoor_Strict-3": [
+  "alhambra",
+  "neuschwanstein",
+  "bridge"
+ ],
+ "indoor_HO-12": [
+  "2azQ1b91cZZ_L0",
+  "2azQ1b91cZZ_L1",
+  "QUCTc6BB5sX_L0",
+  "QUCTc6BB5sX_L1",
+  "TbHJrupSAjP_L0",
+  "TbHJrupSAjP_L1",
+  "TbHJrupSAjP_L2",
+  "Z6MFQCViBuw_L0",
+  "oLBMNvg9in8_L0",
+  "oLBMNvg9in8_L1",
+  "oLBMNvg9in8_L2",
+  "oLBMNvg9in8_L3"
+ ],
+ "indoor_VALSEL-10": [
+  "8194nk5LbLH_L0",
+  "8194nk5LbLH_L1",
+  "EU6Fwq7SyZv_L0",
+  "EU6Fwq7SyZv_L1",
+  "EU6Fwq7SyZv_L2",
+  "X7HyMhZNoso_L0",
+  "X7HyMhZNoso_L1",
+  "pLe4wQe7qrG_L0",
+  "x8F5xyUWy9e_L0",
+  "zsNo4HB9uLZ_L0"
+ ],
+ "table1_check": "72/72 OK"
+}

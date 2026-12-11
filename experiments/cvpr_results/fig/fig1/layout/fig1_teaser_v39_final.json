@@ -1,0 +1,98 @@
+{
+ "variant": "v39_final",
+ "inputs": {
+  "case": "alhambra_s1",
+  "left": "alhambra_s1_v35c_az135",
+  "inset": "alhambra_s1_v35c_az135_t6_v35b330",
+  "cams_main": "alhambra_s1_v35c_az135_main_v38s",
+  "cams_inset": "alhambra_s1_v35c_az135_inset_t6_v35b330",
+  "step": 6,
+  "bins": [
+   0,
+   21,
+   51,
+   71,
+   101
+  ],
+  "inset_w": 1.42,
+  "inset_xy": [
+   0.06,
+   0.06
+  ],
+  "legend_w": 1.05,
+  "legend_xy": [
+   3.413,
+   2.42
+  ],
+  "frus": 0.62,
+  "chart": "stack",
+  "card": 0,
+  "tag": "v39_final"
+ },
+ "pick": 4,
+ "shown_by_rank": [
+  4,
+  2,
+  0,
+  6
+ ],
+ "left_info": {
+  "auc_slice_by_bin": [
+   0.0581,
+   0.1737,
+   0.1882,
+   0.2778
+  ],
+  "auc_layer_by_bin": [
+   0.3927,
+   0.2216,
+   0.0785,
+   0.0001
+  ],
+  "bins": [
+   0,
+   21,
+   51,
+   71,
+   101
+  ],
+  "bin_area_share": [
+   0.426,
+   0.363,
+   0.169,
+   0.001
+  ],
+  "path_colours": [
+   "#3B6FE0",
+   "#22B573",
+   "#F5B700",
+   "#E4572E"
+  ]
+ },
+ "right": [
+  {
+   "cand": 4,
+   "rank": 1,
+   "score_D1": 1213.8905756472645,
+   "unknown_share": 1.0
+  },
+  {
+   "cand": 2,
+   "rank": 2,
+   "score_D1": 1189.292351560553,
+   "unknown_share": 1.0
+  },
+  {
+   "cand": 0,
+   "rank": 3,
+   "score_D1": 938.7656307581599,
+   "unknown_share": 0.42996162280701755
+  },
+  {
+   "cand": 6,
+   "rank": 4,
+   "score_D1": 893.2929225136013,
+   "unknown_share": 1.0
+  }
+ ]
+}

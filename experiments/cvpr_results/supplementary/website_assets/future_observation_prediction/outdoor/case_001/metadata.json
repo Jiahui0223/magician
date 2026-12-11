@@ -1,0 +1,203 @@
+{
+ "domain": "outdoor",
+ "dataset": "MACARONS++",
+ "scene_id": "neuschwanstein",
+ "scene_name": "Neuschwanstein Castle",
+ "start": 1,
+ "split": "Unseen-6 scene, no method trained on it (our split: Test)",
+ "exploration_step": 0,
+ "views_observed": 1,
+ "stage": "early",
+ "candidate_id": "c3",
+ "candidate_index": 3,
+ "n_candidates": 10,
+ "candidate_pose_idx": [
+  7,
+  5,
+  5,
+  1,
+  3
+ ],
+ "camera": {
+  "R_world_to_view": [
+   [
+    -0.30901673436164856,
+    0.47552841901779175,
+    0.8236390948295593
+   ],
+   [
+    0.0,
+    0.8660253286361694,
+    -0.5000001192092896
+   ],
+   [
+    -0.9510565996170044,
+    -0.15450839698314667,
+    -0.267616331577301
+   ]
+  ],
+  "T_world_to_view": [
+   19.141162872314453,
+   -34.77998733520508,
+   45.47357177734375
+  ],
+  "convention": "PyTorch3D row vectors: X_view = X_world @ R + T; centre = -T @ R^T; forward = R[:, 2]; runtime frame y-up",
+  "centre": [
+   -14.999999463702466,
+   52.85714127147685,
+   24.99999964657178
+  ],
+  "forward": [
+   0.8236390948295593,
+   -0.5000001192092896,
+   -0.267616331577301
+  ],
+  "intrinsics": {
+   "sensor_hw": [
+    256,
+    456
+   ],
+   "fov_deg_short_side": 60.0,
+   "model": "PyTorch3D FoVPerspectiveCameras"
+  }
+ },
+ "model": {
+  "name": "Seen2Map (V3-T0 + D1 planner)",
+  "checkpoint_sha256": "7ed0ddd72bb91d1e8c6563f3192201c24a49fe862b49d2387ea8770915145ab6",
+  "sampling": "flow matching, 10 Euler steps, K = 4 noise maps",
+  "shown_sample": "k = 0 (first of the planner's K = 4 seeded noise maps; not chosen by quality)",
+  "latent": "encoded from P_t (refresh step: the latent is exactly that of the shown map)"
+ },
+ "depth": {
+  "definition": "camera z-depth of the first surface along each scoring ray",
+  "grid": "64 x 114 scoring rays (one per 4 x 4 sensor block)",
+  "gt_source": "depth recorded by the simulator after the agent executed this view (service record t + 1), pixels (4r + 2, 4c + 2)",
+  "pred_source": "decoded sample: generative first hit on UNKNOWN rays; on the other rays the decoder keeps the partial map's known surface or no hit",
+  "unit": "Macarons++ scene units (non-metric; runtime frame = mesh OBJ x 10)",
+  "min_depth": 0.0,
+  "max_depth": 70.0,
+  "colormap": "viridis_r",
+  "normalization": "linear, identical for prediction and GT",
+  "nohit_color": "#BFBFBF",
+  "nohit_meaning": "no surface within the 70-unit sensor range (10 m indoors): background, or surface beyond range",
+  "image_placement_px": {
+   "x0": 1,
+   "y0": 76,
+   "w": 798,
+   "h": 448,
+   "upscale": "7x nearest, no interpolation",
+   "padding": "transparent"
+  },
+  "unknown_ray_share": 1.0,
+  "pred_nohit_share": 0.729577850877193,
+  "gt_nohit_share": 0.6665296052631579,
+  "gt_beyond_range_share": 0.2149122807017544,
+  "gt_background_share": 0.4516173245614035
+ },
+ "metrics_shown_sample": {
+  "unknown_rays": {
+   "n": 7296,
+   "hit_agreement": 0.9111842105263158,
+   "hit_f1": 0.8529278256922379,
+   "pred_hit_share": 0.27042214912280704,
+   "gt_hit_share": 0.3334703947368421,
+   "median_abs_depth_err_both_hit": 2.1583675351699654,
+   "n_both_hit": 1879
+  },
+  "all_rays": {
+   "n": 7296,
+   "hit_agreement": 0.9111842105263158,
+   "hit_f1": 0.8529278256922379,
+   "pred_hit_share": 0.27042214912280704,
+   "gt_hit_share": 0.3334703947368421,
+   "median_abs_depth_err_both_hit": 2.1583675351699654,
+   "n_both_hit": 1879
+  },
+  "ray_outcome_shares": {
+   "generated_hit_in_unobserved_space": 0.19983552631578946,
+   "unknown_segment_empty_known_surface_shown": 0.07058662280701754,
+   "unknown_ray_no_hit": 0.729577850877193,
+   "not_predicted_known_or_empty_ray": 0.0
+  },
+  "generated_hits": {
+   "n": 1458,
+   "gt_has_surface_share": 0.9492455418381345,
+   "median_abs_depth_err": 4.050089167077932,
+   "median_gt_depth": 38.82430458068848
+  },
+  "k4_hit_flip_share_on_unknown": 0.09525767543859649
+ },
+ "disagreement_breakdown": {
+  "pred_nohit_gt_hit": {
+   "unknown": {
+    "share": 0.07593201754385964,
+    "gt_surface_outside_model_domain_share": 0.27075812274368233
+   },
+   "known": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   },
+   "empty": {
+    "share": 0.0,
+    "gt_surface_outside_model_domain_share": null
+   }
+  },
+  "pred_hit_gt_nohit": {
+   "unknown": {
+    "share": 0.012883771929824562
+   },
+   "known": {
+    "share": 0.0
+   },
+   "empty": {
+    "share": 0.0
+   }
+  },
+  "pred_nohit_gt_hit_outside_domain_share_all": 0.02055921052631579
+ },
+ "id": "outdoor_case_001",
+ "research_case": "outdoor_neuschwanstein_s1_t0",
+ "partial_scene": {
+  "representation": "observed surface points: in-range depth of service records 0..t (the D100 input fused into P_t), inside the model domain",
+  "color": "#3878C5",
+  "records_used": "0..0",
+  "ceiling_cut_m_above_floor": null
+ },
+ "render": {
+  "view": {
+   "type": "oblique",
+   "azimuth_deg": 357.99998534433115,
+   "elevation_deg": 35.0,
+   "az_offset_deg": 70.0
+  },
+  "canvas_px": [
+   800,
+   600
+  ],
+  "projection": "orthographic",
+  "frustum_color": "#9472CF",
+  "frustum_note": "true pose, orientation, FoV and aspect; drawn depth is schematic (fraction of the crop)",
+  "splat_radius_px": 3.0,
+  "n_points_drawn": 9432
+ },
+ "checks": {
+  "fig4_guards": {
+   "R_eq_svc_t_legal_R_pick": true,
+   "T_eq_svc_t_legal_T_pick": true,
+   "svc_t1_pose_idx_eq_legal_idx_pick": true,
+   "real_depth_eq_svc_t1_zbuf_2_4": true,
+   "real_valid_eq_svc_t1_mask_lt70": true,
+   "svc_t1_R_eq_candidate_R": true
+  },
+  "dz_recomputed_max_abs_diff": 2.979532831570708e-08,
+  "candidate_unprojection_vs_recorded_sample_points_max_err": 0.00045370992131665844,
+  "candidate_centre_vs_recorded_cam_center_max_err": 3.4612690456015116e-06,
+  "renderer_vs_pipeline_pixel_convention_max_gap": 0.2673734111072008,
+  "orientation": {
+   "hit_agreement_all_rays_as_stored": 0.9111842105263158,
+   "hit_agreement_all_rays_gt_flipped_vertical": 0.6729714912280702,
+   "hit_agreement_all_rays_gt_flipped_horizontal": 0.5531798245614035,
+   "n_known_rays_with_gt": 0
+  }
+ }
+}

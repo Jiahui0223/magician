@@ -1,0 +1,5 @@
+item,description,result
+states complete,600/600 states have rows of all three arms,PASS
+wrapper regression,"conf_eiffel_s0 t <= 10: new F rows == experiment F rows, u6 Table 4 rows == lr1 rows (u6_regression.py)",PASS
+exploration = v4,AUC@20 / AUC@100 / Final of the three rows equal table4_v4.csv,PASS
+scenes,valid prediction states cover all six Unseen-6 scenes,PASS

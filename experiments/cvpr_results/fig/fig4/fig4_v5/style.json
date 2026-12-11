@@ -1,0 +1,18 @@
+{
+ "nohit": "#BFBFBF",
+ "tint": "#D55E00",
+ "tint_alpha": 0.45,
+ "variation": {
+  "known": "#FFFFFF",
+  "1": "#E78AC3",
+  "2": "#C2187D",
+  "3": "#6B0848",
+  "agree": "#f4d7bf"
+ },
+ "window_cells": [
+  21,
+  38
+ ],
+ "zoom": 3,
+ "composite_panel_width_in": 0.735
+}

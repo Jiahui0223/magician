@@ -1,0 +1,11 @@
+figure,dataset,unit,start,ours_minus_mag,median,rule
+S4,macaronspp,alhambra,0,-0.0188,+0.0182,median Ours-MAG AUC@100 among non-inside starts
+S4,macaronspp,neuschwanstein,3,+0.0016,+0.0016,median Ours-MAG AUC@100 among non-inside starts
+S4,macaronspp,eiffel,4,+0.0384,+0.0384,median Ours-MAG AUC@100 among non-inside starts
+S4,macaronspp,bridge,3,+0.0846,+0.0846,median Ours-MAG AUC@100 among non-inside starts
+S4,macaronspp,barts,3,+0.0816,+0.0816,median Ours-MAG AUC@100 among non-inside starts
+S4,macaronspp,sestino_museum,1,+0.2569,+0.2569,median Ours-MAG AUC@100 among non-inside starts
+S4,mp3d,2azQ1b91cZZ_L1,53,+0.1011,+0.0909,HO-12 episodes closest to the median Ours-MAG AUC@150
+S4,mp3d,oLBMNvg9in8_L2,95,+0.0808,+0.0909,HO-12 episodes closest to the median Ours-MAG AUC@150
+S5,macaronspp,eiffel,2,,,Fig. 6 v5 unseen example (time extension)
+S5,macaronspp,bridge,3,,,Fig. 6 v5 unseen example (time extension)

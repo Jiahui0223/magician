@@ -169,7 +169,7 @@ CRPS 的结论完全相同：四种做法都显著差于 Ours，数值见 v3。
 ---
 ## v1 完整版 `table5_v1_full.*`（2026-11-16）
 
-由 `experiments/cvpr_results/scripts/make_table_hypotheses.py` 生成，请勿手改。数值全部读自 Experiment G / G2 / G3 的结果文件：
+由 `experiments/cvpr_results/fig/scripts/make_table_hypotheses.py` 生成，请勿手改。数值全部读自 Experiment G / G2 / G3 的结果文件：
 - 闭环：`experiment_G.../results/g3/final_table_{outdoor,indoor}.csv`
 - 几何：`results/g3/fixed_table.csv`
 - 不确定性：`results/g2/G2_ITEMS12.md`

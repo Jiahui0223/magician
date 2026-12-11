@@ -1,0 +1,8 @@
+domain,case,T,auc,cov20,final,n_candidates
+outdoor,neuschwanstein:1,100,0.796,0.61,0.9347,3
+outdoor,eiffel:4,100,0.8273,0.7782,0.9461,5
+outdoor,alhambra:4,100,0.7254,0.5958,0.8638,4
+outdoor,bridge:1,100,0.8343,0.7855,0.9598,5
+indoor,oLBMNvg9in8_L1_S36,150,0.6844,0.3766,0.9635,
+indoor,QUCTc6BB5sX_L0_S31,150,0.5733,0.241,0.8992,
+indoor,TbHJrupSAjP_L1_S114,150,0.5955,0.2853,0.8022,

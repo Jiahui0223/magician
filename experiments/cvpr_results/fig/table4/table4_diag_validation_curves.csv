@@ -1,0 +1,49 @@
+arm,split,step,fm_loss,brier,fair_es_arclength_vox,hit_ratio,source
+Full RayForge,outdoor scenes,5000,0.044293191350670856,0.048576202654869886,9.000657221054697,0.9143339756178278,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,5000,0.13120466144981943,0.11043485445181901,9.582285213054195,0.9164549069627028,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,outdoor scenes,10000,0.034169033213726344,0.039658548868271255,7.85734829975689,0.936884629017708,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,10000,0.1081348694866398,0.09805945188581264,8.106239747642315,0.917970098324441,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,outdoor scenes,15000,0.030971727800972796,0.03615074085595932,7.404798973050329,0.9364978303999354,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,15000,0.10035210025216444,0.09041889496432225,7.3617396879025,0.9319585663237967,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,outdoor scenes,20000,0.02936752042004911,0.03358003124931704,7.037804356675171,0.9518026243509259,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,20000,0.09579944247480758,0.08484355516739193,6.963568117220877,0.9820606931253979,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,outdoor scenes,25000,0.028299259461626557,0.03197677359840122,6.840595996292759,0.9438100461806471,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,25000,0.09313927117699226,0.08204534479500661,6.731211078474739,0.9787270529733473,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,outdoor scenes,30000,0.027691549974174792,0.030512855605329382,6.574957441634716,0.9612516820070186,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,30000,0.09133397813443445,0.07946402789324676,6.5137875661115485,1.0052575578764198,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,outdoor scenes,35000,0.02731998957588938,0.029550344533028846,6.505433827662594,0.965795830806473,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,35000,0.09036018989814101,0.07865110768877555,6.3765304017653355,1.0106912625699793,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,outdoor scenes,40000,0.02721392279677803,0.029190587512522525,6.443975451725504,0.9689910141767364,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Full RayForge,indoor val,40000,0.0900374690068953,0.07875612046209166,6.366302684783083,1.0059021511279422,work_dirs/exp6_v3/task0_vae/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,5000,0.04691854378305301,0.05660203541463354,9.75978288501817,0.8937891313368197,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,5000,0.13690604714380764,0.12097219264489309,10.447202956779622,0.877118555848129,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,10000,0.03596911581854145,0.04908735643782608,8.602254749232166,0.9109430830663681,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,10000,0.11269489068399513,0.10987698474482407,9.202981847747767,0.9038476710815688,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,15000,0.0328846775349203,0.04280658299699351,8.169925212902207,0.9015410628100479,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,15000,0.10523909266757982,0.10346438877453332,8.486616993491314,0.9097714638868891,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,20000,0.031105600104658515,0.04064136309294311,7.780032583904217,0.9160823389683018,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,20000,0.10088581827015536,0.09934651447574325,8.182334481220082,0.9512541762958433,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,25000,0.030015343911898248,0.03867932648035613,7.589444898337376,0.9194064552111559,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,25000,0.09819108237806845,0.09492299199626113,7.858416634664149,0.9788766270980099,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,30000,0.02928055254807587,0.03570639860929477,7.152868125850726,0.9445017479433737,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,30000,0.09619749401675792,0.09220324296895004,7.59131944025305,0.9903689056762559,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,35000,0.028918759401649837,0.03467626657270107,7.044322509095175,0.956487885349698,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,35000,0.09507001041812305,0.09055506050453577,7.421358898056725,1.0140961284956787,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,outdoor scenes,40000,0.02881980920065922,0.03441807590330141,6.977113812809803,0.9566336172936359,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Explicit-only,indoor val,40000,0.09479287589828782,0.0910655534653738,7.418151676684958,1.026577349546511,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_explicit_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,5000,0.06461016628602455,0.09867461898200398,15.728327769254314,0.7713155016790673,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,5000,0.17371043005329578,0.19320271166771327,17.839074210417834,0.6267648924874342,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,10000,0.05384901757938341,0.06705530902477147,12.770843353052651,0.8628448219382433,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,10000,0.15182117055672711,0.15745092382609965,14.468772866613156,0.7835251498206754,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,15000,0.04981525414517354,0.05859832094953459,11.814904123735715,0.866637632271688,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,15000,0.1435608166734802,0.13949176271762287,13.179819688556819,0.8806425879720489,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,20000,0.047696601628544,0.051905025900347,11.060062785403833,0.8705560156634541,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,20000,0.13969444204602033,0.13011498438544247,12.405422739386669,0.8951682626718869,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,25000,0.046524259833200646,0.0490852822785722,10.512601200120836,0.8924376460469267,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,25000,0.137470552198163,0.12389775784606634,12.096311212277538,0.9169880044839364,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,30000,0.04567493874891394,0.04757384411657814,10.149985403632538,0.902590164815689,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,30000,0.13565048472450575,0.11705251674819103,11.734783009770428,0.9507120385802621,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,35000,0.04526600405095686,0.0459678546461572,10.066011820100401,0.8980136778038911,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,35000,0.13473794859371885,0.11622606519967356,11.626502413226738,0.9744491234298825,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,outdoor scenes,40000,0.04516842619700326,0.046076486629193746,9.917301042477375,0.9072607266270322,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl
+Latent-only,indoor val,40000,0.13452064552939433,0.11474857535738427,11.534255539854286,0.9798806365611757,work_dirs/cvpr_results/exp9_ablation_qualitative/table4/t4_latent_only/runs/main/eval.jsonl

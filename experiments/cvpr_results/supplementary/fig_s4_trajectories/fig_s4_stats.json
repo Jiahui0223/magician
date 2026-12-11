@@ -1,0 +1,470 @@
+{
+ "alhambra_s0": {
+  "labels": [
+   "Seen2Map",
+   "MAGICIAN"
+  ],
+  "auc100": [
+   0.680828113467192,
+   0.6995811733566009
+  ],
+  "final": [
+   0.8668653187505168,
+   0.8720992038409783
+  ],
+  "crop_box_px": [
+   0.0,
+   56.2,
+   1325.1,
+   1050.0
+  ],
+  "eye": [
+   70.32347429127404,
+   101.22009162104168,
+   117.78459251654812
+  ],
+  "tgt": [
+   -15.000001907348633,
+   21.646110877394676,
+   -30.000003337860107
+  ],
+  "fov_nominal": 35.0,
+  "fov_render": 30.798781843792206,
+  "az": 45.0,
+  "el": 30.0,
+  "margin": 0.8,
+  "focus": "union",
+  "shift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cull": false,
+  "view_seen_share_by": {
+   "Seen2Map": {
+    "5": 0.125,
+    "10": 0.327,
+    "20": 0.818,
+    "50": 0.946,
+    "100": 0.976
+   },
+   "MAGICIAN": {
+    "5": 0.116,
+    "10": 0.343,
+    "20": 0.607,
+    "50": 0.855,
+    "100": 0.976
+   }
+  },
+  "guards": {
+   "Seen2Map": {
+    "max_cam_center_dev": 7.62939453125e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "MAGICIAN": {
+    "max_cam_center_dev": 1.52587890625e-05,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   }
+  },
+  "Seen2Map": {
+   "path_hidden_share": 0.0
+  },
+  "MAGICIAN": {
+   "path_hidden_share": 0.0
+  }
+ },
+ "neuschwanstein_s3": {
+  "labels": [
+   "Seen2Map",
+   "MAGICIAN"
+  ],
+  "auc100": [
+   0.7362710145636613,
+   0.7346571625850014
+  ],
+  "final": [
+   0.9641620151772218,
+   0.9544708395433885
+  ],
+  "crop_box_px": [
+   -1.2,
+   -40.7,
+   1406.6,
+   1015.1
+  ],
+  "eye": [
+   28.71713498128308,
+   156.44468305480305,
+   145.05558242486765
+  ],
+  "tgt": [
+   -9.45667028427124,
+   8.952425479888916,
+   2.5890016555786133
+  ],
+  "fov_nominal": 35.0,
+  "fov_render": 36.59550277769512,
+  "az": 75.0,
+  "el": 45.0,
+  "margin": 0.72,
+  "focus": "scene",
+  "shift": [
+   0.0,
+   -9.0,
+   0.0
+  ],
+  "cull": false,
+  "view_seen_share_by": {
+   "Seen2Map": {
+    "5": 0.171,
+    "10": 0.28,
+    "20": 0.788,
+    "50": 0.964,
+    "100": 0.982
+   },
+   "MAGICIAN": {
+    "5": 0.173,
+    "10": 0.292,
+    "20": 0.497,
+    "50": 0.98,
+    "100": 0.99
+   }
+  },
+  "guards": {
+   "Seen2Map": {
+    "max_cam_center_dev": 7.62939453125e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "MAGICIAN": {
+    "max_cam_center_dev": 1.52587890625e-05,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   }
+  },
+  "Seen2Map": {
+   "path_hidden_share": 0.0
+  },
+  "MAGICIAN": {
+   "path_hidden_share": 0.0
+  }
+ },
+ "eiffel_s4": {
+  "labels": [
+   "Seen2Map",
+   "MAGICIAN"
+  ],
+  "auc100": [
+   0.82730674230608,
+   0.7889191585156603
+  ],
+  "final": [
+   0.9461462385055357,
+   0.9183224725939848
+  ],
+  "crop_box_px": [
+   70.9,
+   0.0,
+   1318.1,
+   935.3
+  ],
+  "eye": [
+   73.15665884739627,
+   96.21342048163615,
+   73.15665980107059
+  ],
+  "tgt": [
+   -9.5367431640625e-07,
+   36.48125788196921,
+   0.0
+  ],
+  "fov_nominal": 35.0,
+  "fov_render": 61.627966271432626,
+  "az": 45.0,
+  "el": 30.0,
+  "margin": 0.8,
+  "focus": "union",
+  "shift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cull": false,
+  "view_seen_share_by": {
+   "Seen2Map": {
+    "5": 0.208,
+    "10": 0.487,
+    "20": 0.847,
+    "50": 0.983,
+    "100": 0.997
+   },
+   "MAGICIAN": {
+    "5": 0.071,
+    "10": 0.143,
+    "20": 0.546,
+    "50": 0.942,
+    "100": 0.947
+   }
+  },
+  "guards": {
+   "Seen2Map": {
+    "max_cam_center_dev": 7.62939453125e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "MAGICIAN": {
+    "max_cam_center_dev": 7.62939453125e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   }
+  },
+  "Seen2Map": {
+   "path_hidden_share": 0.134
+  },
+  "MAGICIAN": {
+   "path_hidden_share": 0.015
+  }
+ },
+ "bridge_s3": {
+  "labels": [
+   "Seen2Map",
+   "MAGICIAN"
+  ],
+  "auc100": [
+   0.7930107966946011,
+   0.7083821649095534
+  ],
+  "final": [
+   0.9608411155944857,
+   0.9388399865800138
+  ],
+  "crop_box_px": [
+   176.3,
+   276.4,
+   1207.7,
+   1050.0
+  ],
+  "eye": [
+   245.661198038974,
+   109.41336241192505,
+   0.0
+  ],
+  "tgt": [
+   3.814697265625e-06,
+   20.0,
+   0.0
+  ],
+  "fov_nominal": 35.0,
+  "fov_render": 33.587225834272395,
+  "az": 0.0,
+  "el": 20.0,
+  "margin": 0.8,
+  "focus": "union",
+  "shift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cull": false,
+  "view_seen_share_by": {
+   "Seen2Map": {
+    "5": 0.137,
+    "10": 0.461,
+    "20": 0.774,
+    "50": 0.946,
+    "100": 0.995
+   },
+   "MAGICIAN": {
+    "5": 0.011,
+    "10": 0.119,
+    "20": 0.23,
+    "50": 0.887,
+    "100": 0.977
+   }
+  },
+  "guards": {
+   "Seen2Map": {
+    "max_cam_center_dev": 7.62939453125e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "MAGICIAN": {
+    "max_cam_center_dev": 1.52587890625e-05,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   }
+  },
+  "Seen2Map": {
+   "path_hidden_share": 0.051
+  },
+  "MAGICIAN": {
+   "path_hidden_share": 0.0
+  }
+ },
+ "barts_s3": {
+  "labels": [
+   "Seen2Map",
+   "MAGICIAN"
+  ],
+  "auc100": [
+   0.9070320677216906,
+   0.8254484893976357
+  ],
+  "final": [
+   0.9962886511957633,
+   0.9950376347448969
+  ],
+  "crop_box_px": [
+   47.5,
+   110.2,
+   1300.5,
+   1050.0
+  ],
+  "eye": [
+   32.72784327302067,
+   45.047472825096754,
+   -29.76378773484319
+  ],
+  "tgt": [
+   3.872964382171631,
+   16.47413107380271,
+   -0.9089088439941406
+  ],
+  "fov_nominal": 35.0,
+  "fov_render": 52.959966496118234,
+  "az": 315.0,
+  "el": 35.0,
+  "margin": 0.8,
+  "focus": "union",
+  "shift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cull": true,
+  "view_seen_share_by": {
+   "Seen2Map": {
+    "5": 0.254,
+    "10": 0.425,
+    "20": 0.91,
+    "50": 0.989,
+    "100": 0.998
+   },
+   "MAGICIAN": {
+    "5": 0.243,
+    "10": 0.384,
+    "20": 0.725,
+    "50": 0.953,
+    "100": 0.974
+   }
+  },
+  "guards": {
+   "Seen2Map": {
+    "max_cam_center_dev": 3.814697265625e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "MAGICIAN": {
+    "max_cam_center_dev": 3.814697265625e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   }
+  },
+  "Seen2Map": {
+   "path_hidden_share": 0.013
+  },
+  "MAGICIAN": {
+   "path_hidden_share": 0.029
+  }
+ },
+ "sestino_museum_s1": {
+  "labels": [
+   "Seen2Map",
+   "MAGICIAN"
+  ],
+  "auc100": [
+   0.9070038959633492,
+   0.6501269795461924
+  ],
+  "final": [
+   0.9916308935464089,
+   0.9219725118141481
+  ],
+  "crop_box_px": [
+   237.0,
+   200.3,
+   1370.0,
+   1050.0
+  ],
+  "eye": [
+   55.592584749160594,
+   50.166499373809714,
+   45.72485007852155
+  ],
+  "tgt": [
+   10.015593528747559,
+   5.034202992916107,
+   0.1478588581085205
+  ],
+  "fov_nominal": 35.0,
+  "fov_render": 39.59508893770256,
+  "az": 45.0,
+  "el": 35.0,
+  "margin": 0.8,
+  "focus": "union",
+  "shift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cull": true,
+  "view_seen_share_by": {
+   "Seen2Map": {
+    "5": 0.368,
+    "10": 0.648,
+    "20": 0.824,
+    "50": 0.918,
+    "100": 0.934
+   },
+   "MAGICIAN": {
+    "5": 0.198,
+    "10": 0.274,
+    "20": 0.594,
+    "50": 0.752,
+    "100": 0.906
+   }
+  },
+  "guards": {
+   "Seen2Map": {
+    "max_cam_center_dev": 3.814697265625e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   },
+   "MAGICIAN": {
+    "max_cam_center_dev": 3.814697265625e-06,
+    "t0_mask_agree": 1.0,
+    "t0_max_abs_dz": 0.0,
+    "t100_rendered": true
+   }
+  },
+  "Seen2Map": {
+   "path_hidden_share": 0.344
+  },
+  "MAGICIAN": {
+   "path_hidden_share": 0.327
+  }
+ }
+}

@@ -1,0 +1,3 @@
+micro r2_pool.sh /bsuscratch/jiahuizhang/projects/occupancy/seen2scene/experiments/cvpr_results/efficiency/exp8_r2/configs/r2_pool_C.txt
+micro r2_pool.sh /bsuscratch/jiahuizhang/projects/occupancy/seen2scene/experiments/cvpr_results/efficiency/exp8_r2/configs/r2_steal_AB.txt
+micro r2_hold.sh

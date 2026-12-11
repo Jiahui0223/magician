@@ -1,6 +1,6 @@
 # EXP9-SCONE — 任务书原文（用户 2026-11-14 粘贴；逐字保存，不修改）
 
-> 注：仓库中已有 `experiments/cvpr_results/exp9_ablation_qualitative/`（另一个 EXP9）。为避免重名，本实验目录为 `experiments/cvpr_results/scone_baseline/`，文中称 EXP9-SCONE。用户同一条消息还要求：先完成完整版 FisherRF 在 MP3D 室内的运行，再跑 SCONE。
+> 注：仓库中已有 `experiments/cvpr_results/fig/experiments/ablation_qualitative/`（另一个 EXP9）。为避免重名，本实验目录为 `experiments/cvpr_results/scone_baseline/`，文中称 EXP9-SCONE。用户同一条消息还要求：先完成完整版 FisherRF 在 MP3D 室内的运行，再跑 SCONE。
 
 # EXP9 — SCONE Baseline Integration and Evaluation
 

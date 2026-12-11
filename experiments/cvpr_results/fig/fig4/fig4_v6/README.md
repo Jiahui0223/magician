@@ -50,4 +50,4 @@ v6 只**加一个条件**：窗口内至少 **30%** 的射线有真实表面（G
 - 放大框的说明改为："the 1/3 × 1/3 window with the most disagreeing unknown rays among windows whose real surfaces lie inside the modelled region and cover at least 30 % of the window"。
 - 换行之后，第一行的色尺、面板和放大窗口都要整体替换。确定选哪一条后，我按 v5-2 版式重出整张图。
 
-脚本：`experiments/cvpr_results/exp9_ablation_qualitative/scripts/fig4/fig4_v6.py`，运行方式为 `scan` / `render` / `sheet` 三个阶段。
+脚本：`experiments/cvpr_results/fig/experiments/ablation_qualitative/scripts/fig4/fig4_v6.py`，运行方式为 `scan` / `render` / `sheet` 三个阶段。

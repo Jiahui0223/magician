@@ -1,0 +1,36 @@
+{
+ "n_runs": {
+  "out-P": 14,
+  "out-Q": 14,
+  "out-M": 14,
+  "in-P": 2,
+  "in-Q": 2,
+  "in-M": 17
+ },
+ "nondeterministic_own_runs": [],
+ "main_threshold": {
+  "out": 0.8,
+  "in": null
+ },
+ "paired": {
+  "out": {
+   "n_units": 14,
+   "n_states": 1260,
+   "ours_faster_states": 1233,
+   "state_ratio_median": 1.8139929486608264,
+   "per_unit_ratio_min": 1.1792163166702057,
+   "per_unit_ratio_max": 2.1617114022892867,
+   "units_ours_faster": 14
+  },
+  "in": {
+   "n_units": 2,
+   "n_states": 280,
+   "ours_faster_states": 145,
+   "state_ratio_median": 1.0049875655635454,
+   "per_unit_ratio_min": 0.9423344369532182,
+   "per_unit_ratio_max": 1.0888996879077577,
+   "units_ours_faster": 1
+  }
+ },
+ "repro_max_abs_rel_diff": 0.12301799790538204
+}

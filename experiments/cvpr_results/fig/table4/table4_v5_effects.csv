@@ -1,0 +1,295 @@
+kind,subset,contrast,metric,cluster,mean_diff,ci95_lo,ci95_hi,ci_excludes_0,n,wins_losses
+fixed,valid,Latent only - Both,f1,scene,-0.20501860264816335,-0.24657556046529294,-0.17139660072695834,yes,363,0/6 of 6 scenes
+fixed,valid,Latent only - Both,f1,trajectory,-0.20501860264816335,-0.22920096719147515,-0.18191109189089036,yes,363,0/27 of 27 trajectorys
+fixed,valid,Geometry only - Both,f1,scene,-0.03372735230258598,-0.05041155869453777,-0.020477550288939557,yes,363,0/6 of 6 scenes
+fixed,valid,Geometry only - Both,f1,trajectory,-0.03372735230258597,-0.042986332418806075,-0.02448095091530227,yes,363,1/26 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,f1,scene,-0.1712912503455774,-0.21966494035860218,-0.12235278844930968,yes,363,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,f1,trajectory,-0.17129125034557735,-0.2000685114344548,-0.14297093918004602,yes,363,1/26 of 27 trajectorys
+fixed,valid,Latent only - Both,rel_tp,scene,0.0672986018301088,0.03641736894062232,0.11181952905543,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Both,rel_tp,trajectory,0.0672986018301088,0.045333331982840765,0.09611159317816571,yes,363,26/1 of 27 trajectorys
+fixed,valid,Geometry only - Both,rel_tp,scene,0.0043673608042857906,-0.0030052668568526534,0.01283802436821306,no,363,4/2 of 6 scenes
+fixed,valid,Geometry only - Both,rel_tp,trajectory,0.004367360804285789,-0.0032307384323734282,0.013706633393597473,no,363,16/11 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,rel_tp,scene,0.06293124102582301,0.03559831136980809,0.10099089570998764,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Geometry only,rel_tp,trajectory,0.06293124102582302,0.04436495605253753,0.08680530970218822,yes,363,27/0 of 27 trajectorys
+fixed,valid,Latent only - Both,precision,scene,-0.15560997660114495,-0.18719910751041635,-0.12220965232629086,yes,381,0/6 of 6 scenes
+fixed,valid,Latent only - Both,precision,trajectory,-0.15560997660114495,-0.17790852397054543,-0.13312806968258292,yes,381,0/27 of 27 trajectorys
+fixed,valid,Geometry only - Both,precision,scene,-0.03212726301474645,-0.05537506859307246,-0.008333475636092724,yes,381,1/5 of 6 scenes
+fixed,valid,Geometry only - Both,precision,trajectory,-0.03212726301474645,-0.045838679783913726,-0.018679445625671462,yes,381,10/17 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,precision,scene,-0.12348271358639848,-0.16880442116013586,-0.07736493890975468,yes,381,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,precision,trajectory,-0.12348271358639848,-0.15183997955312034,-0.0948882551219106,yes,381,0/27 of 27 trajectorys
+fixed,valid,Latent only - Both,recall,scene,-0.23003901609721983,-0.29100951538015923,-0.18980370366552918,yes,371,0/6 of 6 scenes
+fixed,valid,Latent only - Both,recall,trajectory,-0.23003901609721983,-0.26151280944097416,-0.20215048768962063,yes,371,1/26 of 27 trajectorys
+fixed,valid,Geometry only - Both,recall,scene,-0.018514209282960353,-0.03592216496616874,0.005757601661711422,no,371,1/5 of 6 scenes
+fixed,valid,Geometry only - Both,recall,trajectory,-0.018514209282960353,-0.029077721720013237,-0.006582910990676457,yes,371,6/21 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,recall,scene,-0.2115248068142595,-0.26658600863831894,-0.17027668936047174,yes,371,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,recall,trajectory,-0.2115248068142595,-0.24091050077621953,-0.18476928611701474,yes,371,1/26 of 27 trajectorys
+fixed,valid,Latent only - Both,accuracy,scene,-0.0831388991813893,-0.16718954421316073,-0.030605088037219938,yes,386,0/6 of 6 scenes
+fixed,valid,Latent only - Both,accuracy,trajectory,-0.0831388991813893,-0.12342915858157379,-0.05060539717037594,yes,386,0/27 of 27 trajectorys
+fixed,valid,Geometry only - Both,accuracy,scene,-0.012085870185564897,-0.02069041661472527,-0.005592745762565111,yes,386,0/6 of 6 scenes
+fixed,valid,Geometry only - Both,accuracy,trajectory,-0.012085870185564895,-0.018107689277508266,-0.006605317196684661,yes,386,2/25 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,accuracy,scene,-0.0710530289958244,-0.14796491735119696,-0.022869740237072986,yes,386,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,accuracy,trajectory,-0.07105302899582439,-0.10713044128298284,-0.04128998609931678,yes,386,1/26 of 27 trajectorys
+fixed,valid,Latent only - Both,brier,scene,0.06084601170693544,0.02171705520463585,0.12350238368817933,yes,386,6/0 of 6 scenes
+fixed,valid,Latent only - Both,brier,trajectory,0.06084601170693545,0.03627699430067164,0.09105503603051647,yes,386,27/0 of 27 trajectorys
+fixed,valid,Geometry only - Both,brier,scene,0.009318977171958398,0.004659937473383102,0.015111441044835016,yes,386,6/0 of 6 scenes
+fixed,valid,Geometry only - Both,brier,trajectory,0.009318977171958398,0.004683509730663665,0.014319348841891724,yes,386,24/3 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,brier,scene,0.051527034534977055,0.014995233660081462,0.10866406834463611,yes,386,6/0 of 6 scenes
+fixed,valid,Latent only - Geometry only,brier,trajectory,0.051527034534977055,0.028915160724126976,0.07887080288456476,yes,386,24/3 of 27 trajectorys
+fixed,valid,Latent only - Both,mae_tp,scene,0.8336509618186223,0.5796076147364233,1.0580272834286375,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Both,mae_tp,trajectory,0.8336509618186226,0.6222979854802132,1.0741339993389347,yes,363,26/1 of 27 trajectorys
+fixed,valid,Geometry only - Both,mae_tp,scene,0.014955404766743285,-0.10824308857742203,0.12597337682394225,no,363,4/2 of 6 scenes
+fixed,valid,Geometry only - Both,mae_tp,trajectory,0.014955404766743268,-0.09148658230857039,0.10564929016546447,no,363,18/9 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,mae_tp,scene,0.818695557051879,0.5387543572644501,1.1079883583534333,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Geometry only,mae_tp,trajectory,0.8186955570518794,0.5705961347408697,1.0856496568840734,yes,363,27/0 of 27 trajectorys
+fixed,valid,Latent only - Both,mae_unk,scene,0.5212410989109437,0.36585908860282207,0.669145804443389,yes,385,6/0 of 6 scenes
+fixed,valid,Latent only - Both,mae_unk,trajectory,0.5212410989109437,0.4091555599000067,0.63264964712077,yes,385,26/1 of 27 trajectorys
+fixed,valid,Geometry only - Both,mae_unk,scene,0.058253752936994,-0.04744169178099829,0.1618773414954624,no,385,5/1 of 6 scenes
+fixed,valid,Geometry only - Both,mae_unk,trajectory,0.058253752936994,-0.0047161768488210385,0.1234499627847496,no,385,17/10 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,mae_unk,scene,0.46298734597394975,0.2628128610983626,0.6418808514207953,yes,385,6/0 of 6 scenes
+fixed,valid,Latent only - Geometry only,mae_unk,trajectory,0.4629873459739498,0.32845030769270334,0.5875743112130547,yes,385,26/1 of 27 trajectorys
+fixed,valid,Latent only - Both,new_precision,scene,-0.06670152736458966,-0.09294994478579942,-0.04922712917239219,yes,364,0/6 of 6 scenes
+fixed,valid,Latent only - Both,new_precision,trajectory,-0.06670152736458965,-0.08054900995442546,-0.05446343447018554,yes,364,0/27 of 27 trajectorys
+fixed,valid,Geometry only - Both,new_precision,scene,-0.018765911714587222,-0.02571309152259556,-0.011351777180660105,yes,364,0/6 of 6 scenes
+fixed,valid,Geometry only - Both,new_precision,trajectory,-0.018765911714587222,-0.023827500496950666,-0.013705131610516938,yes,364,2/25 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,new_precision,scene,-0.04793561565000245,-0.07841260232580405,-0.026659147667412526,yes,364,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,new_precision,trajectory,-0.047935615650002456,-0.06353593748240108,-0.03408826125741771,yes,364,0/27 of 27 trajectorys
+fixed,valid,Latent only - Both,new_recall,scene,-0.10787992014412164,-0.20731349126687915,-0.06108543634388238,yes,332,0/6 of 6 scenes
+fixed,valid,Latent only - Both,new_recall,trajectory,-0.10787992014412164,-0.14974191767319814,-0.07814606500288802,yes,332,1/26 of 27 trajectorys
+fixed,valid,Geometry only - Both,new_recall,scene,-0.014452762147515931,-0.033234736224910987,0.0006680516825317854,no,332,1/5 of 6 scenes
+fixed,valid,Geometry only - Both,new_recall,trajectory,-0.014452762147515931,-0.023879624833929556,-0.0056109952682351595,yes,332,5/22 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,new_recall,scene,-0.0934271579966057,-0.1803971150751241,-0.05214950803377973,yes,332,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,new_recall,trajectory,-0.09342715799660568,-0.12954434253552438,-0.06730252277594721,yes,332,1/26 of 27 trajectorys
+fixed,valid,Latent only - Both,new_f1,scene,-0.08031486840078117,-0.1354917146298106,-0.0511410680037153,yes,364,0/6 of 6 scenes
+fixed,valid,Latent only - Both,new_f1,trajectory,-0.08031486840078117,-0.10412730982307873,-0.061884142443537335,yes,364,0/27 of 27 trajectorys
+fixed,valid,Geometry only - Both,new_f1,scene,-0.017488971354623434,-0.026277305248499867,-0.008903569451840572,yes,364,0/6 of 6 scenes
+fixed,valid,Geometry only - Both,new_f1,trajectory,-0.017488971354623434,-0.023411245237184904,-0.012167590473907228,yes,364,1/26 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,new_f1,scene,-0.06282589704615774,-0.11141598320718052,-0.033080204898467885,yes,364,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,new_f1,trajectory,-0.06282589704615774,-0.0853583001673154,-0.044989340329485324,yes,364,1/26 of 27 trajectorys
+fixed,valid,Latent only - Both,disagree,scene,0.2475293867192929,0.1639336597176507,0.358221333494821,yes,381,6/0 of 6 scenes
+fixed,valid,Latent only - Both,disagree,trajectory,0.2475293867192929,0.1991984861052193,0.3029173061814839,yes,381,26/1 of 27 trajectorys
+fixed,valid,Geometry only - Both,disagree,scene,0.018722267486911345,-0.0018174995702747822,0.04414711742515297,no,381,5/1 of 6 scenes
+fixed,valid,Geometry only - Both,disagree,trajectory,0.018722267486911345,0.0062993229206882075,0.03230814824797138,yes,381,19/8 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,disagree,scene,0.22880711923238156,0.16034272371786032,0.3172555656065003,yes,381,6/0 of 6 scenes
+fixed,valid,Latent only - Geometry only,disagree,trajectory,0.22880711923238156,0.1900830287781389,0.27302739534678455,yes,381,27/0 of 27 trajectorys
+fixed,valid,Latent only - Both,iv_cov,scene,-0.0013382475548181854,-0.0340949231125164,0.029485073792452347,no,292,3/3 of 6 scenes
+fixed,valid,Latent only - Both,iv_cov,trajectory,-0.0013382475548181832,-0.023909279889880265,0.021107691216509836,no,292,11/16 of 27 trajectorys
+fixed,valid,Geometry only - Both,iv_cov,scene,-0.0022079940429324545,-0.021494180402512487,0.02140752701742284,no,292,3/3 of 6 scenes
+fixed,valid,Geometry only - Both,iv_cov,trajectory,-0.0022079940429324523,-0.0169280895878019,0.01462453511836225,no,292,14/13 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,iv_cov,scene,0.0008697464881142728,-0.036798188005468385,0.029002018589057217,no,292,4/2 of 6 scenes
+fixed,valid,Latent only - Geometry only,iv_cov,trajectory,0.0008697464881142722,-0.02376624213493145,0.024037436203632623,no,292,11/16 of 27 trajectorys
+fixed,valid,Latent only - Both,best_err,scene,0.9226855690345347,0.5989437630835893,1.2182245674947505,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Both,best_err,trajectory,0.9226855690345347,0.6560113613175669,1.2323098450591548,yes,363,26/1 of 27 trajectorys
+fixed,valid,Geometry only - Both,best_err,scene,0.04291666698719157,-0.0081219312693952,0.09582750216176424,no,363,5/1 of 6 scenes
+fixed,valid,Geometry only - Both,best_err,trajectory,0.04291666698719157,-0.015298478040455718,0.09875555924650342,no,363,17/10 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,best_err,scene,0.879768902047343,0.5552498058702316,1.2043942278086608,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Geometry only,best_err,trajectory,0.879768902047343,0.589262049722742,1.2161837756510032,yes,363,26/1 of 27 trajectorys
+fixed,valid,Latent only - Both,mean_err,scene,0.912247146272675,0.6048223640693785,1.1822563707160383,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Both,mean_err,trajectory,0.9122471462726751,0.6775741475292913,1.168557935489881,yes,363,26/1 of 27 trajectorys
+fixed,valid,Geometry only - Both,mean_err,scene,0.034376686391330784,-0.049643424312366895,0.11728898636044101,no,363,4/2 of 6 scenes
+fixed,valid,Geometry only - Both,mean_err,trajectory,0.0343766863913308,-0.05513199910935202,0.11750139173031453,no,363,16/11 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,mean_err,scene,0.8778704598813444,0.5765411941637507,1.1780388793868928,yes,363,6/0 of 6 scenes
+fixed,valid,Latent only - Geometry only,mean_err,trajectory,0.8778704598813442,0.6134485827961674,1.1652067400142505,yes,363,27/0 of 27 trajectorys
+fixed,valid,Latent only - Both,within_best,scene,-0.12368771039493372,-0.13829943807782613,-0.10412174128193613,yes,363,0/6 of 6 scenes
+fixed,valid,Latent only - Both,within_best,trajectory,-0.12368771039493374,-0.13973774692463017,-0.10816210196273264,yes,363,0/27 of 27 trajectorys
+fixed,valid,Geometry only - Both,within_best,scene,-0.007857310716534794,-0.017096039114667345,0.003750667897413648,no,363,2/4 of 6 scenes
+fixed,valid,Geometry only - Both,within_best,trajectory,-0.007857310716534794,-0.017016921438407096,0.002800766500181951,no,363,8/19 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,within_best,scene,-0.11583039967839892,-0.1270883957451536,-0.10147125099198079,yes,363,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,within_best,trajectory,-0.11583039967839892,-0.13358825361126014,-0.09919563298485319,yes,363,0/27 of 27 trajectorys
+fixed,valid,Latent only - Both,within_mean,scene,-0.072213189646344,-0.09195297879015707,-0.042453214646643755,yes,363,0/6 of 6 scenes
+fixed,valid,Latent only - Both,within_mean,trajectory,-0.072213189646344,-0.0901623867241813,-0.05386483154807048,yes,363,3/24 of 27 trajectorys
+fixed,valid,Geometry only - Both,within_mean,scene,-0.0019381565992991202,-0.01025492808098916,0.0070321996461930325,no,363,2/4 of 6 scenes
+fixed,valid,Geometry only - Both,within_mean,trajectory,-0.0019381565992991209,-0.010426730715666414,0.006460301503488893,no,363,10/17 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,within_mean,scene,-0.07027503304704488,-0.08882778498189423,-0.04746710384199816,yes,363,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,within_mean,trajectory,-0.07027503304704491,-0.08675799673974503,-0.054576150719269294,yes,363,2/25 of 27 trajectorys
+fixed,valid,Latent only - Both,rho_spread_err,scene,-0.01684741586142757,-0.05833624039862016,0.020911687751958244,no,244,2/4 of 6 scenes
+fixed,valid,Latent only - Both,rho_spread_err,trajectory,-0.016847415861427573,-0.04989079186610248,0.014743418965898675,no,244,11/16 of 27 trajectorys
+fixed,valid,Geometry only - Both,rho_spread_err,scene,0.0013231113832274167,-0.008316552944469546,0.011650242843481639,no,244,3/3 of 6 scenes
+fixed,valid,Geometry only - Both,rho_spread_err,trajectory,0.0013231113832274171,-0.015092974778528603,0.01858938090748579,no,244,12/15 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,rho_spread_err,scene,-0.018170527244654986,-0.05958677844873505,0.019487015876757885,no,244,2/4 of 6 scenes
+fixed,valid,Latent only - Geometry only,rho_spread_err,trajectory,-0.018170527244654983,-0.05603058997489025,0.019046186880973134,no,244,10/17 of 27 trajectorys
+fixed,valid,Latent only - Both,es,scene,3.9314435568733908,1.5831079040490095,7.130878273711776,yes,386,6/0 of 6 scenes
+fixed,valid,Latent only - Both,es,trajectory,3.931443556873391,2.6635930162043797,5.359104645793764,yes,386,26/1 of 27 trajectorys
+fixed,valid,Geometry only - Both,es,scene,0.5188860283987878,0.11930000530066547,0.9953845713935888,yes,386,6/0 of 6 scenes
+fixed,valid,Geometry only - Both,es,trajectory,0.5188860283987878,0.26251698784121275,0.7886651781317926,yes,386,19/8 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,es,scene,3.4125575284746037,0.995710419437686,6.654207231148459,yes,386,5/1 of 6 scenes
+fixed,valid,Latent only - Geometry only,es,trajectory,3.4125575284746037,2.127468420533642,4.8600135664558035,yes,386,23/4 of 27 trajectorys
+fixed,valid,Latent only - Both,top1,scene,-0.020460358056265986,-0.05228758169934641,-0.002183406113537118,yes,391,0/3 of 6 scenes
+fixed,valid,Latent only - Both,top1,trajectory,-0.020460358056265986,-0.05569637041265151,0.014085335542667759,no,391,6/11 of 27 trajectorys
+fixed,valid,Geometry only - Both,top1,scene,0.01278772378516624,-0.005714285714285714,0.02926829268292683,no,391,4/2 of 6 scenes
+fixed,valid,Geometry only - Both,top1,trajectory,0.01278772378516624,-0.015503875968992248,0.04231655295129682,no,391,8/7 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,top1,scene,-0.03324808184143223,-0.06031746031746032,-0.009615384615384616,yes,391,1/5 of 6 scenes
+fixed,valid,Latent only - Geometry only,top1,trajectory,-0.03324808184143223,-0.06649632116714753,0.0026395834954409288,no,391,4/15 of 27 trajectorys
+fixed,valid,Latent only - Both,regret,scene,0.08510166902678937,0.02228204984122382,0.1845464926543327,yes,391,5/1 of 6 scenes
+fixed,valid,Latent only - Both,regret,trajectory,0.0851016690267894,0.02983750609784157,0.15243550256089633,yes,391,19/5 of 27 trajectorys
+fixed,valid,Geometry only - Both,regret,scene,0.012424192354292528,-0.012128616504870007,0.03410158587511091,no,391,3/3 of 6 scenes
+fixed,valid,Geometry only - Both,regret,trajectory,0.012424192354292528,-0.02355101494100825,0.04923630298697903,no,391,8/12 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,regret,scene,0.07267747667249687,-0.005426471420592624,0.1920591507080078,no,391,5/1 of 6 scenes
+fixed,valid,Latent only - Geometry only,regret,trajectory,0.07267747667249687,0.017423896932462615,0.14228831445275716,yes,391,16/8 of 27 trajectorys
+fixed,valid,Latent only - Both,gain_ratio,scene,-0.06055521640051539,-0.14986332427686302,0.017012573238940898,no,355,2/4 of 6 scenes
+fixed,valid,Latent only - Both,gain_ratio,trajectory,-0.06055521640051538,-0.15346315845957476,0.006709549799660383,no,355,9/15 of 27 trajectorys
+fixed,valid,Geometry only - Both,gain_ratio,scene,0.01542694258029647,-0.000940585670833514,0.03376458273315025,no,355,4/2 of 6 scenes
+fixed,valid,Geometry only - Both,gain_ratio,trajectory,0.015426942580296464,-0.012310216104002803,0.04461384260157963,no,355,13/7 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,gain_ratio,scene,-0.07598215898081184,-0.16424156851977698,0.001286464603847963,no,355,3/3 of 6 scenes
+fixed,valid,Latent only - Geometry only,gain_ratio,trajectory,-0.07598215898081183,-0.16806622503153695,-0.005467438252735197,yes,355,7/17 of 27 trajectorys
+fixed,valid,Latent only - Both,rho,scene,-0.03300272025532695,-0.061848466505895636,-0.018380060036790765,yes,371,0/6 of 6 scenes
+fixed,valid,Latent only - Both,rho,trajectory,-0.03300272025532695,-0.06164334767566787,-0.00636232634212779,yes,371,11/16 of 27 trajectorys
+fixed,valid,Geometry only - Both,rho,scene,-0.005711451370076563,-0.010696550908839328,0.0009069891646672286,no,371,2/4 of 6 scenes
+fixed,valid,Geometry only - Both,rho,trajectory,-0.005711451370076563,-0.023819852267472484,0.011567350174716676,no,371,11/16 of 27 trajectorys
+fixed,valid,Latent only - Geometry only,rho,scene,-0.027291268885250394,-0.0611696765107473,-0.010279999432750049,yes,371,0/6 of 6 scenes
+fixed,valid,Latent only - Geometry only,rho,trajectory,-0.027291268885250398,-0.0484059427372119,-0.00701916951480822,yes,371,6/21 of 27 trajectorys
+fixed,all,Latent only - Both,f1,scene,-0.21509386288516177,-0.2640687072761835,-0.1737866883258116,yes,549,0/6 of 6 scenes
+fixed,all,Latent only - Both,f1,trajectory,-0.2150938628851618,-0.2394080842408911,-0.1905259342943806,yes,549,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,f1,scene,-0.02909719828319868,-0.05022128346208952,-0.011174670084301574,yes,549,0/6 of 6 scenes
+fixed,all,Geometry only - Both,f1,trajectory,-0.02909719828319868,-0.039400991280851186,-0.019333914906271326,yes,549,4/26 of 30 trajectorys
+fixed,all,Latent only - Geometry only,f1,scene,-0.1859966646019631,-0.2482101443445054,-0.12663899254049515,yes,549,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,f1,trajectory,-0.1859966646019631,-0.21665803320326524,-0.15476128386645277,yes,549,0/30 of 30 trajectorys
+fixed,all,Latent only - Both,rel_tp,scene,0.09159434764232265,0.04823020062759321,0.1470478442319003,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Both,rel_tp,trajectory,0.09159434764232265,0.053481212954133654,0.14585837768805565,yes,549,30/0 of 30 trajectorys
+fixed,all,Geometry only - Both,rel_tp,scene,0.00920892209407268,-0.004988255402949322,0.023806740755391763,no,549,4/2 of 6 scenes
+fixed,all,Geometry only - Both,rel_tp,trajectory,0.00920892209407268,-0.0054484607608046125,0.024700821729083344,no,549,18/12 of 30 trajectorys
+fixed,all,Latent only - Geometry only,rel_tp,scene,0.08238542554824994,0.04185009125563974,0.12767533678261994,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Geometry only,rel_tp,trajectory,0.08238542554824994,0.050285296554727424,0.12637669787322003,yes,549,30/0 of 30 trajectorys
+fixed,all,Latent only - Both,precision,scene,-0.15134675109486867,-0.16836163683300603,-0.1343864691102658,yes,580,0/6 of 6 scenes
+fixed,all,Latent only - Both,precision,trajectory,-0.15134675109486864,-0.16743869070644896,-0.13506530512810724,yes,580,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,precision,scene,-0.029668277111564313,-0.05462420431889988,-0.010385913971172896,yes,580,0/6 of 6 scenes
+fixed,all,Geometry only - Both,precision,trajectory,-0.029668277111564313,-0.04157693774879767,-0.018486027522933404,yes,580,7/23 of 30 trajectorys
+fixed,all,Latent only - Geometry only,precision,scene,-0.12167847398330434,-0.15228024777382956,-0.08235039147148304,yes,580,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,precision,trajectory,-0.12167847398330434,-0.1428394888537228,-0.09971448408343708,yes,580,0/30 of 30 trajectorys
+fixed,all,Latent only - Both,recall,scene,-0.23869341301911914,-0.3066922373757459,-0.1804073678868304,yes,561,0/6 of 6 scenes
+fixed,all,Latent only - Both,recall,trajectory,-0.23869341301911914,-0.2707045567687441,-0.20717635014357239,yes,561,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,recall,scene,-0.015383989491015455,-0.032820904600883834,0.007726355188566361,no,561,1/5 of 6 scenes
+fixed,all,Geometry only - Both,recall,trajectory,-0.015383989491015463,-0.026183073561699015,-0.003252053366415132,yes,561,7/23 of 30 trajectorys
+fixed,all,Latent only - Geometry only,recall,scene,-0.2233094235281037,-0.29395565872875873,-0.16755096718898121,yes,561,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,recall,trajectory,-0.22330942352810368,-0.25562838277935324,-0.19166272341194496,yes,561,0/30 of 30 trajectorys
+fixed,all,Latent only - Both,accuracy,scene,-0.10955221818295918,-0.18495073507216075,-0.040339220021972245,yes,590,0/6 of 6 scenes
+fixed,all,Latent only - Both,accuracy,trajectory,-0.10955221818295915,-0.1464513744215869,-0.07471822329955292,yes,590,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,accuracy,scene,-0.011980117834995694,-0.020582078157103497,-0.003589018225712041,yes,590,1/5 of 6 scenes
+fixed,all,Geometry only - Both,accuracy,trajectory,-0.011980117834995693,-0.018207006066073946,-0.006107840439948933,yes,590,7/23 of 30 trajectorys
+fixed,all,Latent only - Geometry only,accuracy,scene,-0.09757210034796347,-0.1713488315794961,-0.02863646626552101,yes,590,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,accuracy,trajectory,-0.09757210034796346,-0.133560451354538,-0.06352999495511209,yes,590,2/28 of 30 trajectorys
+fixed,all,Latent only - Both,brier,scene,0.08226087761952254,0.02653602622356791,0.13996866756553134,yes,590,6/0 of 6 scenes
+fixed,all,Latent only - Both,brier,trajectory,0.08226087761952254,0.05472739100319184,0.11152927217424374,yes,590,30/0 of 30 trajectorys
+fixed,all,Geometry only - Both,brier,scene,0.008510862926040504,0.002812210378273799,0.013561345200887946,yes,590,5/1 of 6 scenes
+fixed,all,Geometry only - Both,brier,trajectory,0.008510862926040506,0.0040857052069146645,0.01314734843621928,yes,590,23/7 of 30 trajectorys
+fixed,all,Latent only - Geometry only,brier,scene,0.07375001469348204,0.0179105630395173,0.13419302650391499,yes,590,5/1 of 6 scenes
+fixed,all,Latent only - Geometry only,brier,trajectory,0.07375001469348204,0.04634001356435547,0.10318421028669002,yes,590,27/3 of 30 trajectorys
+fixed,all,Latent only - Both,mae_tp,scene,0.7873419386320738,0.4519013044014913,1.1483336598512266,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Both,mae_tp,trajectory,0.7873419386320738,0.5822856222598756,1.0289784096113659,yes,549,30/0 of 30 trajectorys
+fixed,all,Geometry only - Both,mae_tp,scene,0.03414164683842248,-0.05721777469526807,0.14817444836067492,no,549,3/3 of 6 scenes
+fixed,all,Geometry only - Both,mae_tp,trajectory,0.034141646838422475,-0.05035007579991228,0.1158391768836074,no,549,21/9 of 30 trajectorys
+fixed,all,Latent only - Geometry only,mae_tp,scene,0.7532002917936514,0.3828944573771635,1.1603060835499974,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Geometry only,mae_tp,trajectory,0.7532002917936514,0.5320839144147539,1.005907917121253,yes,549,30/0 of 30 trajectorys
+fixed,all,Latent only - Both,mae_unk,scene,0.5166032919169472,0.32657395718649007,0.7083325965601941,yes,589,6/0 of 6 scenes
+fixed,all,Latent only - Both,mae_unk,trajectory,0.5166032919169472,0.39380953844851874,0.6535028276733353,yes,589,30/0 of 30 trajectorys
+fixed,all,Geometry only - Both,mae_unk,scene,0.037389235222536815,-0.06659855805302452,0.16646635787925554,no,589,3/3 of 6 scenes
+fixed,all,Geometry only - Both,mae_unk,trajectory,0.0373892352225368,-0.023005908777748704,0.10455957626015193,no,589,17/13 of 30 trajectorys
+fixed,all,Latent only - Geometry only,mae_unk,scene,0.47921405669441053,0.2274086024577778,0.7505542323186964,yes,589,6/0 of 6 scenes
+fixed,all,Latent only - Geometry only,mae_unk,trajectory,0.47921405669441053,0.33628183741304973,0.6420257924623419,yes,589,28/2 of 30 trajectorys
+fixed,all,Latent only - Both,new_precision,scene,-0.0635082052229478,-0.08239657346247486,-0.04545468655016315,yes,527,0/6 of 6 scenes
+fixed,all,Latent only - Both,new_precision,trajectory,-0.0635082052229478,-0.07445637026721291,-0.053125551220909256,yes,527,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,new_precision,scene,-0.016551378666137845,-0.02621900408301503,-0.006835661791171946,yes,527,0/6 of 6 scenes
+fixed,all,Geometry only - Both,new_precision,trajectory,-0.01655137866613785,-0.02227342565093622,-0.01091347738224066,yes,527,3/27 of 30 trajectorys
+fixed,all,Latent only - Geometry only,new_precision,scene,-0.04695682655680995,-0.07291719417865619,-0.02593920360682318,yes,527,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,new_precision,trajectory,-0.04695682655680996,-0.0603372950278223,-0.03444036077322043,yes,527,0/30 of 30 trajectorys
+fixed,all,Latent only - Both,new_recall,scene,-0.11417037497712273,-0.2043335295602524,-0.06532604755850648,yes,455,0/6 of 6 scenes
+fixed,all,Latent only - Both,new_recall,trajectory,-0.11417037497712272,-0.15018399416085396,-0.08504209561383029,yes,455,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,new_recall,scene,-0.014331651580355369,-0.02780608997474986,0.0029844519012582143,no,455,1/5 of 6 scenes
+fixed,all,Geometry only - Both,new_recall,trajectory,-0.01433165158035537,-0.024478223428490493,-0.0042311441893450085,yes,455,6/24 of 30 trajectorys
+fixed,all,Latent only - Geometry only,new_recall,scene,-0.09983872339676739,-0.1863832166741598,-0.056194413100076286,yes,455,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,new_recall,trajectory,-0.09983872339676737,-0.13332444990086806,-0.07259753730090142,yes,455,0/30 of 30 trajectorys
+fixed,all,Latent only - Both,new_f1,scene,-0.07824381318597098,-0.1152983148323485,-0.05071424196399958,yes,527,0/6 of 6 scenes
+fixed,all,Latent only - Both,new_f1,trajectory,-0.07824381318597098,-0.09580271121116837,-0.06261381263777809,yes,527,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,new_f1,scene,-0.016557424619793735,-0.02583127972173828,-0.00776542663499647,yes,527,0/6 of 6 scenes
+fixed,all,Geometry only - Both,new_f1,trajectory,-0.016557424619793735,-0.02260121679810501,-0.010958649241720983,yes,527,4/26 of 30 trajectorys
+fixed,all,Latent only - Geometry only,new_f1,scene,-0.06168638856617724,-0.10185531285022557,-0.03265865146871269,yes,527,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,new_f1,trajectory,-0.06168638856617724,-0.08035295169294024,-0.045628185196960894,yes,527,0/30 of 30 trajectorys
+fixed,all,Latent only - Both,disagree,scene,0.26522557904774324,0.17735108181316783,0.35545465445719765,yes,580,6/0 of 6 scenes
+fixed,all,Latent only - Both,disagree,trajectory,0.2652255790477432,0.22093864851780537,0.3098567391566077,yes,580,30/0 of 30 trajectorys
+fixed,all,Geometry only - Both,disagree,scene,0.020584206053744114,-0.0019736224566094095,0.04486852179266726,no,580,3/3 of 6 scenes
+fixed,all,Geometry only - Both,disagree,trajectory,0.020584206053744107,0.006088383597995299,0.03602935439324034,yes,580,18/12 of 30 trajectorys
+fixed,all,Latent only - Geometry only,disagree,scene,0.24464137299399907,0.16813863013358804,0.3268076964755726,yes,580,6/0 of 6 scenes
+fixed,all,Latent only - Geometry only,disagree,trajectory,0.24464137299399913,0.20687768323141661,0.2833510281431863,yes,580,30/0 of 30 trajectorys
+fixed,all,Latent only - Both,iv_cov,scene,0.00707706614826305,-0.01645098033806833,0.02912859270602442,no,443,4/2 of 6 scenes
+fixed,all,Latent only - Both,iv_cov,trajectory,0.007077066148263049,-0.01378306717758452,0.028257862614665803,no,443,17/13 of 30 trajectorys
+fixed,all,Geometry only - Both,iv_cov,scene,0.007611926111996024,-0.019379414585396968,0.03094384668239212,no,443,4/2 of 6 scenes
+fixed,all,Geometry only - Both,iv_cov,trajectory,0.007611926111996023,-0.00788069670614795,0.022037729059361705,no,443,19/11 of 30 trajectorys
+fixed,all,Latent only - Geometry only,iv_cov,scene,-0.000534859963732977,-0.03588386912266794,0.03749317388216922,no,443,4/2 of 6 scenes
+fixed,all,Latent only - Geometry only,iv_cov,trajectory,-0.0005348599637329653,-0.02428097077733259,0.024587526832377048,no,443,16/14 of 30 trajectorys
+fixed,all,Latent only - Both,best_err,scene,0.7906683966186276,0.4738707995331032,1.1029393253663375,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Both,best_err,trajectory,0.7906683966186276,0.5908686599286498,1.0259229324775159,yes,549,30/0 of 30 trajectorys
+fixed,all,Geometry only - Both,best_err,scene,0.054435157201001956,0.008506349995058938,0.12427718615066535,yes,549,5/1 of 6 scenes
+fixed,all,Geometry only - Both,best_err,trajectory,0.05443515720100195,0.003086190171928919,0.11080072139600416,yes,549,19/11 of 30 trajectorys
+fixed,all,Latent only - Geometry only,best_err,scene,0.7362332394176256,0.42959558003099724,1.0384382048374583,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Geometry only,best_err,trajectory,0.7362332394176256,0.5167045683159706,0.9900092253441353,yes,549,29/1 of 30 trajectorys
+fixed,all,Latent only - Both,mean_err,scene,0.8528550829511398,0.4728794137759176,1.2697253489986278,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Both,mean_err,trajectory,0.8528550829511398,0.6322369096539758,1.1098860106624377,yes,549,30/0 of 30 trajectorys
+fixed,all,Geometry only - Both,mean_err,scene,0.051515190519151384,-0.03289686042869456,0.14099018031783628,no,549,4/2 of 6 scenes
+fixed,all,Geometry only - Both,mean_err,trajectory,0.051515190519151384,-0.024715909189184145,0.13039374130415515,no,549,20/10 of 30 trajectorys
+fixed,all,Latent only - Geometry only,mean_err,scene,0.8013398924319883,0.4166346030504515,1.2232076220228567,yes,549,6/0 of 6 scenes
+fixed,all,Latent only - Geometry only,mean_err,trajectory,0.8013398924319883,0.5630592448607951,1.073266625374545,yes,549,30/0 of 30 trajectorys
+fixed,all,Latent only - Both,within_best,scene,-0.11166210360066244,-0.13479575929123264,-0.08902914010366429,yes,549,0/6 of 6 scenes
+fixed,all,Latent only - Both,within_best,trajectory,-0.11166210360066245,-0.1265365666258275,-0.09737347678177466,yes,549,0/30 of 30 trajectorys
+fixed,all,Geometry only - Both,within_best,scene,-0.005244029779418742,-0.01668597595546394,0.005517925434847449,no,549,3/3 of 6 scenes
+fixed,all,Geometry only - Both,within_best,trajectory,-0.005244029779418743,-0.014615352941063012,0.00440559338504009,no,549,10/20 of 30 trajectorys
+fixed,all,Latent only - Geometry only,within_best,scene,-0.1064180738212437,-0.12584255084361526,-0.08932811724904303,yes,549,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,within_best,trajectory,-0.10641807382124369,-0.12167813449009338,-0.09219844633201604,yes,549,0/30 of 30 trajectorys
+fixed,all,Latent only - Both,within_mean,scene,-0.0723661480735524,-0.09254977219745118,-0.04629126608767841,yes,549,0/6 of 6 scenes
+fixed,all,Latent only - Both,within_mean,trajectory,-0.0723661480735524,-0.08641379124691494,-0.05796529805177934,yes,549,2/28 of 30 trajectorys
+fixed,all,Geometry only - Both,within_mean,scene,0.0014312270680635457,-0.005622387149120229,0.009965994132649092,no,549,2/4 of 6 scenes
+fixed,all,Geometry only - Both,within_mean,trajectory,0.0014312270680635474,-0.006570488581356923,0.009520735104999137,no,549,13/17 of 30 trajectorys
+fixed,all,Latent only - Geometry only,within_mean,scene,-0.07379737514161595,-0.09486024082574518,-0.054236677993970514,yes,549,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,within_mean,trajectory,-0.07379737514161595,-0.08775976499892792,-0.06093606936042376,yes,549,1/29 of 30 trajectorys
+fixed,all,Latent only - Both,rho_spread_err,scene,0.005549835251128504,-0.03585002360932836,0.03522931128077869,no,369,4/2 of 6 scenes
+fixed,all,Latent only - Both,rho_spread_err,trajectory,0.005549835251128504,-0.021702542322695046,0.03281483342182491,no,369,16/14 of 30 trajectorys
+fixed,all,Geometry only - Both,rho_spread_err,scene,0.004879169523102301,-0.00893020750872367,0.018003826997382864,no,369,3/3 of 6 scenes
+fixed,all,Geometry only - Both,rho_spread_err,trajectory,0.004879169523102303,-0.009308081098266514,0.018490634464198085,no,369,19/11 of 30 trajectorys
+fixed,all,Latent only - Geometry only,rho_spread_err,scene,0.000670665728026203,-0.033983117012828315,0.031091970147161474,no,369,3/3 of 6 scenes
+fixed,all,Latent only - Geometry only,rho_spread_err,trajectory,0.0006706657280262027,-0.02734148277012596,0.028034341590844503,no,369,15/15 of 30 trajectorys
+fixed,all,Latent only - Both,es,scene,4.683353060548667,2.231106461294577,7.026634569830747,yes,590,6/0 of 6 scenes
+fixed,all,Latent only - Both,es,trajectory,4.683353060548667,3.375870928470184,6.03680590160009,yes,590,29/1 of 30 trajectorys
+fixed,all,Geometry only - Both,es,scene,0.5425496074948051,0.15203993044498731,0.981892755806556,yes,590,5/1 of 6 scenes
+fixed,all,Geometry only - Both,es,trajectory,0.5425496074948052,0.28078538918932205,0.841565529908265,yes,590,22/8 of 30 trajectorys
+fixed,all,Latent only - Geometry only,es,scene,4.140803453053861,1.633546823251266,6.720738264921171,yes,590,5/1 of 6 scenes
+fixed,all,Latent only - Geometry only,es,trajectory,4.140803453053861,2.854798165147333,5.469667840212915,yes,590,26/4 of 30 trajectorys
+fixed,all,Latent only - Both,top1,scene,-0.03,-0.055,-0.005,yes,600,1/4 of 6 scenes
+fixed,all,Latent only - Both,top1,trajectory,-0.03,-0.05837499999999996,0.0,no,600,8/16 of 30 trajectorys
+fixed,all,Geometry only - Both,top1,scene,-0.005,-0.025,0.015,no,600,1/2 of 6 scenes
+fixed,all,Geometry only - Both,top1,trajectory,-0.005,-0.03666666666666667,0.023374999999999396,no,600,11/12 of 30 trajectorys
+fixed,all,Latent only - Geometry only,top1,scene,-0.025,-0.04666666666666667,-0.0033333333333333335,yes,600,2/4 of 6 scenes
+fixed,all,Latent only - Geometry only,top1,trajectory,-0.025,-0.05,0.0033333333333333335,no,600,6/18 of 30 trajectorys
+fixed,all,Latent only - Both,regret,scene,0.05866995221332484,0.010240306408098485,0.10578773834780683,yes,600,5/1 of 6 scenes
+fixed,all,Latent only - Both,regret,trajectory,0.05866995221332484,0.0186492700929684,0.10007869513380263,yes,600,24/6 of 30 trajectorys
+fixed,all,Geometry only - Both,regret,scene,0.011445959510483581,-0.001113461401509064,0.026511954117363824,no,600,4/2 of 6 scenes
+fixed,all,Geometry only - Both,regret,trajectory,0.011445959510483585,-0.016955216104026807,0.04047353274818558,no,600,13/16 of 30 trajectorys
+fixed,all,Latent only - Geometry only,regret,scene,0.047223992702841264,-0.001048299484879817,0.09714908595115164,no,600,5/1 of 6 scenes
+fixed,all,Latent only - Geometry only,regret,trajectory,0.04722399270284127,0.006718396144862546,0.09044599036923391,yes,600,20/10 of 30 trajectorys
+fixed,all,Latent only - Both,gain_ratio,scene,-0.0654874077831585,-0.11892619504691643,-0.004412772517948387,yes,511,2/4 of 6 scenes
+fixed,all,Latent only - Both,gain_ratio,trajectory,-0.06548740778315851,-0.1331833495711615,-0.011372898102880917,yes,511,10/20 of 30 trajectorys
+fixed,all,Geometry only - Both,gain_ratio,scene,-0.0004587961837155469,-0.03286660051462596,0.026289211938029248,no,511,4/2 of 6 scenes
+fixed,all,Geometry only - Both,gain_ratio,trajectory,-0.0004587961837155486,-0.03300502794309154,0.03155575704014807,no,511,17/12 of 30 trajectorys
+fixed,all,Latent only - Geometry only,gain_ratio,scene,-0.06502861159944295,-0.13304288619688473,-0.004201519045490128,yes,511,1/5 of 6 scenes
+fixed,all,Latent only - Geometry only,gain_ratio,trajectory,-0.06502861159944295,-0.13147171793282378,-0.012300116928598854,yes,511,10/20 of 30 trajectorys
+fixed,all,Latent only - Both,rho,scene,-0.04946562975085755,-0.07728921679820129,-0.024301288191224533,yes,538,0/6 of 6 scenes
+fixed,all,Latent only - Both,rho,trajectory,-0.04946562975085754,-0.07775324103764077,-0.022704626686538557,yes,538,8/22 of 30 trajectorys
+fixed,all,Geometry only - Both,rho,scene,-0.012787002807008356,-0.02746026725769563,0.002450486549824372,no,538,2/4 of 6 scenes
+fixed,all,Geometry only - Both,rho,trajectory,-0.012787002807008358,-0.030772715412320708,0.0048957316440872735,no,538,13/17 of 30 trajectorys
+fixed,all,Latent only - Geometry only,rho,scene,-0.036678626943849185,-0.0686144513855214,-0.016995492618865488,yes,538,0/6 of 6 scenes
+fixed,all,Latent only - Geometry only,rho,trajectory,-0.036678626943849185,-0.058808531184468923,-0.015850704745554497,yes,538,6/24 of 30 trajectorys
+closed_loop,Unseen-6,Latent only - Both,AUC@20,scene,-0.031820614612202064,-0.08125739702682358,0.0022463860743431687,no,6,2/4 scenes
+closed_loop,Unseen-6,Latent only - Both,AUC@50,scene,-0.024666676824461182,-0.05282886326052452,-0.005962477561216188,yes,6,0/6 scenes
+closed_loop,Unseen-6,Latent only - Both,AUC@100,scene,-0.023482472120279912,-0.0384774605968781,-0.011159642097919531,yes,6,0/6 scenes
+closed_loop,Unseen-6,Latent only - Both,Cov@20,scene,-0.03721409325203159,-0.10039475818990555,0.020220878868185483,no,6,2/4 scenes
+closed_loop,Unseen-6,Latent only - Both,Cov@50,scene,-0.02358498282883555,-0.0341879997505297,-0.01248378780071783,yes,6,0/6 scenes
+closed_loop,Unseen-6,Latent only - Both,Final,scene,-0.020128094198148372,-0.04233480278072558,-0.003848850480852576,yes,6,0/6 scenes
+closed_loop,Unseen-6,Geometry only - Both,AUC@20,scene,-0.009766804169621604,-0.027533281162393997,0.007187500565020488,no,6,3/3 scenes
+closed_loop,Unseen-6,Geometry only - Both,AUC@50,scene,-0.001148573940933817,-0.008837783249868558,0.006082438350567265,no,6,3/3 scenes
+closed_loop,Unseen-6,Geometry only - Both,AUC@100,scene,-0.0059666159292529235,-0.01782464711090866,0.0021490833683491437,no,6,2/4 scenes
+closed_loop,Unseen-6,Geometry only - Both,Cov@20,scene,-0.008820740547464586,-0.03214706808590956,0.01032295568765812,no,6,3/3 scenes
+closed_loop,Unseen-6,Geometry only - Both,Cov@50,scene,0.003933357093105864,-0.00043690150888360996,0.008513352076403266,no,6,4/2 scenes
+closed_loop,Unseen-6,Geometry only - Both,Final,scene,-0.013471659446201656,-0.030578567738407208,-0.0020451458874349293,yes,6,1/5 scenes
+closed_loop,Unseen-6,Latent only - Geometry only,AUC@20,scene,-0.022053810442580462,-0.06097159565475884,0.012133424066186338,no,6,2/4 scenes
+closed_loop,Unseen-6,Latent only - Geometry only,AUC@50,scene,-0.023518102883527365,-0.050317305016832826,-0.001442895104603566,yes,6,1/5 scenes
+closed_loop,Unseen-6,Latent only - Geometry only,AUC@100,scene,-0.017515856191026986,-0.03285250779512846,-0.005294777980342298,yes,6,0/6 scenes
+closed_loop,Unseen-6,Latent only - Geometry only,Cov@20,scene,-0.028393352704567,-0.09656265430361483,0.030357535442409708,no,6,2/4 scenes
+closed_loop,Unseen-6,Latent only - Geometry only,Cov@50,scene,-0.027518339921941415,-0.035905069132192914,-0.01861906636645431,yes,6,0/6 scenes
+closed_loop,Unseen-6,Latent only - Geometry only,Final,scene,-0.006656434751946716,-0.01778121973200732,0.004331476867655652,no,6,2/4 scenes
